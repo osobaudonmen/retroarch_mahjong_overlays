@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RetroArch 麻雀オーバーレイ生成 UI</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --border: #334155;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent2: #22c55e;
+    --warn: #f59e0b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  header {
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  .main {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 16px;
+    padding: 16px;
+    flex: 1;
+  }
+  @media (max-width: 1024px) {
+    .main { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+  }
+  .card h2 {
+    margin: 0 0 10px;
+    font-size: 0.95rem;
+    color: var(--accent);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+  }
+  .canvas-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  #stage-wrap {
+    position: relative;
+    display: inline-block;
+    user-select: none;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: #000;
+    max-width: 100%;
+  }
+  #scr {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  #preview-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .tile-box {
+    position: absolute;
+    border: 1.5px solid rgba(56, 189, 248, 0.9);
+    background: rgba(56, 189, 248, 0.16);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 1px 2px #000;
+  }
+  .xbar, .ybar {
+    position: absolute;
+    z-index: 10;
+  }
+  .xbar {
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    margin-left: -1px;
+    cursor: ew-resize;
+  }
+  .ybar {
+    left: 0;
+    right: 0;
+    height: 3px;
+    margin-top: -1px;
+    cursor: ns-resize;
+  }
+  .xbar > span, .ybar > span {
+    position: absolute;
+    background: rgba(15, 23, 42, 0.85);
+    color: #fff;
+    font-size: 10px;
+    padding: 1px 4px;
+    border-radius: 3px;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+  #xs { left: 10%; border-left: 2px solid #ef4444; }
+  #xm { left: 82%; border-left: 2px solid #3b82f6; }
+  #xn { left: 88%; border-left: 2px solid #22c55e; }
+  #xm > span { right: 4px; top: 18px; }
+  #xs > span { left: 4px; top: 2px; }
+  #xn > span { left: 4px; top: 34px; }
+  #yu { top: 80%; border-top: 2px solid #ef4444; }
+  #yd { top: 96%; border-top: 2px solid #3b82f6; }
+  #yu > span { left: 4px; top: 2px; }
+  #yd > span { left: 4px; bottom: 2px; }
+
+  .field { margin-bottom: 10px; }
+  .field label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  input[type="text"], select {
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-size: 0.85rem;
+  }
+  .row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  button {
+    background: var(--accent);
+    color: #0f172a;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.secondary {
+    background: var(--border);
+    color: var(--text);
+  }
+  button:hover { opacity: 0.9; }
+  pre {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 0.78rem;
+    overflow-x: auto;
+    margin: 6px 0 0;
+    white-space: pre-wrap;
+    word-break: break-all;
+  }
+  .hint {
+    font-size: 0.76rem;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>RetroArch 麻雀オーバーレイ生成 UI (AI + AVD / 手動採寸)</h1>
+  <div class="row">
+    <span class="hint">ルーラーをドラッグ、またはクリック後に矢印キー (Shift+矢印で10px) で微調整</span>
+  </div>
+</header>
+
+<div class="main">
+  <div class="card">
+    <h2>スクリーンショット & 牌レイアウトプレビュー</h2>
+    <div class="canvas-toolbar">
+      <input type="file" id="fileInput" accept="image/*">
+      <label class="checkbox-label">
+        <input type="checkbox" id="togglePreview" checked>
+        A〜N 牌ボックスをプレビュー表示
+      </label>
+      <button class="secondary" id="resetRulers">ルーラー初期化</button>
+    </div>
+    <div id="stage-wrap">
+      <div id="xs" class="xbar"><span>A:LEFT</span></div>
+      <div id="xm" class="xbar"><span>M:RIGHT</span></div>
+      <div id="xn" class="xbar"><span>N:LEFT</span></div>
+      <div id="yu" class="ybar"><span>TOP</span></div>
+      <div id="yd" class="ybar"><span>BOTTOM</span></div>
+      <div id="preview-layer"></div>
+      <img id="scr" src="screen.png" alt="screenshot">
+    </div>
+    <pre id="metricsLog"></pre>
+  </div>
+
+  <div style="display:flex; flex-direction:column; gap:16px;">
+    <div class="card">
+      <h2>1. games.json エントリ出力</h2>
+      <div class="field">
+        <label for="romName">ROM名 (例: hotgmck, bananadr)</label>
+        <input type="text" id="romName" value="newgame">
+      </div>
+      <div class="field row">
+        <label class="checkbox-label"><input type="checkbox" id="optBet"> 'bet' (BETボタン)</label>
+        <label class="checkbox-label"><input type="checkbox" id="optFf"> 'ff' (F/Fボタン)</label>
+      </div>
+      <div class="row">
+        <button id="copyPhp">JSONをコピー</button>
+      </div>
+      <pre id="phpOut"></pre>
+      <div class="hint">コピー後、<code>templates/mahjong/games.json</code> に追記して <code>make mahjong</code> を実行します。</div>
+    </div>
+
+    <div class="card">
+      <h2>2. AVD + adb 自動操作コマンド</h2>
+      <div class="field">
+        <label for="avdName">AVD 名 (Android Studio)</label>
+        <input type="text" id="avdName" value="RetroArch_Landscape_Tablet">
+      </div>
+      <div class="field row">
+        <label class="checkbox-label">
+          <input type="checkbox" id="avdHeadless">
+          ヘッドレスで起動 (<code>-no-window -no-audio</code>)
+        </label>
+      </div>
+      <div class="field">
+        <label for="avdOrient">画面向き</label>
+        <select id="avdOrient">
+          <option value="landscape" selected>横向き (Landscape / 麻雀向け推奨)</option>
+          <option value="portrait">縦向き (Portrait)</option>
+        </select>
+      </div>
+      <button id="copyCmds">コマンド一式をコピー</button>
+      <pre id="avdCmds"></pre>
+    </div>
+  </div>
+</div>
+
+<script>
+const scr = document.getElementById('scr');
+const previewLayer = document.getElementById('preview-layer');
+const togglePreview = document.getElementById('togglePreview');
+const metricsLog = document.getElementById('metricsLog');
+const phpOut = document.getElementById('phpOut');
+const romName = document.getElementById('romName');
+const optBet = document.getElementById('optBet');
+const optFf = document.getElementById('optFf');
+const avdName = document.getElementById('avdName');
+const avdHeadless = document.getElementById('avdHeadless');
+const avdOrient = document.getElementById('avdOrient');
+const avdCmds = document.getElementById('avdCmds');
+
+const xs = document.getElementById('xs');
+const xm = document.getElementById('xm');
+const xn = document.getElementById('xn');
+const yu = document.getElementById('yu');
+const yd = document.getElementById('yd');
+
+let lastRuler = null;
+
+function initRulerPositions() {
+  const w = scr.clientWidth || 640;
+  const h = scr.clientHeight || 480;
+  xs.style.left = `${Math.round(w * 0.06)}px`;
+  xm.style.left = `${Math.round(w * 0.87)}px`;
+  xn.style.left = `${Math.round(w * 0.89)}px`;
+  yu.style.top = `${Math.round(h * 0.80)}px`;
+  yd.style.top = `${Math.round(h * 0.97)}px`;
+  updateAll();
+}
+
+function addRuler(ruler, x, y) {
+  let offsetX = 0, offsetY = 0, isDragging = false;
+  ruler.xx = x;
+  ruler.yy = y;
+
+  ruler.addEventListener('mousedown', (e) => {
+    isDragging = true;
+    if (x) offsetX = e.clientX - ruler.offsetLeft;
+    if (y) offsetY = e.clientY - ruler.offsetTop;
+    lastRuler = ruler;
+    e.preventDefault();
+  });
+
+  document.addEventListener('mousemove', (e) => {
+    if (!isDragging) return;
+    if (x) ruler.style.left = `${e.clientX - offsetX}px`;
+    if (y) ruler.style.top = `${e.clientY - offsetY}px`;
+    updateAll();
+  });
+
+  document.addEventListener('mouseup', () => {
+    if (isDragging) {
+      isDragging = false;
+      updateAll();
+    }
+  });
+}
+
+addRuler(xs, true, false);
+addRuler(xm, true, false);
+addRuler(xn, true, false);
+addRuler(yu, false, true);
+addRuler(yd, false, true);
+
+document.addEventListener('keydown', (e) => {
+  if (!lastRuler || document.activeElement.tagName === 'INPUT') return;
+  const step = e.shiftKey ? 10 : 1;
+  let moved = false;
+  if (e.key === 'ArrowLeft' && lastRuler.xx) {
+    lastRuler.style.left = `${lastRuler.offsetLeft - step}px`; moved = true;
+  } else if (e.key === 'ArrowRight' && lastRuler.xx) {
+    lastRuler.style.left = `${lastRuler.offsetLeft + step}px`; moved = true;
+  } else if (e.key === 'ArrowUp' && lastRuler.yy) {
+    lastRuler.style.top = `${lastRuler.offsetTop - step}px`; moved = true;
+  } else if (e.key === 'ArrowDown' && lastRuler.yy) {
+    lastRuler.style.top = `${lastRuler.offsetTop + step}px`; moved = true;
+  }
+  if (moved) {
+    e.preventDefault();
+    updateAll();
+  }
+});
+
+document.getElementById('fileInput').addEventListener('change', (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const base = file.name.replace(/\.[^.]+$/, '');
+  if (base && base !== 'screen') romName.value = base;
+  const reader = new FileReader();
+  reader.onload = (ev) => { scr.src = ev.target.result; };
+  reader.readAsDataURL(file);
+});
+
+document.getElementById('resetRulers').addEventListener('click', initRulerPositions);
+togglePreview.addEventListener('change', updateAll);
+[romName, optBet, optFf].forEach(el => el.addEventListener('input', updateAll));
+[avdName, avdHeadless, avdOrient].forEach(el => el.addEventListener('input', updateAvdCmds));
+
+scr.onload = initRulerPositions;
+if (scr.complete && scr.naturalWidth > 0) initRulerPositions();
+
+function updateAll() {
+  const w = scr.clientWidth || 1;
+  const h = scr.clientHeight || 1;
+  const clamp = (v, max) => Math.max(0, Math.min(v, max));
+
+  const x0 = clamp(xs.offsetLeft, w);
+  const x1 = clamp(xm.offsetLeft, w);
+  const x2 = clamp(xn.offsetLeft, w);
+  const y0 = clamp(yu.offsetTop, h);
+  const y1 = clamp(yd.offsetTop, h);
+
+  const tileW = (x1 - x0) / 13;
+  const tileH = y1 - y0;
+
+  const nax = x0 / w;
+  const nay = y0 / h;
+  const nw  = tileW / w;
+  const nh  = tileH / h;
+  const nnx = x2 / w;
+
+  metricsLog.textContent =
+    `img: ${w}x${h} (natural: ${scr.naturalWidth}x${scr.naturalHeight})\n` +
+    `px : A_LEFT=${x0}, M_RIGHT=${x1}, N_LEFT=${x2}, TOP=${y0}, BOTTOM=${y1}`;
+
+  const extras = [];
+  if (optBet.checked) extras.push('bet');
+  if (optFf.checked) extras.push('ff');
+  const rom = (romName.value || 'newgame').trim();
+  const obj = {
+    ax: Number(nax.toFixed(6)),
+    ay: Number(nay.toFixed(6)),
+    w: Number(nw.toFixed(6)),
+    h: Number(nh.toFixed(6)),
+    nx: Number(nnx.toFixed(6)),
+  };
+  if (extras.length > 0) obj.buttons = extras;
+  phpOut.textContent = `"${rom}": ${JSON.stringify(obj, null, 2)},`;
+
+  previewLayer.innerHTML = '';
+  if (togglePreview.checked && tileW > 1 && tileH > 1) {
+    for (let i = 0; i < 14; i++) {
+      const box = document.createElement('div');
+      box.className = 'tile-box';
+      const leftPx = i === 13 ? x2 : x0 + tileW * i;
+      box.style.left = `${(leftPx / w) * 100}%`;
+      box.style.top = `${(y0 / h) * 100}%`;
+      box.style.width = `${(tileW / w) * 100}%`;
+      box.style.height = `${(tileH / h) * 100}%`;
+      box.textContent = String.fromCharCode(65 + i);
+      previewLayer.appendChild(box);
+    }
+  }
+}
+
+function updateAvdCmds() {
+  const name = (avdName.value || 'RetroArch_Landscape_Tablet').trim();
+  const headlessFlags = avdHeadless.checked ? ' -no-window -no-audio -gpu swiftshader_indirect' : '';
+  const rotVal = avdOrient.value === 'landscape' ? '1' : '0';
+  avdCmds.textContent =
+`# 1. Windows側 Android Emulator 起動 (${avdHeadless.checked ? 'ヘッドレス' : '画面表示'})
+emulator.exe -avd ${name}${headlessFlags}
+
+# 2. 画面向きを固定 (${avdOrient.value})
+adb shell settings put system accelerometer_rotation 0
+adb shell settings put system user_rotation ${rotVal}
+
+# 3. スクリーンショット取得 (対局開始後)
+adb exec-out screencap -p > tools/screen.png
+
+# 4. オーバーレイ生成
+make mahjong`;
+}
+
+document.getElementById('copyPhp').addEventListener('click', () => {
+  navigator.clipboard.writeText(phpOut.textContent);
+});
+document.getElementById('copyCmds').addEventListener('click', () => {
+  navigator.clipboard.writeText(avdCmds.textContent);
+});
+
+updateAvdCmds();
+</script>
+</body>
+</html>
