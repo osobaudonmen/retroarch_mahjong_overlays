@@ -34,7 +34,7 @@
 |tontonb|Tonton (Japan)|Dynax|1987|✅|[BET]|
 |janyuki|Jong Yu Ki (Japan)|Dynax|1988|✅||
 |majs101b|Mahjong Studio 101 (Japan)|Dynax|1988|✅|Need to add Last Chance. [BET]|
-|mjapinky|Almond Pinky (Japan)|Dynax|1988|❌||
+|mjapinky|Almond Pinky (Japan)|Dynax|1988|✅|[F/F]|
 |gekisha|Mahjong Gekisha (Japan)|Dynax|1989|❌||
 |mjderngr|Mahjong Derringer (Japan)|Dynax|1989|❌||
 |mjfriday|Mahjong Friday (Japan)|Dynax|1989|❌||
