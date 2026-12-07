@@ -5,7 +5,8 @@ printf("debug = %s\n", $isDebug ? 'true' : 'false');
 
 $tmpl = file_get_contents(__DIR__ . '/mahjong.tmpl');
 
-$games = include(__DIR__ . '/games.php');
+require_once __DIR__ . '/load_games.php';
+$games = loadMahjongGames(__DIR__ . '/games.json');
 
 foreach ($games as $name => $pos) {
     $overlay1 = createOverlay(1, ...$pos);
