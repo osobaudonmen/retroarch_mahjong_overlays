@@ -57,7 +57,9 @@ EOF
 ```
 
 > [!NOTE]
-> `input_overlay_auto_scale = "false"` は README の推奨設定（「オーバーレイの自動スケーリング」無効）を再現するための指定です。
+> - `input_overlay_auto_scale = "false"` は README の推奨設定（「オーバーレイの自動スケーリング」無効）を再現するための指定です。
+> - `xdotool` でウィンドウを取得する場合は、起動直後の一時ウィンドウ（`BadWindow`）を避けるため `FAST_FORWARD` 等で起動が落ち着いてから `xdotool search --name "RetroArch" | tail -n 1` で取得してください。
+> - `SCREENSHOT` 送信後は新規 PNG の生成を確認し、未生成の場合は待機時間を少しずつ延ばしながら（例: `0.5s` → `1.0s` → `1.5s`）最大3回リトライしてください。
 
 ### RetroArch の起動
 

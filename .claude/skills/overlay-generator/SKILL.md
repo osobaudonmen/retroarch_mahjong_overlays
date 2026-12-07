@@ -70,9 +70,18 @@ EOF
 ### 2. 対局画面のスクリーンショット取得
 
 1. コイン投入（`5` キー）→ スタート（`1` キー）で配牌画面（手牌13枚＋ツモ牌1枚）まで進める。
-2. `F8` キーまたは UDP ネットワークコマンドでスクリーンショットを取得し、`tools/screen.png` へコピーする：
+2. `F8` キーまたは UDP ネットワークコマンドでスクリーンショットを取得し、`tools/screen.png` へコピーする（無出力スキップ対策として、ファイル生成を確認しながら間隔を空けて最大3回リトライする）：
    ```bash
-   python3 -c 'import socket; socket.socket(socket.AF_INET, socket.SOCK_DGRAM).sendto(b"SCREENSHOT\n", ("127.0.0.1", 55355))'
+   python3 -c '
+   import glob, socket, time
+   before = set(glob.glob("/tmp/ra_screenshots/*.png"))
+   s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+   for wait in (0.5, 1.0, 1.5):
+       s.sendto(b"SCREENSHOT\n", ("127.0.0.1", 55355))
+       time.sleep(wait)
+       if set(glob.glob("/tmp/ra_screenshots/*.png")) - before:
+           break
+   '
    ```
 
 ### 3. 座標採寸と `games.json` 更新
