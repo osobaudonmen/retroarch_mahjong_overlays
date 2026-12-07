@@ -6,12 +6,30 @@ printf("debug = %s\n", $isDebug ? 'true' : 'false');
 $tmpl = file_get_contents(__DIR__ . '/mahjong.tmpl');
 
 require_once __DIR__ . '/load_games.php';
+$rawGames = json_decode(file_get_contents(__DIR__ . '/games.json'), true, 512, JSON_THROW_ON_ERROR);
 $games = loadMahjongGames(__DIR__ . '/games.json');
+
+$defaultPaiButtons = [
+    'chi'    => '0.06,0.40',
+    'pon'    => '0.06,0.50',
+    'kan'    => '0.06,0.60',
+    'extra0' => '0.94,0.40',
+    'reach'  => '0.94,0.50',
+    'z'      => '0.94,0.60',
+];
 
 foreach ($games as $name => $pos) {
     $overlay1 = createOverlay(1, ...$pos);
     $overlay4 = createOverlay(4, ...$pos);
     $cfg = str_replace(['%OVERLAY1%', '%OVERLAY4%'], [$overlay1, $overlay4], $tmpl);
+
+    $btnOverrides = $rawGames[$name]['pai_buttons'] ?? [];
+    foreach ($defaultPaiButtons as $btnKey => $defaultPos) {
+        $posStr = isset($btnOverrides[$btnKey])
+            ? sprintf('%0.2f,%0.2f', $btnOverrides[$btnKey][0], $btnOverrides[$btnKey][1])
+            : $defaultPos;
+        $cfg = str_replace('%POS_' . strtoupper($btnKey) . '%', $posStr, $cfg);
+    }
     if (!$isDebug) {
         $cfg = preg_replace('/### BEGIN DEBUG.+?### END DEBUG/s', '', $cfg);
     }
