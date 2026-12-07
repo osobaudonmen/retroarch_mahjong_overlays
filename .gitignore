@@ -11,3 +11,4 @@ external/
 .env.local
 *.local.json
 config/*.local.*
+reports/

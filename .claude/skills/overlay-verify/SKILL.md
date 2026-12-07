@@ -88,6 +88,15 @@ EOF
 
 ---
 
-## 2. Android AVD (`Pixel_9`) での実機相当テスト（必要時のみ）
+## 2. テスト結果レポートの保存（ローカル専用・コミット禁止）
+
+確認結果とスクリーンショットは、`.gitignore` 対象の **`reports/`** ディレクトリへ保存します（リポジトリにはコミットしません）：
+
+- 報告書: `reports/verify_<rom>.md`
+- 画像: `reports/images/<rom>_pai_live.png`, `reports/images/<rom>_pai_hitbox.png`
+
+---
+
+## 3. Android AVD (`Pixel_9`) での実機相当テスト（必要時のみ）
 
 スマホ／タブレットのアスペクト比での `landscape` / `portrait` 余白配置や実際のタッチ操作を確認したい場合は、`config/avd.local.json` の設定で AVD を起動し、`adb push` で対象の `mahjong_<rom>.cfg` を `/sdcard/RetroArch/overlays/mahjong/` へ転送して確認します。
