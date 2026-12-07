@@ -44,7 +44,7 @@ mkdir -p /tmp/ra_screenshots /tmp/empty_xdg
 cat <<'EOF' > /tmp/ra_measure.cfg
 video_driver = "gl"
 input_driver = "x"
-video_scale = "3.0"
+video_scale = "2.0"
 input_overlay_enable = "false"
 config_save_on_exit = "false"
 network_cmd_enable = "true"

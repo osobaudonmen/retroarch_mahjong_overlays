@@ -32,7 +32,7 @@ mkdir -p /tmp/ra_screenshots /tmp/empty_xdg
 cat <<EOF > /tmp/ra_verify.cfg
 video_driver = "gl"
 input_driver = "x"
-video_scale = "3.0"
+video_scale = "2.0"
 input_overlay_enable = "true"
 input_overlay_pointer_enable = "true"
 input_overlay_next = "f10"
