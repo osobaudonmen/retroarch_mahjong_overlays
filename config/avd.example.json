@@ -1,0 +1,13 @@
+{
+  "emulator_exe": "/mnt/c/Users/<USER>/AppData/Local/Android/Sdk/emulator/emulator.exe",
+  "adb_exe": "/mnt/c/Users/<USER>/AppData/Local/Android/Sdk/platform-tools/adb.exe",
+  "avd_name": "<AVD_NAME>",
+  "headless": false,
+  "orientation": "landscape",
+  "rom_dir_host": "/path/to/roms",
+  "mame_dat_path": "mame.dat",
+  "fbneo_src_dir": "fbneo",
+  "retroarch_package": "com.retroarch",
+  "retroarch_rom_dir_android": "/sdcard/RetroArch/roms",
+  "retroarch_overlay_dir_android": "/sdcard/RetroArch/overlays/mahjong"
+}

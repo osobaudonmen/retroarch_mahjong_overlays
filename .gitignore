@@ -5,4 +5,9 @@ tools/screen.png
 vendor/
 mame.dat
 fbneo
+mame/
+external/
 .vscode/
+.env.local
+*.local.json
+config/*.local.*
