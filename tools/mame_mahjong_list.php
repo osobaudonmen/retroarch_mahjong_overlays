@@ -31,8 +31,11 @@ $games = iterator_to_array($games);
 ReadmeFile::sortGames($games);
 
 if ($readmeFile) {
+    $header = $lang === 'en'
+        ? '|Manufacturer|Year|ROM Set|Game Title|Status|Notes|'
+        : '|メーカー|年|ROMセット|タイトル|状態|備考|';
     $table = [
-        '|ROM Set|Game Title|Manufacturer|Year|Status|Notes|',
+        $header,
         '|---|---|---|---|---|---|',
     ];
     foreach ($games as $game) {
@@ -47,10 +50,10 @@ if ($readmeFile) {
         $data = ReadmeFile::fix($data, $lang);
         $table[] = implode('|', [
             '',
-            $name,
-            $desc,
             $manu,
             $year,
+            $name,
+            $desc,
             $data[5] ?? '',
             $data[6] ?? '',
             '',

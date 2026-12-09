@@ -24,16 +24,34 @@ class ReadmeFile
         $readmeGames = [];
         $inList = false;
         $inBody = false;
+        $romCol = 1;
         foreach (file($readmeFile) as $line) {
             $line = trim($line);
             if ("<!-- $tableName -->" === $line) {
                 $inList = true;
             } elseif ("<!-- /$tableName -->" === $line) {
                 break;
+            } elseif ($inList && !$inBody && str_starts_with($line, '|')) {
+                $cols = explode('|', $line);
+                if (isset($cols[3]) && stripos($cols[3], 'ROM') !== false) {
+                    $romCol = 3;
+                }
             } elseif ($inList && str_starts_with($line, '|-')) {
                 $inBody = true;
             } elseif ($inBody && $line) {
                 $data = explode('|', $line);
+                if ($romCol === 3) {
+                    $data = [
+                        '',
+                        trim($data[3] ?? ''),
+                        trim($data[4] ?? ''),
+                        trim($data[1] ?? ''),
+                        trim($data[2] ?? ''),
+                        trim($data[5] ?? ''),
+                        trim($data[6] ?? ''),
+                        '',
+                    ];
+                }
                 $name = trim($data[1] ?? '');
                 $name && ($readmeGames[$name] = $data);
             }

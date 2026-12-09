@@ -103,8 +103,11 @@ ksort($outputs);
 ReadmeFile::sortGames($outputs);
 
 if ($readmeFile) {
+    $header = $lang === 'en'
+        ? '|Manufacturer|Year|ROM Set|Game Title|Status|Notes|'
+        : '|メーカー|年|ROMセット|タイトル|状態|備考|';
     $table = [
-        '|ROM Set|Game Title|Manufacturer|Year|Status|Notes|',
+        $header,
         '|---|---|---|---|---|---|',
     ];
     foreach ($outputs as $game) {
@@ -121,13 +124,24 @@ if ($readmeFile) {
             $data = ['', $name, $desc, $manu, $year, '', '', ''];
         }
         if (!MameDat::isOriginal($game)) {
-            $note = sprintf('Alternative for non-working %s', $game['cloneof']);
+            $note = $lang === 'en'
+                ? sprintf('Alternative for non-working %s', $game['cloneof'])
+                : sprintf('動作しない %s の代替', $game['cloneof']);
             if (!str_contains($data[6], $note)) {
                 $data[6] = $note . $data[6];
             }
         }
         $data = ReadmeFile::fix($data, $lang);
-        $table[] = implode('|', $data);
+        $table[] = implode('|', [
+            '',
+            $manu,
+            $year,
+            $name,
+            $desc,
+            $data[5] ?? '',
+            $data[6] ?? '',
+            '',
+        ]);
     }
     ReadmeFile::writeTable($readmeFile, 'fbneo_games', $table);
     echo "updated $readmeFile.\n";

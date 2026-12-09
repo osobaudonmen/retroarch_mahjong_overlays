@@ -1,1 +1,171 @@
-{}
+{
+  "danchih": {
+    "status": "unplayable",
+    "note_ja": "MAME v0.280 でフリーズするためプレイ不可",
+    "note_en": "Freezes at v0.280"
+  },
+  "kiwames": {
+    "status": "limited",
+    "note_ja": "麻雀コントローラーへの切替方法が不明",
+    "note_en": "Don't know how to switch to a mahjong controller."
+  },
+  "mjgaiden": {
+    "status": "unplayable",
+    "note_ja": "MAME v0.280 でキー入力が正常に動作しない",
+    "note_en": "Keys are not working as expected at v0.280."
+  },
+  "vsmjtria": {
+    "status": "unplayable",
+    "dual_screen": true,
+    "note_ja": "2人用画面を1画面表示にする方法が不明",
+    "note_en": "Method to display 2-player screen on 1 screen is unknown"
+  },
+  "majs101b": {
+    "status": "limited",
+    "missing_keys": ["Last Chance"],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "xyddzhh": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "tarzanc": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "tshs": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "zhongguo": {
+    "status": "uncreated",
+    "note_ja": "麻雀ゲームではないが麻雀コントローラーを使用",
+    "note_en": "Not a mahjong game, but uses a mahjong controller"
+  },
+  "mxsqy": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではない可能性が高いため対象外",
+    "note_en": "Likely not a mahjong game"
+  },
+  "tct2p": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "cjddz": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "cjddzp": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "lhzb4": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "lhzb4dhb": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "cjddzlf": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "cjtljp": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "xypdk": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "tswxp": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "mgcs3": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "myfairld": {
+    "status": "unplayable",
+    "note_ja": "麻雀コントローラーの START ボタンが動作しない",
+    "note_en": "Mahjong controller start button not working"
+  },
+  "janshin": {
+    "status": "complete",
+    "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
+    "note_en": "NeoGeo can use Joystick via DIP switch"
+  },
+  "minasan": {
+    "status": "uncreated",
+    "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
+    "note_en": "NeoGeo can use Joystick via DIP switch"
+  },
+  "bakatono": {
+    "status": "uncreated",
+    "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
+    "note_en": "NeoGeo can use Joystick via DIP switch"
+  },
+  "mahretsu": {
+    "status": "uncreated",
+    "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
+    "note_en": "NeoGeo can use Joystick via DIP switch"
+  },
+  "hypreact": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドモード対応のため対象外",
+    "note_en": "Gamepad mode available, so not needed"
+  },
+  "hypreac2": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドモード対応のため対象外",
+    "note_en": "Gamepad mode available, so not needed"
+  },
+  "koikois2": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドモード対応のため対象外",
+    "note_en": "Gamepad mode available, so not needed"
+  },
+  "fromanc4": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen 0 Pixel Aspect (22:15) を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then in Video Options, select Screen 0 Pixel Aspect (22:15)."
+  },
+  "touryuu": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "ttmahjng": {
+    "status": "complete",
+    "note_ja": "動作しない jongpute の代替",
+    "note_en": "Alternative for non-working jongpute"
+  },
+  "bnstars": {
+    "status": "complete",
+    "note_ja": "動作しない bnstars1 の代替",
+    "note_en": "Alternative for non-working bnstars1"
+  }
+}
