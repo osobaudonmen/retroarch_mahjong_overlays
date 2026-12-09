@@ -40,18 +40,19 @@ python3 -m http.server 8765 --directory tools
 ### 1. 一時設定の作成と RetroArch 起動
 
 ```bash
-mkdir -p /tmp/ra_screenshots /tmp/empty_xdg
+mkdir -p /tmp/ra_screenshots
 cat <<'EOF' > /tmp/ra_measure.cfg
 video_driver = "gl"
-input_driver = "x"
-video_scale = "2.0"
+input_driver = "sdl2"
 input_overlay_enable = "false"
 config_save_on_exit = "false"
-network_cmd_enable = "true"
-network_cmd_port = "55355"
 screenshot_directory = "/tmp/ra_screenshots"
 pause_nonactive = "false"
 video_fullscreen = "false"
+video_window_custom_size_enable = "true"
+video_windowed_position_width = "854"
+video_windowed_position_height = "534"
+video_window_save_positions = "false"
 video_font_enable = "false"
 notification_show_screenshot = "false"
 notification_show_fast_forward = "false"
@@ -61,32 +62,21 @@ menu_show_load_content_animation = "false"
 EOF
 ```
 
-- FBNeo: `env -u WAYLAND_DISPLAY XDG_RUNTIME_DIR=/tmp/empty_xdg retroarch -L ~/.config/retroarch/cores/fbneo_libretro.so --appendconfig /tmp/ra_measure.cfg <ROM_DIR>/fbneo/<rom>.7z`
-- MAME: `env -u WAYLAND_DISPLAY XDG_RUNTIME_DIR=/tmp/empty_xdg retroarch -L ~/.config/retroarch/cores/mame_libretro.so --appendconfig /tmp/ra_measure.cfg <ROM_DIR>/mame/<rom>.7z`
+- FBNeo: `WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11 retroarch -L ~/.config/retroarch/cores/fbneo_libretro.so --appendconfig /tmp/ra_measure.cfg <ROM_DIR>/fbneo/<rom>.7z`
+- MAME: `WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11 retroarch -L ~/.config/retroarch/cores/mame_libretro.so --appendconfig /tmp/ra_measure.cfg <ROM_DIR>/mame/<rom>.7z`
 
 > [!NOTE]
-> `env -u WAYLAND_DISPLAY XDG_RUNTIME_DIR=/tmp/empty_xdg` で X11 経由に固定すると、`xdotool search --name "RetroArch"` でウィンドウを検出して `Shift_R`（Coin）・`Return`（Start）・`a` 等を自動送信できます。
+> `WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11` と `input_driver = "sdl2"` の組み合わせにすることで、`xdotool search --name "RetroArch"` でのウィンドウID取得、`xdotool keydown/keyup`（120ms 押下）によるキー入力、および `import -window "$WID"` での撮影が安定します。
 
 ### 2. 対局画面のスクリーンショット取得
 
-1. コイン投入（`5` キー）→ スタート（`1` キー）で配牌画面（手牌13枚＋ツモ牌1枚）まで進める。
-2. `F8` キーまたは UDP ネットワークコマンドでスクリーンショットを取得し、`tools/screen.png` へコピーする（無出力スキップ対策として、ファイル生成を確認しながら間隔を空けて最大3回リトライする）：
-   ```bash
-   python3 -c '
-   import glob, socket, time
-   before = set(glob.glob("/tmp/ra_screenshots/*.png"))
-   s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-   for wait in (0.5, 1.0, 1.5):
-       s.sendto(b"SCREENSHOT\n", ("127.0.0.1", 55355))
-       time.sleep(wait)
-       if set(glob.glob("/tmp/ra_screenshots/*.png")) - before:
-           break
-   '
-   ```
+1. `xdotool windowactivate --sync "$WID"` のうえ、コイン投入（`5` キー）→ スタート（`1` キー）を `keydown` → `sleep 0.12` → `keyup` で送り、配牌画面（手牌13枚＋ツモ牌1枚）まで進める（`BET` 必須ゲームは `3` 等も併用）。
+2. `import -window "$WID" /tmp/<rom>_raw.png` で `854x534` の画面を直接撮影する（必要に応じて `tools/screen.png` へもコピーする）。
+3. 撮影完了後は `retroarch` プロセスを終了する。
 
 ### 3. 座標採寸と `games.json` 更新
 
-取得したスクリーンショットを解析（または [`tools/overlay_generator.html`](../../../tools/overlay_generator.html) で手動調整）し、正規化座標（`0.0〜1.0`）を算出します：
+取得したスクリーンショット（`854x534` の場合、4:3 描画領域は `ox = 71, vw = 712, vh = 534`）を PHP GD 等でピクセル解析（または [`tools/overlay_generator.html`](../../../tools/overlay_generator.html) で手動調整）し、正規化座標（`0.0〜1.0`）を算出します：
 - `ax`: A牌（手牌左端）の左辺 X
 - `ay`: A牌の上辺 Y
 - `w`: 1牌の幅（`(M牌右端X - A牌左端X) / 13`）
@@ -99,6 +89,17 @@ EOF
 ```bash
 make mahjong
 ```
+
+### 4. メタデータ判定と詳細ページ生成（必要時）
+
+採寸・動作確認の過程で、以下の項目を判定します（詳細は `overlay-manager` スキルも参照）：
+1. **ゲームパッド対応判定**: パッドで操作可能な場合はオーバーレイ不要のため `templates/mahjong/game_meta.json` に `status: "excluded"` を記録する。
+2. **対戦（2画面）モード判定**: 1画面表示への切替手順が必要な場合は `dual_screen: true` とし、`docs/games/<rom>.md`・`docs/games/<rom>.en.md` に手順（MAME / FBNeo）を記載する。
+3. **特殊キー過不足の3分類**:
+   - 完全プレイ可能 → `complete`（`✅`）
+   - 一部操作不可・要設定だがプレイ可能 → `limited`（`⚠️`）＋詳細ページに制約を記載
+   - プレイ不可 → `unplayable`（`❌`）＋詳細ページに理由を記載
+4. 制約・手順・プレイ不可理由がある場合は `templates/mahjong/game_meta.json` と `docs/games/<rom>.md` / `.en.md` を作成し、`make readme_mame`（または `make readme_fbneo`）で日英一覧を更新する。
 
 生成後は `overlay-verify` スキルの手順で実画面上の位置ズレを確認してください。
 

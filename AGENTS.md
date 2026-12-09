@@ -20,12 +20,14 @@
 ## ドキュメント・リスト管理
 
 - `README.md`（日本語）と `README.en.md`（英語）は内容を同期する（`README.md` はですます調、誤字脱字・表記揺れに注意）。
-- `mj_fbneo.md` と `mj_mame.md` は日英共通の対応ゲーム一覧。
-  - `make readme_mame`: MAME XML DAT（`mame.dat`）から更新。
-  - `make readme_fbneo`: FBNeo DAT とソースコード（`fbneo/`）から更新。
+- `mj_fbneo.md` / `mj_fbneo.en.md` と `mj_mame.md` / `mj_mame.en.md` はそれぞれ日英の対応ゲーム一覧。
+  - `make readme_mame`: MAME XML DAT（`mame.dat`）と `templates/mahjong/game_meta.json` から日英を更新。
+  - `make readme_fbneo`: FBNeo DAT・ソースコード（`fbneo/`）と `templates/mahjong/game_meta.json` から日英を更新。
+- 制約・1画面化手順・プレイ不可理由があるゲームは、個別詳細ページ（日本語 `docs/games/<rom>.md`、英語 `docs/games/<rom>.en.md`）を作成すると一覧の `Notes` 列に自動リンクされる。
 
 ## オーバーレイ自動生成・開発ワークフロー
 
 - 設計・改善提案の詳細は [docs/ai_overlay_automation_and_improvements.md](docs/ai_overlay_automation_and_improvements.md) を参照。
-- 新規ゲームの採寸・生成・UI起動（「オーバーレイ生成を開いて」）は [.claude/skills/overlay-generator/SKILL.md](.claude/skills/overlay-generator/SKILL.md) を参照。
-- 既存・生成済みオーバーレイのテスト・動作確認は [.claude/skills/overlay-verify/SKILL.md](.claude/skills/overlay-verify/SKILL.md) を参照。
+- スキルメニュー起動（「オーバーレイ管理を開いて」）は [.agents/skills/overlay-manager/SKILL.md](.agents/skills/overlay-manager/SKILL.md) を参照。
+- 新規ゲームの採寸・生成・UI起動（「オーバーレイ生成を開いて」）は [.agents/skills/overlay-generator/SKILL.md](.agents/skills/overlay-generator/SKILL.md) を参照。
+- 既存・生成済みオーバーレイのテスト・動作確認は [.agents/skills/overlay-verify/SKILL.md](.agents/skills/overlay-verify/SKILL.md) を参照。
