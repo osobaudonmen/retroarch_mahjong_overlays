@@ -10,6 +10,7 @@ use OsobaTool\Classes\ReadmeFile;
 
 $datFile    = $argv[1];
 $readmeFile = $argv[2] ?? null;
+$lang       = $argv[3] ?? 'ja';
 
 if (!file_exists($datFile)) {
     echo "$datFile not found.\n";
@@ -31,7 +32,7 @@ ReadmeFile::sortGames($games);
 
 if ($readmeFile) {
     $table = [
-        '|ROM Set|Game Title|Manufacturer|Year|Overlay Created|Notes|',
+        '|ROM Set|Game Title|Manufacturer|Year|Status|Notes|',
         '|---|---|---|---|---|---|',
     ];
     foreach ($games as $game) {
@@ -43,7 +44,7 @@ if ($readmeFile) {
         } else {
             $data = ['', $name, $desc ,$manu, $year];
         }
-        $data = ReadmeFile::fix($data);
+        $data = ReadmeFile::fix($data, $lang);
         $table[] = implode('|', [
             '',
             $name,

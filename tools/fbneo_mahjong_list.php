@@ -10,6 +10,7 @@ use OsobaTool\Classes\ReadmeFile;
 
 $fbSrc      = $argv[1];
 $readmeFile = $argv[2] ?? null;
+$lang       = $argv[3] ?? 'ja';
 
 if (!is_dir($fbSrc)) {
     echo "$fbSrc not found.\n";
@@ -103,7 +104,7 @@ ReadmeFile::sortGames($outputs);
 
 if ($readmeFile) {
     $table = [
-        '|ROM Set|Game Title|Manufacturer|Year|Overlay Created|Notes|',
+        '|ROM Set|Game Title|Manufacturer|Year|Status|Notes|',
         '|---|---|---|---|---|---|',
     ];
     foreach ($outputs as $game) {
@@ -125,7 +126,7 @@ if ($readmeFile) {
                 $data[6] = $note . $data[6];
             }
         }
-        $data = ReadmeFile::fix($data);
+        $data = ReadmeFile::fix($data, $lang);
         $table[] = implode('|', $data);
     }
     ReadmeFile::writeTable($readmeFile, 'fbneo_games', $table);

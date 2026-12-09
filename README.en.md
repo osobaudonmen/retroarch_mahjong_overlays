@@ -91,11 +91,15 @@ When "Overlay Auto-rotation" is enabled in "Quick Menu > On-Screen Overlay", the
 I prepared lists of mahjong games from FBNeo and MAME DAT files.
 Games are sorted by manufacturer and release year, taking into account similarities in control layouts.
 
+- Overlays in this project are designed for single-screen (1-player) mode even for games that support dual-screen versus play. For games that require switching to a single-screen layout, setup instructions are documented on each game's detail page.
+- Depending on special key requirements, games are categorized as fully playable (`✅`), playable with limitations or setup (`⚠️`), unplayable with currently supported keys (`❌`), or not yet created (empty), with links to detail pages where applicable.
+- Games that support standard gamepad controls do not require an overlay and are marked as excluded (`➖`).
+
 ### FBNeo
 
 Mahjong games compiled from FBNeo DAT files and source (clones excluded).
 
-[FBNeo mahjong game list](mj_fbneo.md)
+[FBNeo mahjong game list](mj_fbneo.en.md)
 
 ### MAME
 
@@ -106,7 +110,7 @@ Mahjong games extracted from MAME DAT files (v0.281) with the following conditio
 - Not a clone
 - Player 1 controller is "mahjong" type with 19–29 buttons
 
-[MAME mahjong game list](mj_mame.md)
+[MAME mahjong game list](mj_mame.en.md)
 
 ## Notes
 

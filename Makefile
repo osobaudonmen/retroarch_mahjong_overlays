@@ -18,7 +18,9 @@ update_develop:
 readme: readme_fbneo readme_mame
 
 readme_fbneo:
-	php tools/fbneo_mahjong_list.php fbneo mj_fbneo.md
+	php tools/fbneo_mahjong_list.php fbneo mj_fbneo.md ja
+	php tools/fbneo_mahjong_list.php fbneo mj_fbneo.en.md en
 
 readme_mame:
-	php tools/mame_mahjong_list.php mame.dat mj_mame.md
+	php tools/mame_mahjong_list.php mame.dat mj_mame.md ja
+	php tools/mame_mahjong_list.php mame.dat mj_mame.en.md en
