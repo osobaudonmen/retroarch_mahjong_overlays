@@ -123,14 +123,14 @@
 |Make Software / Elf / Media Trading|1995|dokyusp|Mahjong Doukyuusei Special|✅||
 |MakeSoft|1997|gakusai|Mahjong Gakuensai (Japan, set 1)|✅||
 |MakeSoft|1998|gakusai2|Mahjong Gakuensai 2 (Japan)|✅||
-|Matoba|1991|mjprivat|Mahjong Private (Japan)|||
+|Matoba|1991|mjprivat|Mahjong Private (Japan)|✅||
 |Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|||
 |Micronet|1997|vmahjong|Virtual Mahjong (J 961214 V1.000)|✅||
 |Micronet|1998|myfairld|Virtual Mahjong 2 - My Fair Lady (J 980608 V1.000)|❌|麻雀コントローラーの START ボタンが動作しない|
 |Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|✅|[BET]|
 |Miki Syouji|1988|taiwanmb|Taiwan Mahjong (Japan 881208)|||
-|Miki Syouji|1989|kaguya2|Mahjong Kaguyahime Sono2 (Japan 890829)|||
-|Miki Syouji|1989|mjcamera|Mahjong Camera Kozou (Japan 881109, newer hardware)|||
+|Miki Syouji|1989|kaguya2|Mahjong Kaguyahime Sono2 (Japan 890829)|✅|[BET]|
+|Miki Syouji|1989|mjcamera|Mahjong Camera Kozou (Japan 881109, newer hardware)|✅||
 |Mitchell|1991?|mjikaga|Mahjong Ikaga Desu ka (Japan)|||
 |Mitchell|1994|mirage|Mirage Youjuu Mahjongden (Japan)|✅||
 |Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)||NeoGeo は DIP スイッチでジョイスティック操作も可|
@@ -145,12 +145,12 @@
 |Nichibutsu|1986|citylove|City Love (Japan 860908)|✅||
 |Nichibutsu|1986|crystal2|Crystal Gal 2 (Japan 860620)|||
 |Nichibutsu|1986|crystalg|Crystal Gal (Japan 860512)|||
-|Nichibutsu|1986|secolove|Second Love (Japan 861201)|||
+|Nichibutsu|1986|secolove|Second Love (Japan 861201)|✅||
 |Nichibutsu|1987|bijokkoy|Bijokko Yume Monogatari (Japan 870925)|✅||
 |Nichibutsu|1987|housemn2|House Mannequin Roppongi Live hen (Japan 870418)|||
 |Nichibutsu|1987|housemnq|House Mannequin (Japan 870217)|||
 |Nichibutsu|1987|iemoto|Iemoto (Japan 871020)|||
-|Nichibutsu|1987|ojousan|Ojousan (Japan 871204)|||
+|Nichibutsu|1987|ojousan|Ojousan (Japan 871204)|✅||
 |Nichibutsu|1987|seiha|Seiha (Japan 870725)|||
 |Nichibutsu|1988|bijokkog|Bijokko Gakuen (Japan 880116)|✅||
 |Nichibutsu|1988|hanamomo|Mahjong Hana no Momoko gumi (Japan 881201)|||
