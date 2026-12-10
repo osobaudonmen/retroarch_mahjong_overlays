@@ -37,16 +37,16 @@
 |Dynax|1988|mjapinky|Almond Pinky (Japan)|✅|[F/F]|
 |Dynax|1989|gekisha|Mahjong Gekisha (Japan)|✅|[F/F]|
 |Dynax|1989|mjderngr|Mahjong Derringer (Japan)|✅||
-|Dynax|1989|mjfriday|Mahjong Friday (Japan)|||
+|Dynax|1989|mjfriday|Mahjong Friday (Japan)|✅||
 |Dynax|1990|7jigen|7jigen no Youseitachi - Mahjong 7 Dimensions (Japan)|✅||
 |Dynax|1990|jantouki|Jong Tou Ki (Japan)|||
 |Dynax|1990|mcnpshnt|Mahjong Campus Hunting (Japan)|||
-|Dynax|1990|mjifb|Mahjong If...?|||
+|Dynax|1990|mjifb|Mahjong If...?|✅|[F/F]|
 |Dynax|1991|mjangels|Mahjong Angels - Comic Theater Vol.2 (Japan)|||
 |Dynax|1991|mjcomv1|Mahjong Comic Gekijou Vol.1 (Japan)|||
 |Dynax|1991|mjdialq2|Mahjong Dial Q2 (Japan set 1)|||
 |Dynax|1991|mjvegasa|Mahjong Vegas (Japan, unprotected)|||
-|Dynax|1991|tenkai|Mahjong Tenkaigen (Japan)|||
+|Dynax|1991|tenkai|Mahjong Tenkaigen (Japan)|✅||
 |Dynax|1991|warahana|Warai no Hana Tenshi (Japan)|||
 |Dynax|1991|yarunara|Mahjong Yarunara (Japan)|||
 |Dynax|1992|cafetime|Mahjong Cafe Time|✅|[BET]|
@@ -72,7 +72,7 @@
 |Dynax / Yukiyoshi Tokoro|1990|neruton|Mahjong Neruton Haikujiradan (Japan, Rev. B?)|||
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
-|Fujic|1993|gal10ren|Mahjong Gal 10-renpatsu (Japan)|||
+|Fujic|1993|gal10ren|Mahjong Gal 10-renpatsu (Japan)|✅||
 |Fujic|1993|renaiclb|Mahjong Ren-ai Club (Japan)|||
 |Fujic / AV Japan|1994|mjegolf|Mahjong Erotica Golf (Japan)|||
 |Herb Home|2006|xyddzhh|Xingyun Dou Dizhu|➖|麻雀ゲームではないため対象外|
@@ -111,7 +111,7 @@
 |IGS|2005|xypdk|Xingyun Pao De Kuai (V106CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2006|tswxp|Taishan Wuxian Jiaqiang Ban (V101CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2007|mgcs3|Manguan Caishen 3 (V101CN)|➖|ゲームパッドで操作可能のため対象外|
-|Jaleco|1990|kakumei|Mahjong Kakumei (Japan)|||
+|Jaleco|1990|kakumei|Mahjong Kakumei (Japan)|✅||
 |Jaleco|1993|suchiesp|Idol Janshi Suchie-Pai Special (Japan)|✅||
 |Jaleco|1994|suchie2|Idol Janshi Suchie-Pai II (ver 1.1)|✅||
 |Jaleco|1995|akiss|Mahjong Angel Kiss (ver 1.0)|✅||
@@ -127,7 +127,7 @@
 |Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|||
 |Micronet|1997|vmahjong|Virtual Mahjong (J 961214 V1.000)|✅||
 |Micronet|1998|myfairld|Virtual Mahjong 2 - My Fair Lady (J 980608 V1.000)|❌|麻雀コントローラーの START ボタンが動作しない|
-|Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|||
+|Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|✅|[BET]|
 |Miki Syouji|1988|taiwanmb|Taiwan Mahjong (Japan 881208)|||
 |Miki Syouji|1989|kaguya2|Mahjong Kaguyahime Sono2 (Japan 890829)|||
 |Miki Syouji|1989|mjcamera|Mahjong Camera Kozou (Japan 881109, newer hardware)|||
@@ -141,8 +141,8 @@
 |Nichibutsu|1984|jngolady|Jangou Lady (Japan)|||
 |Nichibutsu|1984|ngtbunny|Night Bunny (Japan 840601 MRN 2-10)|||
 |Nichibutsu|1984|nightgal|Night Gal (Japan 840920 AG 1-00)|||
-|Nichibutsu|1985|pastelg|Pastel Gal (Japan 851224)|||
-|Nichibutsu|1986|citylove|City Love (Japan 860908)|||
+|Nichibutsu|1985|pastelg|Pastel Gal (Japan 851224)|✅||
+|Nichibutsu|1986|citylove|City Love (Japan 860908)|✅||
 |Nichibutsu|1986|crystal2|Crystal Gal 2 (Japan 860620)|||
 |Nichibutsu|1986|crystalg|Crystal Gal (Japan 860512)|||
 |Nichibutsu|1986|secolove|Second Love (Japan 861201)|||
@@ -246,14 +246,14 @@
 |Video System Co.|1988|nekkyoku|Rettou Juudan Nekkyoku Janshi - Higashi Nippon Hen (Japan)|||
 |Video System Co.|1989|mfunclub|Mahjong Fun Club - Idol Saizensen (Japan)|||
 |Video System Co.|1989|mjnatsu|Mahjong Natsu Monogatari (Japan)|✅||
-|Video System Co.|1990|daiyogen|Mahjong Daiyogen (Japan)|||
+|Video System Co.|1990|daiyogen|Mahjong Daiyogen (Japan)|✅||
 |Video System Co.|1991|fromance|Idol-Mahjong Final Romance (Japan)|✅||
 |Video System Co.|1991|nmsengen|Nekketsu Mahjong Sengen! AFTER 5 (Japan)|✅||
 |Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|||
 |Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|||
 |Video System Co.|1998|fromanc4|Taisen Mahjong Final Romance 4 (Japan)|⚠️|ゲーム画面で Tab → Video Options → Screen 0 Pixel Aspect (22:15) を選択して1画面化|
 |Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|||
-|Visco|1987|themj|The Mah-jong (Japan, set 1)|||
+|Visco|1987|themj|The Mah-jong (Japan, set 1)|✅||
 |Visco|1990|mjyuugi|Mahjong Yuugi (Japan set 1)|||
 |Visco|1991|ponchin|Mahjong Pon Chin Kan (Japan set 1)|||
 |Visco|1996|janjans1|Lovely Pop Mahjong JangJang Shimasho (Japan)|✅||
