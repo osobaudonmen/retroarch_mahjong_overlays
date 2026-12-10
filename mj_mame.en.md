@@ -80,12 +80,12 @@
 |Home Data|1987|mhgaiden|Mahjong Hourouki Gaiden (Japan)|||
 |Home Data|1988|mjclinic|Mahjong Clinic (Japan, set 1)|✅||
 |Home Data|1988|mjhokite|Mahjong Hourouki Okite (Japan)|✅||
-|Home Data|1988|mjjoship|Mahjong Joshi Pro-wres -Give up 5 byou mae- (Japan)|||
+|Home Data|1988|mjjoship|Mahjong Joshi Pro-wres -Give up 5 byou mae- (Japan)|✅||
 |Home Data|1988|mrokumei|Mahjong Rokumeikan (Japan)|✅||
-|Home Data|1989|mjkojink|Mahjong Kojinkyouju (Private Teacher) (Japan)|||
-|Home Data|1989|mjyougo|Mahjong-yougo no Kisotairyoku (Japan)|||
-|Home Data|1989|vitaminc|Mahjong Vitamin C (Japan)|||
-|Home Data|1990|lemnangl|Mahjong Lemon Angel (Japan)|||
+|Home Data|1989|mjkojink|Mahjong Kojinkyouju (Private Teacher) (Japan)|✅||
+|Home Data|1989|mjyougo|Mahjong-yougo no Kisotairyoku (Japan)|✅||
+|Home Data|1989|vitaminc|Mahjong Vitamin C (Japan)|✅||
+|Home Data|1990|lemnangl|Mahjong Lemon Angel (Japan)|✅||
 |Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|||
 |IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|[BET]|
 |IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅|[BET]|
