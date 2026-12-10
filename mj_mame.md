@@ -40,7 +40,7 @@
 |Dynax|1989|mjfriday|Mahjong Friday (Japan)|✅||
 |Dynax|1990|7jigen|7jigen no Youseitachi - Mahjong 7 Dimensions (Japan)|✅||
 |Dynax|1990|jantouki|Jong Tou Ki (Japan)|||
-|Dynax|1990|mcnpshnt|Mahjong Campus Hunting (Japan)|||
+|Dynax|1990|mcnpshnt|Mahjong Campus Hunting (Japan)|✅||
 |Dynax|1990|mjifb|Mahjong If...?|✅|[F/F]|
 |Dynax|1991|mjangels|Mahjong Angels - Comic Theater Vol.2 (Japan)|✅||
 |Dynax|1991|mjcomv1|Mahjong Comic Gekijou Vol.1 (Japan)|✅||
@@ -50,18 +50,18 @@
 |Dynax|1991|warahana|Warai no Hana Tenshi (Japan)|➖|花札ゲーム（麻雀ではないため対象外）|
 |Dynax|1991|yarunara|Mahjong Yarunara (Japan)|✅||
 |Dynax|1992|cafetime|Mahjong Cafe Time|✅|[BET]|
-|Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|||
-|Dynax|1993|mjmyorn2|Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00)|||
-|Dynax|1994|mjmyster|Mahjong The Mysterious World (Japan, set 1)|||
-|Dynax|1994|mjmyuniv|Mahjong The Mysterious Universe (Japan, D85)|||
+|Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|✅|[BET]|
+|Dynax|1993|mjmyorn2|Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00)|✅||
+|Dynax|1994|mjmyster|Mahjong The Mysterious World (Japan, set 1)|✅||
+|Dynax|1994|mjmyuniv|Mahjong The Mysterious Universe (Japan, D85)|✅||
 |Dynax|1994|mjreach|Mahjong Reach (Ver. 1.00, set 1)|||
-|Dynax|1995|mjdchuka|Maque Da Zhonghua Quan (Taiwan, D111)|||
-|Dynax|1995|mjschuka|Mahjong Super Dai Chuuka Ken (Japan, D115)|||
-|Dynax|1996|janptr96|Janputer '96 (Japan)|||
+|Dynax|1995|mjdchuka|Maque Da Zhonghua Quan (Taiwan, D111)|✅||
+|Dynax|1995|mjschuka|Mahjong Super Dai Chuuka Ken (Japan, D115)|✅||
+|Dynax|1996|janptr96|Janputer '96 (Japan)|✅||
 |Dynax|1996|majrjhdx|Mahjong Raijinhai DX (Ver. D105)|||
 |Dynax|1996|mjxysl|Majiang Xingyun Shenlong (China, D121)|✅|[BET]|
-|Dynax|1997|janptrsp|Janputer Special (Japan)|||
-|Dynax|1997|mjmyorntr|Mahjong The Mysterious Orient Returns (Japan, v1.00)|||
+|Dynax|1997|janptrsp|Janputer Special (Japan)|✅||
+|Dynax|1997|mjmyorntr|Mahjong The Mysterious Orient Returns (Japan, v1.00)|✅||
 |Dynax|1998|mjchuuka|Maque Zhonghua Ernu (Taiwan)|✅|[BET]|
 |Dynax|1999|jongtei|Mahjong Jong-Tei (Japan, NM532-01)|✅|[BET]|
 |Dynax / Face|1996|seljan2|Return of Sel Jan II (Japan, NM557)|✅|[BET]|
