@@ -167,5 +167,10 @@
     "status": "complete",
     "note_ja": "動作しない bnstars1 の代替",
     "note_en": "Alternative for non-working bnstars1"
+  },
+  "warahana": {
+    "status": "excluded",
+    "note_ja": "花札ゲーム（麻雀ではないため対象外）",
+    "note_en": "Hanafuda game (not a mahjong game)"
   }
 }

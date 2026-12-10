@@ -42,13 +42,13 @@
 |Dynax|1990|jantouki|Jong Tou Ki (Japan)|||
 |Dynax|1990|mcnpshnt|Mahjong Campus Hunting (Japan)|||
 |Dynax|1990|mjifb|Mahjong If...?|✅|[F/F]|
-|Dynax|1991|mjangels|Mahjong Angels - Comic Theater Vol.2 (Japan)|||
-|Dynax|1991|mjcomv1|Mahjong Comic Gekijou Vol.1 (Japan)|||
-|Dynax|1991|mjdialq2|Mahjong Dial Q2 (Japan set 1)|||
-|Dynax|1991|mjvegasa|Mahjong Vegas (Japan, unprotected)|||
+|Dynax|1991|mjangels|Mahjong Angels - Comic Theater Vol.2 (Japan)|✅||
+|Dynax|1991|mjcomv1|Mahjong Comic Gekijou Vol.1 (Japan)|✅||
+|Dynax|1991|mjdialq2|Mahjong Dial Q2 (Japan set 1)|✅||
+|Dynax|1991|mjvegasa|Mahjong Vegas (Japan, unprotected)|✅||
 |Dynax|1991|tenkai|Mahjong Tenkaigen (Japan)|✅||
-|Dynax|1991|warahana|Warai no Hana Tenshi (Japan)|||
-|Dynax|1991|yarunara|Mahjong Yarunara (Japan)|||
+|Dynax|1991|warahana|Warai no Hana Tenshi (Japan)|➖|Hanafuda game (not a mahjong game)|
+|Dynax|1991|yarunara|Mahjong Yarunara (Japan)|✅||
 |Dynax|1992|cafetime|Mahjong Cafe Time|✅|[BET]|
 |Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|||
 |Dynax|1993|mjmyorn2|Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00)|||
@@ -73,15 +73,15 @@
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
 |Fujic|1993|gal10ren|Mahjong Gal 10-renpatsu (Japan)|✅||
-|Fujic|1993|renaiclb|Mahjong Ren-ai Club (Japan)|||
-|Fujic / AV Japan|1994|mjegolf|Mahjong Erotica Golf (Japan)|||
+|Fujic|1993|renaiclb|Mahjong Ren-ai Club (Japan)|✅||
+|Fujic / AV Japan|1994|mjegolf|Mahjong Erotica Golf (Japan)|✅||
 |Herb Home|2006|xyddzhh|Xingyun Dou Dizhu|➖|Not a mahjong game|
 |Home Data|1987|hourouki|Mahjong Hourouki Part 1 - Seishun Hen (Japan)|||
 |Home Data|1987|mhgaiden|Mahjong Hourouki Gaiden (Japan)|||
-|Home Data|1988|mjclinic|Mahjong Clinic (Japan, set 1)|||
-|Home Data|1988|mjhokite|Mahjong Hourouki Okite (Japan)|||
+|Home Data|1988|mjclinic|Mahjong Clinic (Japan, set 1)|✅||
+|Home Data|1988|mjhokite|Mahjong Hourouki Okite (Japan)|✅||
 |Home Data|1988|mjjoship|Mahjong Joshi Pro-wres -Give up 5 byou mae- (Japan)|||
-|Home Data|1988|mrokumei|Mahjong Rokumeikan (Japan)|||
+|Home Data|1988|mrokumei|Mahjong Rokumeikan (Japan)|✅||
 |Home Data|1989|mjkojink|Mahjong Kojinkyouju (Private Teacher) (Japan)|||
 |Home Data|1989|mjyougo|Mahjong-yougo no Kisotairyoku (Japan)|||
 |Home Data|1989|vitaminc|Mahjong Vitamin C (Japan)|||
