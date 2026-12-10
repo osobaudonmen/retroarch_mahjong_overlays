@@ -63,6 +63,7 @@ EOF
 > [!NOTE]
 > - `input_overlay_auto_scale = "false"` は README の推奨設定（「オーバーレイの自動スケーリング」無効）を再現するための指定です。
 > - `landscape` レイヤー（`overlay0`）自体を確認したい場合は、`input_overlay` に元の `overlays/mahjong/mahjong_<rom>.cfg` を直接指定してください。
+> - **バックグラウンド実行（`Xvfb` 指定時）**: ユーザーが `Xvfb` を希望した場合は、`Xvfb :99 -screen 0 854x534x24 -nolisten tcp &` を起動し、RetroArch に `DISPLAY=:99 WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11 LIBGL_ALWAYS_SOFTWARE=1` を付与、`xdotool`（`windowfocus --sync`）と `import` も `DISPLAY=:99` で実行して、終了時に `Xvfb` も停止してください。
 
 ### RetroArch の起動
 

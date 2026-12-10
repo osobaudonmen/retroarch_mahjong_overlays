@@ -66,7 +66,30 @@ EOF
 - MAME: `WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11 retroarch -L ~/.config/retroarch/cores/mame_libretro.so --appendconfig /tmp/ra_measure.cfg <ROM_DIR>/mame/<rom>.7z`
 
 > [!NOTE]
-> `WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11` と `input_driver = "sdl2"` の組み合わせにすることで、`xdotool search --name "RetroArch"` でのウィンドウID取得、`xdotool keydown/keyup`（120ms 押下）によるキー入力、および `import -window "$WID"` での撮影が安定します。
+> `WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11` と `input_driver = "sdl2"` の組み合わせにすることで、`xdotool search --pid "$RA_PID"` でのウィンドウID取得、`xdotool keydown/keyup`（120ms 押下）によるキー入力、および `import -window "$WID"` での撮影が安定します。
+
+#### オプション: `Xvfb` バックグラウンド実行（ユーザー指定時・管理メニュー選択時）
+
+デスクトップにウィンドウを出さず裏で実行したい場合（別作業と並行したい場合）は、`Xvfb` 仮想ディスプレイを使用します：
+
+```bash
+Xvfb :99 -screen 0 854x534x24 -nolisten tcp > /tmp/xvfb.log 2>&1 &
+XVFB_PID=$!
+sleep 1
+
+DISPLAY=:99 WAYLAND_DISPLAY="" SDL_VIDEODRIVER=x11 LIBGL_ALWAYS_SOFTWARE=1 \
+  retroarch -L ~/.config/retroarch/cores/mame_libretro.so \
+  --appendconfig /tmp/ra_measure.cfg <ROM_DIR>/mame/<rom>.7z &
+RA_PID=$!
+
+WID=$(DISPLAY=:99 xdotool search --pid "$RA_PID" | head -n 1)
+DISPLAY=:99 xdotool windowfocus --sync "$WID"
+# キー送信・撮影もすべて DISPLAY=:99 を付けて実行する
+DISPLAY=:99 import -window "$WID" /tmp/<rom>_raw.png
+
+# 終了時は RetroArch と Xvfb の両方を終了する
+kill -9 $RA_PID $XVFB_PID 2>/dev/null || true
+```
 
 ### 2. 対局画面のスクリーンショット取得
 
