@@ -140,28 +140,28 @@
 |Nichibutsu|1983|jangou|Jangou (Japan)|✅||
 |Nichibutsu|1984|jngolady|Jangou Lady (Japan)|✅||
 |Nichibutsu|1984|ngtbunny|Night Bunny (Japan 840601 MRN 2-10)|||
-|Nichibutsu|1984|nightgal|Night Gal (Japan 840920 AG 1-00)|||
+|Nichibutsu|1984|nightgal|Night Gal (Japan 840920 AG 1-00)|✅||
 |Nichibutsu|1985|pastelg|Pastel Gal (Japan 851224)|✅||
 |Nichibutsu|1986|citylove|City Love (Japan 860908)|✅||
-|Nichibutsu|1986|crystal2|Crystal Gal 2 (Japan 860620)|||
-|Nichibutsu|1986|crystalg|Crystal Gal (Japan 860512)|||
+|Nichibutsu|1986|crystal2|Crystal Gal 2 (Japan 860620)|✅||
+|Nichibutsu|1986|crystalg|Crystal Gal (Japan 860512)|✅||
 |Nichibutsu|1986|secolove|Second Love (Japan 861201)|✅||
 |Nichibutsu|1987|bijokkoy|Bijokko Yume Monogatari (Japan 870925)|✅||
-|Nichibutsu|1987|housemn2|House Mannequin Roppongi Live hen (Japan 870418)|||
-|Nichibutsu|1987|housemnq|House Mannequin (Japan 870217)|||
+|Nichibutsu|1987|housemn2|House Mannequin Roppongi Live hen (Japan 870418)|✅||
+|Nichibutsu|1987|housemnq|House Mannequin (Japan 870217)|✅||
 |Nichibutsu|1987|iemoto|Iemoto (Japan 871020)|||
 |Nichibutsu|1987|ojousan|Ojousan (Japan 871204)|✅||
 |Nichibutsu|1987|seiha|Seiha (Japan 870725)|||
 |Nichibutsu|1988|bijokkog|Bijokko Gakuen (Japan 880116)|✅||
 |Nichibutsu|1988|hanamomo|Mahjong Hana no Momoko gumi (Japan 881201)|||
 |Nichibutsu|1988|korinai|Mahjong-zukino Korinai Menmen (Japan 880425)|||
-|Nichibutsu|1988|mjsikaku|Mahjong Shikaku (Japan 880908)|||
+|Nichibutsu|1988|mjsikaku|Mahjong Shikaku (Japan 880908)|✅||
 |Nichibutsu|1988|msjiken|Mahjong Satsujin Jiken (Japan 881017)|||
 |Nichibutsu|1988|telmahjn|Telephone Mahjong (Japan 890111)|||
-|Nichibutsu|1989|mcontest|Miss Mahjong Contest (Japan)|||
-|Nichibutsu|1989|mgmen89|Mahjong G-MEN'89 (Japan 890425)|||
-|Nichibutsu|1989|mjfocus|Mahjong Focus (Japan 890313)|||
-|Nichibutsu|1989|scandal|Scandal Mahjong (Japan 890213)|||
+|Nichibutsu|1989|mcontest|Miss Mahjong Contest (Japan)|✅||
+|Nichibutsu|1989|mgmen89|Mahjong G-MEN'89 (Japan 890425)|✅||
+|Nichibutsu|1989|mjfocus|Mahjong Focus (Japan 890313)|✅||
+|Nichibutsu|1989|scandal|Scandal Mahjong (Japan 890213)|✅||
 |Nichibutsu|1989|tokyogal|Tokyo Gal Zukan (Japan)|||
 |Nichibutsu|1989|triplew1|Mahjong Triple Wars (Japan)|✅||
 |Nichibutsu|1989|uchuuai|Mahjong Uchuu yori Ai wo komete (Japan)|||
