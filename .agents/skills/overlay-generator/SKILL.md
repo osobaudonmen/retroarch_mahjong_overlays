@@ -104,8 +104,9 @@ kill -9 $RA_PID $XVFB_PID 2>/dev/null || true
 - `ay`: A牌の上辺 Y
 - `w`: 1牌の幅（`(M牌右端X - A牌左端X) / 13`）
 - `h`: 1牌の高さ（`BOTTOM - TOP`）
-- `nx`: N牌（ツモ牌）の左辺 X
+- `nx`: N牌（ツモ牌）の左辺 X（上段に配置される場合は `ny` に上辺 Y を指定）
 - `buttons`: 画面表示や MAME/FBNeo 入力定義から `["bet"]`, `["ff"]` 等の要否を判定
+- **`pai_buttons`（ボタン重なり回避）**: 左右列の機能ボタン（`chi`, `pon`, `kan`, `extra0`, `reach`, `z`、各半径 `0.05×0.04`）が `tN`（特に `ny` 指定時）や重要 UI と重なる場合は、`pai_buttons` で空き領域（例: `extra0` 未使用時に `reach: [0.94, 0.4]`, `z: [0.94, 0.5]` へ詰める等）へ退避する。非4:3比率（縦2画面等）のビューポート算出式も含め、汎用調整ノウハウは [docs/ai_overlay_automation_and_improvements.md](../../../docs/ai_overlay_automation_and_improvements.md) 第5章を参照。
 
 [`templates/mahjong/games.json`](../../../templates/mahjong/games.json) に追記して生成を実行します：
 

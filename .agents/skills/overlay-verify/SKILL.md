@@ -92,6 +92,7 @@ EOF
    - **展開依存キー（確認対象外）**: `チー` / `ポン` / `カン` / `リーチ` / `アガリ` は手牌・河の展開次第のため実入力確認の対象外とし、配置・視認性のみ確認する。
 4. **ボタンの過不足・視認性・分類確認**:
    - 必要ボタンが揃っており、重要表示と致命的に重なっていないこと。
+   - **ボタン（`chi`, `pon`, `kan`, `extra0`, `reach`, `z`）が牌（特に `ny` 指定時の `tN`）や重要 HUD と致命的に重なっていないか確認し、被る場合は `games.json` の `pai_buttons` で空き領域へ調整すること**（汎用基準・退避パターンは [docs/ai_overlay_automation_and_improvements.md](../../../docs/ai_overlay_automation_and_improvements.md) 第5章を参照）。
    - 2画面モードの切替要否や特殊キー不足・プレイ不可要因が見つかった場合は、[templates/mahjong/game_meta.json](../../../templates/mahjong/game_meta.json) と個別詳細ページ（`docs/games/<rom>.md`・`docs/games/<rom>.en.md`）へ反映する。
 5. **後片付け**: テスト終了後は `retroarch` を終了し、`overlays/mahjong/_tmp_pai_<rom>.cfg` と `/tmp/ra_verify.cfg` 等の一時ファイルを必ず削除すること。
 

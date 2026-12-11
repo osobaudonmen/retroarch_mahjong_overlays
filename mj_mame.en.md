@@ -39,7 +39,7 @@
 |Dynax|1989|mjderngr|Mahjong Derringer (Japan)|✅||
 |Dynax|1989|mjfriday|Mahjong Friday (Japan)|✅||
 |Dynax|1990|7jigen|7jigen no Youseitachi - Mahjong 7 Dimensions (Japan)|✅||
-|Dynax|1990|jantouki|Jong Tou Ki (Japan)|||
+|Dynax|1990|jantouki|Jong Tou Ki (Japan)|✅||
 |Dynax|1990|mcnpshnt|Mahjong Campus Hunting (Japan)|✅||
 |Dynax|1990|mjifb|Mahjong If...?|✅|[F/F]|
 |Dynax|1991|mjangels|Mahjong Angels - Comic Theater Vol.2 (Japan)|✅||
@@ -65,19 +65,19 @@
 |Dynax|1998|mjchuuka|Maque Zhonghua Ernu (Taiwan)|✅|[BET]|
 |Dynax|1999|jongtei|Mahjong Jong-Tei (Japan, NM532-01)|✅|[BET]|
 |Dynax / Face|1996|seljan2|Return of Sel Jan II (Japan, NM557)|✅|[BET]|
-|Dynax / Face|1996|sryudens|Mahjong Seiryu Densetsu (Japan, NM502)|||
-|Dynax / Sigma|1996|dtoyoken|Mahjong Dai Touyouken (Japan)|||
+|Dynax / Face|1996|sryudens|Mahjong Seiryu Densetsu (Japan, NM502)|✅|[BET]|
+|Dynax / Sigma|1996|dtoyoken|Mahjong Dai Touyouken (Japan)|✅|[BET]|
 |Dynax / Sigma|1996|janshinp|Mahjong Janshin Plus (Japan)|✅|[BET]|
 |Dynax / Techno-Top / Techno-Planning|2002|daimyojn|Mahjong Daimyojin (Japan, T017-PB-00)|✅|[BET]|
-|Dynax / Yukiyoshi Tokoro|1990|neruton|Mahjong Neruton Haikujiradan (Japan, Rev. B?)|||
+|Dynax / Yukiyoshi Tokoro|1990|neruton|Mahjong Neruton Haikujiradan (Japan, Rev. B?)|✅||
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
 |Fujic|1993|gal10ren|Mahjong Gal 10-renpatsu (Japan)|✅||
 |Fujic|1993|renaiclb|Mahjong Ren-ai Club (Japan)|✅||
 |Fujic / AV Japan|1994|mjegolf|Mahjong Erotica Golf (Japan)|✅||
 |Herb Home|2006|xyddzhh|Xingyun Dou Dizhu|➖|Not a mahjong game|
-|Home Data|1987|hourouki|Mahjong Hourouki Part 1 - Seishun Hen (Japan)|||
-|Home Data|1987|mhgaiden|Mahjong Hourouki Gaiden (Japan)|||
+|Home Data|1987|hourouki|Mahjong Hourouki Part 1 - Seishun Hen (Japan)|✅||
+|Home Data|1987|mhgaiden|Mahjong Hourouki Gaiden (Japan)|✅||
 |Home Data|1988|mjclinic|Mahjong Clinic (Japan, set 1)|✅||
 |Home Data|1988|mjhokite|Mahjong Hourouki Okite (Japan)|✅||
 |Home Data|1988|mjjoship|Mahjong Joshi Pro-wres -Give up 5 byou mae- (Japan)|✅||
@@ -86,7 +86,7 @@
 |Home Data|1989|mjyougo|Mahjong-yougo no Kisotairyoku (Japan)|✅||
 |Home Data|1989|vitaminc|Mahjong Vitamin C (Japan)|✅||
 |Home Data|1990|lemnangl|Mahjong Lemon Angel (Japan)|✅||
-|Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|||
+|Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|✅||
 |IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|[BET]|
 |IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅|[BET]|
 |IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅|[BET]|
@@ -131,14 +131,14 @@
 |Miki Syouji|1988|taiwanmb|Taiwan Mahjong (Japan 881208)|||
 |Miki Syouji|1989|kaguya2|Mahjong Kaguyahime Sono2 (Japan 890829)|✅|[BET]|
 |Miki Syouji|1989|mjcamera|Mahjong Camera Kozou (Japan 881109, newer hardware)|✅||
-|Mitchell|1991?|mjikaga|Mahjong Ikaga Desu ka (Japan)|||
+|Mitchell|1991?|mjikaga|Mahjong Ikaga Desu ka (Japan)|✅||
 |Mitchell|1994|mirage|Mirage Youjuu Mahjongden (Japan)|✅||
 |Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)||NeoGeo can use Joystick via DIP switch|
 |Monolith Corp.|1991|bakatono|Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)||NeoGeo can use Joystick via DIP switch|
 |Nakanihon|1996|mjflove|Mahjong Fantasic Love (Japan)|||
 |Nichibutsu|1981|royalmj|Royal Mahjong (Japan, v1.13)|✅|[BET]|
-|Nichibutsu|1983|jangou|Jangou (Japan)|||
-|Nichibutsu|1984|jngolady|Jangou Lady (Japan)|||
+|Nichibutsu|1983|jangou|Jangou (Japan)|✅||
+|Nichibutsu|1984|jngolady|Jangou Lady (Japan)|✅||
 |Nichibutsu|1984|ngtbunny|Night Bunny (Japan 840601 MRN 2-10)|||
 |Nichibutsu|1984|nightgal|Night Gal (Japan 840920 AG 1-00)|||
 |Nichibutsu|1985|pastelg|Pastel Gal (Japan 851224)|✅||
