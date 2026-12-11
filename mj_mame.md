@@ -162,22 +162,22 @@
 |Nichibutsu|1989|mgmen89|Mahjong G-MEN'89 (Japan 890425)|✅||
 |Nichibutsu|1989|mjfocus|Mahjong Focus (Japan 890313)|✅||
 |Nichibutsu|1989|scandal|Scandal Mahjong (Japan 890213)|✅||
-|Nichibutsu|1989|tokyogal|Tokyo Gal Zukan (Japan)|||
+|Nichibutsu|1989|tokyogal|Tokyo Gal Zukan (Japan)|✅||
 |Nichibutsu|1989|triplew1|Mahjong Triple Wars (Japan)|✅||
-|Nichibutsu|1989|uchuuai|Mahjong Uchuu yori Ai wo komete (Japan)|||
+|Nichibutsu|1989|uchuuai|Mahjong Uchuu yori Ai wo komete (Japan)|✅||
 |Nichibutsu|1990|chinmoku|Mahjong Chinmoku no Hentai (Japan 900511)|✅||
 |Nichibutsu|1990|club90s|Mahjong CLUB 90's (set 1) (Japan 900919)|✅||
-|Nichibutsu|1990|mladyhtr|Mahjong The Lady Hunter (Japan 900509)|||
-|Nichibutsu|1990|ntopstar|Mahjong Nerae! Top Star (Japan)|||
+|Nichibutsu|1990|mladyhtr|Mahjong The Lady Hunter (Japan 900509)|✅||
+|Nichibutsu|1990|ntopstar|Mahjong Nerae! Top Star (Japan)|✅||
 |Nichibutsu|1990|pstadium|Mahjong Panic Stadium (Japan)|✅||
-|Nichibutsu|1990|triplew2|Mahjong Triple Wars 2 (Japan)|||
-|Nichibutsu|1991|mjgottsu|Mahjong Gottsu ee-kanji (Japan)|||
-|Nichibutsu|1991|mjgottub|Medal Mahjong Gottsu ee-kanji (Japan)|||
-|Nichibutsu|1991|mjlstory|Mahjong Jikken Love Story (Japan)|||
-|Nichibutsu|1991|ngpgal|Nekketsu Grand-Prix Gal (Japan)|||
+|Nichibutsu|1990|triplew2|Mahjong Triple Wars 2 (Japan)|✅||
+|Nichibutsu|1991|mjgottsu|Mahjong Gottsu ee-kanji (Japan)|✅||
+|Nichibutsu|1991|mjgottub|Medal Mahjong Gottsu ee-kanji (Japan)|✅|[BET]|
+|Nichibutsu|1991|mjlstory|Mahjong Jikken Love Story (Japan)|✅||
+|Nichibutsu|1991|ngpgal|Nekketsu Grand-Prix Gal (Japan)|✅||
 |Nichibutsu|1991|qmhayaku|Quiz-Mahjong Hayaku Yatteyo! (Japan)|||
 |Nichibutsu|1991|vanilla|Mahjong Vanilla Syndrome (Japan)|✅||
-|Nichibutsu|1992|koinomp|Mahjong Koi no Magic Potion (Japan)|||
+|Nichibutsu|1992|koinomp|Mahjong Koi no Magic Potion (Japan)|✅||
 |Nichibutsu|1992|mjkoiura|Mahjong Koi Uranai (Japan set 1)|||
 |Nichibutsu|1992|patimono|Mahjong Pachinko Monogatari (Japan)|||
 |Nichibutsu|1993|mkeibaou|Mahjong Keibaou (Japan)|||
