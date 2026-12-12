@@ -178,17 +178,17 @@
 |Nichibutsu|1991|qmhayaku|Quiz-Mahjong Hayaku Yatteyo! (Japan)|||
 |Nichibutsu|1991|vanilla|Mahjong Vanilla Syndrome (Japan)|✅||
 |Nichibutsu|1992|koinomp|Mahjong Koi no Magic Potion (Japan)|✅||
-|Nichibutsu|1992|mjkoiura|Mahjong Koi Uranai (Japan set 1)|||
-|Nichibutsu|1992|patimono|Mahjong Pachinko Monogatari (Japan)|||
-|Nichibutsu|1993|mkeibaou|Mahjong Keibaou (Japan)|||
-|Nichibutsu|1993|sailorws|Mahjong Sailor Wars (Japan set 1)|||
-|Nichibutsu|1993|wcatcher|Mahjong Wakuwaku Catcher (Japan)|||
-|Nichibutsu|1994|mhhonban|Mahjong Housoukyoku Honbanchuu (Japan)|||
-|Nichibutsu / AV Japan|1993|mjlaman|Mahjong La Man (Japan)|||
+|Nichibutsu|1992|mjkoiura|Mahjong Koi Uranai (Japan set 1)|✅||
+|Nichibutsu|1992|patimono|Mahjong Pachinko Monogatari (Japan)|✅||
+|Nichibutsu|1993|mkeibaou|Mahjong Keibaou (Japan)|✅||
+|Nichibutsu|1993|sailorws|Mahjong Sailor Wars (Japan set 1)|✅||
+|Nichibutsu|1993|wcatcher|Mahjong Wakuwaku Catcher (Japan)|✅||
+|Nichibutsu|1994|mhhonban|Mahjong Housoukyoku Honbanchuu (Japan)|✅||
+|Nichibutsu / AV Japan|1993|mjlaman|Mahjong La Man (Japan)|✅||
 |Nichibutsu / AV Japan / Miki Syouji|1993|pachiten|Medal Mahjong Pachi-Slot Tengoku (Japan)|✅|[BET]|
-|Nichibutsu / Kawakusu|1992|cmehyou|Mahjong Circuit no Mehyou (Japan)|||
-|Nichibutsu / Kawakusu|1992|mmehyou|Medal Mahjong Circuit no Mehyou (Japan)|||
-|Nichibutsu / T.R.Tec|1989|galkaika|Mahjong Gal no Kaika (Japan)|||
+|Nichibutsu / Kawakusu|1992|cmehyou|Mahjong Circuit no Mehyou (Japan)|✅||
+|Nichibutsu / Kawakusu|1992|mmehyou|Medal Mahjong Circuit no Mehyou (Japan)|✅|[BET]|
+|Nichibutsu / T.R.Tec|1989|galkaika|Mahjong Gal no Kaika (Japan)|✅||
 |Nichibutsu / T.R.Tec|1989|galkoku|Mahjong Gal no Kokuhaku (Japan, set 1)|||
 |Nichibutsu / Yoshimoto Kougyou|1994|yosimoto|Mahjong Yoshimoto Gekijou (Japan)|||
 |Nichibutsu / Yubis|1992|mjuraden|Mahjong Uranai Densetsu (Japan)|||
