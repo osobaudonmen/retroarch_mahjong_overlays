@@ -172,5 +172,10 @@
     "status": "excluded",
     "note_ja": "花札ゲーム（麻雀ではないため対象外）",
     "note_en": "Hanafuda game (not a mahjong game)"
+  },
+  "taiwanmb": {
+    "status": "excluded",
+    "note_ja": "17牌仕様（A〜Q）のため対象外",
+    "note_en": "17-tile layout (A-Q), not supported"
   }
 }

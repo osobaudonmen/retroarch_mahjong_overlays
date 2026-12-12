@@ -30,8 +30,8 @@
 |Dyna Electronics|1986|jongshin|Jong Shin (Japan)|✅|[BET]|
 |Dyna Electronics|1986|suzume|Watashiha Suzumechan (Japan)|✅|[BET]|
 |Dynax|1987|makaijan|Makaijan (Japan)|✅|[BET]|
-|Dynax|1987|mjdiplob|Mahjong Diplomat (Japan)|✅|[BET]|
-|Dynax|1987|tontonb|Tonton (Japan)|✅|[BET]|
+|Dynax|1987|mjdiplob|Mahjong Diplomat (Japan, V2)|✅|[BET]|
+|Dynax|1987|tontonb|Tonton (Japan, set 1)|✅|[BET]|
 |Dynax|1988|janyuki|Jong Yu Ki (Japan)|✅||
 |Dynax|1988|majs101b|Mahjong Studio 101 (Japan)|⚠️|[BET] Last Chance ボタン未対応|
 |Dynax|1988|mjapinky|Almond Pinky (Japan)|✅|[F/F]|
@@ -51,24 +51,10 @@
 |Dynax|1991|yarunara|Mahjong Yarunara (Japan)|✅||
 |Dynax|1992|cafetime|Mahjong Cafe Time|✅|[BET]|
 |Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|✅|[BET]|
-|Dynax|1993|mjmyorn2|Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00)|✅||
-|Dynax|1994|mjmyster|Mahjong The Mysterious World (Japan, set 1)|✅||
-|Dynax|1994|mjmyuniv|Mahjong The Mysterious Universe (Japan, D85)|✅||
-|Dynax|1994|mjreach|Mahjong Reach (Ver. 1.00, set 1)|||
-|Dynax|1995|mjdchuka|Maque Da Zhonghua Quan (Taiwan, D111)|✅||
-|Dynax|1995|mjschuka|Mahjong Super Dai Chuuka Ken (Japan, D115)|✅||
+|Dynax|1994|mjreach|Mahjong Reach (Ver. 1.00, set 1)|✅||
 |Dynax|1996|janptr96|Janputer '96 (Japan)|✅||
-|Dynax|1996|majrjhdx|Mahjong Raijinhai DX (Ver. D105)|||
-|Dynax|1996|mjxysl|Majiang Xingyun Shenlong (China, D121)|✅|[BET]|
+|Dynax|1996|majrjhdx|Mahjong Raijinhai DX (Ver. D105)|✅||
 |Dynax|1997|janptrsp|Janputer Special (Japan)|✅||
-|Dynax|1997|mjmyorntr|Mahjong The Mysterious Orient Returns (Japan, v1.00)|✅||
-|Dynax|1998|mjchuuka|Maque Zhonghua Ernu (Taiwan)|✅|[BET]|
-|Dynax|1999|jongtei|Mahjong Jong-Tei (Japan, NM532-01)|✅|[BET]|
-|Dynax / Face|1996|seljan2|Return of Sel Jan II (Japan, NM557)|✅|[BET]|
-|Dynax / Face|1996|sryudens|Mahjong Seiryu Densetsu (Japan, NM502)|✅|[BET]|
-|Dynax / Sigma|1996|dtoyoken|Mahjong Dai Touyouken (Japan)|✅|[BET]|
-|Dynax / Sigma|1996|janshinp|Mahjong Janshin Plus (Japan)|✅|[BET]|
-|Dynax / Techno-Top / Techno-Planning|2002|daimyojn|Mahjong Daimyojin (Japan, T017-PB-00)|✅|[BET]|
 |Dynax / Yukiyoshi Tokoro|1990|neruton|Mahjong Neruton Haikujiradan (Japan, Rev. B?)|✅||
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
@@ -90,16 +76,23 @@
 |IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|[BET]|
 |IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅|[BET]|
 |IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅|[BET]|
+|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|✅|[BET]|
+|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|✅|[BET]|
+|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|✅|[BET]|
+|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|✅|[BET]|
+|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|✅|[BET]|
 |IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|✅|[BET]|
 |IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|✅|[BET]|
 |IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|✅|[BET]|
 |IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|✅|[BET]|
 |IGS|1999|lthyp|Long Teng Hu Yao Duizhan Jiaqiang Ban (S104CN)|✅|[BET]|
 |IGS|1999|qlgs|Que Long Gaoshou (S501CN)|✅|[BET]|
-|IGS|1999|tarzanc|Tarzan Chuang Tian Guan (China, V109C, set 1)|➖|麻雀ゲームではないため対象外|
+|IGS|2000|mgfx|Manguan Fuxing (V104T)|✅|[BET]|
+|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅|[BET]|
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)||麻雀ゲームではないが麻雀コントローラーを使用|
 |IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅|[BET]|
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅|[BET]|
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|麻雀ゲームではない可能性が高いため対象外|
 |IGS|2003|tct2p|Tarzan Chuang Tian Guan 2 Jiaqiang Ban (V306CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2004|cjddz|Chaoji Dou Dizhu (V219CN)|➖|麻雀ゲームではないため対象外|
@@ -114,13 +107,13 @@
 |Jaleco|1990|kakumei|Mahjong Kakumei (Japan)|✅||
 |Jaleco|1993|suchiesp|Idol Janshi Suchie-Pai Special (Japan)|✅||
 |Jaleco|1994|suchie2|Idol Janshi Suchie-Pai II (ver 1.1)|✅||
-|Jaleco|1995|akiss|Mahjong Angel Kiss (ver 1.0)|✅||
-|Jaleco|1996|kirarast|Ryuusei Janshi Kirara Star|✅||
+|Jaleco|1995|akiss|Mahjong Angel Kiss (ver 1.0, 92047-01 version)|✅||
+|Jaleco|1996|kirarast|Ryuusei Janshi Kirara Star (ver 1.0, 92047-01 version)|✅||
 |Jaleco|1997|bnstars1|Vs. Janshi Brandnew Stars|✅||
 |Jem / Dyna Corp|1983|seljan|Sel-Jan (Japan)|✅|[BET]|
 |Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|✅||
-|Make Software / Elf / Media Trading|1995|dokyusei|Mahjong Doukyuusei|✅||
-|Make Software / Elf / Media Trading|1995|dokyusp|Mahjong Doukyuusei Special|✅||
+|Make Software / Elf / Media Trading|1995|dokyusei|Mahjong Doukyuusei (Japan)|✅||
+|Make Software / Elf / Media Trading|1995|dokyusp|Mahjong Doukyuusei Special (Japan)|✅||
 |MakeSoft|1997|gakusai|Mahjong Gakuensai (Japan, set 1)|✅||
 |MakeSoft|1998|gakusai2|Mahjong Gakuensai 2 (Japan)|✅||
 |Matoba|1991|mjprivat|Mahjong Private (Japan)|✅||
@@ -128,7 +121,7 @@
 |Micronet|1997|vmahjong|Virtual Mahjong (J 961214 V1.000)|✅||
 |Micronet|1998|myfairld|Virtual Mahjong 2 - My Fair Lady (J 980608 V1.000)|❌|麻雀コントローラーの START ボタンが動作しない|
 |Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|✅|[BET]|
-|Miki Syouji|1988|taiwanmb|Taiwan Mahjong (Japan 881208)|||
+|Miki Syouji|1988|taiwanmb|Taiwan Mahjong (Japan 881208)|➖|17牌仕様（A〜Q）のため対象外|
 |Miki Syouji|1989|kaguya2|Mahjong Kaguyahime Sono2 (Japan 890829)|✅|[BET]|
 |Miki Syouji|1989|mjcamera|Mahjong Camera Kozou (Japan 881109, newer hardware)|✅||
 |Mitchell|1991?|mjikaga|Mahjong Ikaga Desu ka (Japan)|✅||
@@ -183,7 +176,6 @@
 |Nichibutsu|1993|mkeibaou|Mahjong Keibaou (Japan)|✅||
 |Nichibutsu|1993|sailorws|Mahjong Sailor Wars (Japan set 1)|✅||
 |Nichibutsu|1993|wcatcher|Mahjong Wakuwaku Catcher (Japan)|✅||
-|Nichibutsu|1994|mhhonban|Mahjong Housoukyoku Honbanchuu (Japan)|✅||
 |Nichibutsu / AV Japan|1993|mjlaman|Mahjong La Man (Japan)|✅||
 |Nichibutsu / AV Japan / Miki Syouji|1993|pachiten|Medal Mahjong Pachi-Slot Tengoku (Japan)|✅|[BET]|
 |Nichibutsu / Kawakusu|1992|cmehyou|Mahjong Circuit no Mehyou (Japan)|✅||
@@ -192,9 +184,7 @@
 |Nichibutsu / T.R.Tec|1989|galkoku|Mahjong Gal no Kokuhaku (Japan, set 1)|✅||
 |Nichibutsu / Yoshimoto Kougyou|1994|yosimoto|Mahjong Yoshimoto Gekijou (Japan)|✅||
 |Nichibutsu / Yubis|1992|mjuraden|Mahjong Uranai Densetsu (Japan)|✅||
-|Nichibutsu / Yubis|1995|musobana|Musoubana (Japan)|||
 |Nichibutsu / Yubis / AV Japan|1992|janbari|Mahjong Janjan Baribari (Japan)|✅||
-|Nihon System|1998|mjreach1|Mahjong Reach Ippatsu (Japan, NM526-NSI)|✅|[BET]|
 |Nippon Mail Service|1982|mmahjong|Micom Mahjong|✅||
 |Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅|[BET]|
 |Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|✅|[BET]|
@@ -229,13 +219,11 @@
 |Sphinx|1994|psailor1|Bishoujo Janshi Pretty Sailor 18-kin (Japan)|✅||
 |Sphinx|1994|psailor2|Bishoujo Janshi Pretty Sailor 2 (Japan)|✅||
 |Sphinx|1995|otatidai|Disco Mahjong Otachidai no Okite (Japan)|✅||
-|Sphinx / AV Japan|1994|4psimasy|Mahjong 4P Shimasho (Japan)|✅||
 |Sphinx / AV Japan|1994|imekura|Imekura Mahjong (Japan)|✅||
 |Sphinx / AV Japan|1994|mscoutm|Mahjong Scout Man (Japan)|✅||
 |Spirit|1995|dunhuang|Mahjong Dunhuang|✅|[BET]|
 |System Service|1988|idolmj|Idol-Mahjong Housoukyoku (Japan)|✅||
-|Taito Corporation|1990|mjnquest|Mahjong Quest (Japan)|✅||
-|Techno-Top|2000|mjgnight|Mahjong Gorgeous Night (Japan, TSM003-01)|✅|[BET]|
+|Taito|1990|mjnquest|Mahjong Quest (Japan)|✅||
 |Toaplan|1986|mjsister|Mahjong Sisters (Japan)|✅||
 |V-System Co.|1986|ojankoc|Ojanko Club (Japan, Program Ver. 1.3, set 1)|✅||
 |V-System Co.|1986|ojankoy|Ojanko Yakata (Japan)|✅||
@@ -254,7 +242,7 @@
 |Video System Co.|1998|fromanc4|Taisen Mahjong Final Romance 4 (Japan)|⚠️|ゲーム画面で Tab → Video Options → Screen 0 Pixel Aspect (22:15) を選択して1画面化|
 |Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|✅||
 |Visco|1987|themj|The Mah-jong (Japan, set 1)|✅||
-|Visco|1990|mjyuugi|Mahjong Yuugi (Japan set 1)|||
+|Visco|1990|mjyuugi|Mahjong Yuugi (Japan set 1)|✅||
 |Visco|1991|ponchin|Mahjong Pon Chin Kan (Japan set 1)|||
 |Visco|1996|janjans1|Lovely Pop Mahjong JangJang Shimasho (Japan)|✅||
 |Visco|1997|koikois2|Koi Koi Shimasho 2 - Super Real Hanafuda (Japan)|➖|ゲームパッドモード対応のため対象外|
@@ -269,7 +257,7 @@
 |Yubis / T.System|1999|yujan|Yu-Jan|✅||
 |Yuga|1988|mgakuen|Mahjong Gakuen|✅||
 |Yuga|1990|marukin|Super Marukin-Ban (Japan 911128)|✅||
-|Yuki Enterprise|2005|touryuu|Touryuumon (V1.1)?|➖|麻雀ゲームではないため対象外|
+|Yuki Enterprise|2005|touryuu|Touryuumon (V1.1, Apr 14 2005)|➖|麻雀ゲームではないため対象外|
 |bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅|[BET]|
 |bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|✅||
 
