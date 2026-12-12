@@ -20,8 +20,11 @@ $defaultPaiButtons = [
 
 foreach ($games as $name => $pos) {
     $ny = isset($rawGames[$name]['ny']) ? (float)$rawGames[$name]['ny'] : null;
-    $overlay1 = createOverlay(1, $pos[0], $pos[1], $pos[2], $pos[3], $pos[4], $pos[5], $pos[6], $ny);
-    $overlay4 = createOverlay(4, $pos[0], $pos[1], $pos[2], $pos[3], $pos[4], $pos[5], $pos[6], $ny);
+    $nw = isset($rawGames[$name]['nw']) ? (float)$rawGames[$name]['nw'] / 2 : null;
+    $nh = isset($rawGames[$name]['nh']) ? (float)$rawGames[$name]['nh'] / 2 : null;
+    $nxCenter = ($nw !== null && isset($rawGames[$name]['nx'])) ? (float)$rawGames[$name]['nx'] + $nw : $pos[6];
+    $overlay1 = createOverlay(1, $pos[0], $pos[1], $pos[2], $pos[3], $pos[4], $pos[5], $nxCenter, $ny, $nw, $nh);
+    $overlay4 = createOverlay(4, $pos[0], $pos[1], $pos[2], $pos[3], $pos[4], $pos[5], $nxCenter, $ny, $nw, $nh);
     $cfg = str_replace(['%OVERLAY1%', '%OVERLAY4%'], [$overlay1, $overlay4], $tmpl);
 
     $btnOverrides = $rawGames[$name]['pai_buttons'] ?? [];
@@ -76,19 +79,21 @@ foreach ($games as $name => $pos) {
     file_put_contents($file, $cfg);
 }
 
-function createOverlay($n, $ox, $dx, $oy, $dy, $w, $h, $nx, $ny = null)
+function createOverlay($n, $ox, $dx, $oy, $dy, $w, $h, $nx, $ny = null, $nw = null, $nh = null)
 {
     $text = '';
     for ($i = 0; $i < 14; $i++) {
+        $tileW = ($i === 13 && $nw !== null) ? $nw : $w;
+        $tileH = ($i === 13 && $nh !== null) ? $nh : ($h === 0 ? 1.0 - $oy : $h);
         $text .= sprintf(
             "overlay%d_desc%d = \"retrok_%s,%0.6f,%0.6f,rect,%0.6f,%0.6f\"\n",
             $n,
             $i,
             chr(ord('a') + $i),
             $i === 13 && $nx !== 0 ? $nx : $ox + $dx * $i,
-            $i === 13 && $ny !== null ? $ny + $h : $oy + $dy * $i,
-            $w,
-            $h === 0 ? 1.0 - $oy : $h
+            $i === 13 && $ny !== null ? $ny + $tileH : $oy + $dy * $i,
+            $tileW,
+            $tileH
         );
     }
     return $text;

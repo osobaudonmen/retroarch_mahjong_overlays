@@ -117,7 +117,7 @@
 |Jaleco|1995|akiss|Mahjong Angel Kiss (ver 1.0)|✅||
 |Jaleco|1996|kirarast|Ryuusei Janshi Kirara Star|✅||
 |Jaleco|1997|bnstars1|Vs. Janshi Brandnew Stars|✅||
-|Jem / Dyna Corp|1983|seljan|Sel-Jan (Japan)|||
+|Jem / Dyna Corp|1983|seljan|Sel-Jan (Japan)|✅|[BET]|
 |Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|✅||
 |Make Software / Elf / Media Trading|1995|dokyusei|Mahjong Doukyuusei|✅||
 |Make Software / Elf / Media Trading|1995|dokyusp|Mahjong Doukyuusei Special|✅||
@@ -135,11 +135,11 @@
 |Mitchell|1994|mirage|Mirage Youjuu Mahjongden (Japan)|✅||
 |Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)||NeoGeo can use Joystick via DIP switch|
 |Monolith Corp.|1991|bakatono|Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)||NeoGeo can use Joystick via DIP switch|
-|Nakanihon|1996|mjflove|Mahjong Fantasic Love (Japan)|||
+|Nakanihon|1996|mjflove|Mahjong Fantasic Love (Japan)|✅||
 |Nichibutsu|1981|royalmj|Royal Mahjong (Japan, v1.13)|✅|[BET]|
 |Nichibutsu|1983|jangou|Jangou (Japan)|✅||
 |Nichibutsu|1984|jngolady|Jangou Lady (Japan)|✅||
-|Nichibutsu|1984|ngtbunny|Night Bunny (Japan 840601 MRN 2-10)|||
+|Nichibutsu|1984|ngtbunny|Night Bunny (Japan 840601 MRN 2-10)|✅||
 |Nichibutsu|1984|nightgal|Night Gal (Japan 840920 AG 1-00)|✅||
 |Nichibutsu|1985|pastelg|Pastel Gal (Japan 851224)|✅||
 |Nichibutsu|1986|citylove|City Love (Japan 860908)|✅||
@@ -149,15 +149,15 @@
 |Nichibutsu|1987|bijokkoy|Bijokko Yume Monogatari (Japan 870925)|✅||
 |Nichibutsu|1987|housemn2|House Mannequin Roppongi Live hen (Japan 870418)|✅||
 |Nichibutsu|1987|housemnq|House Mannequin (Japan 870217)|✅||
-|Nichibutsu|1987|iemoto|Iemoto (Japan 871020)|||
+|Nichibutsu|1987|iemoto|Iemoto (Japan 871020)|✅||
 |Nichibutsu|1987|ojousan|Ojousan (Japan 871204)|✅||
 |Nichibutsu|1987|seiha|Seiha (Japan 870725)|||
 |Nichibutsu|1988|bijokkog|Bijokko Gakuen (Japan 880116)|✅||
-|Nichibutsu|1988|hanamomo|Mahjong Hana no Momoko gumi (Japan 881201)|||
-|Nichibutsu|1988|korinai|Mahjong-zukino Korinai Menmen (Japan 880425)|||
+|Nichibutsu|1988|hanamomo|Mahjong Hana no Momoko gumi (Japan 881201)|✅||
+|Nichibutsu|1988|korinai|Mahjong-zukino Korinai Menmen (Japan 880425)|✅||
 |Nichibutsu|1988|mjsikaku|Mahjong Shikaku (Japan 880908)|✅||
-|Nichibutsu|1988|msjiken|Mahjong Satsujin Jiken (Japan 881017)|||
-|Nichibutsu|1988|telmahjn|Telephone Mahjong (Japan 890111)|||
+|Nichibutsu|1988|msjiken|Mahjong Satsujin Jiken (Japan 881017)|✅||
+|Nichibutsu|1988|telmahjn|Telephone Mahjong (Japan 890111)|✅||
 |Nichibutsu|1989|mcontest|Miss Mahjong Contest (Japan)|✅||
 |Nichibutsu|1989|mgmen89|Mahjong G-MEN'89 (Japan 890425)|✅||
 |Nichibutsu|1989|mjfocus|Mahjong Focus (Japan 890313)|✅||
@@ -175,7 +175,7 @@
 |Nichibutsu|1991|mjgottub|Medal Mahjong Gottsu ee-kanji (Japan)|✅|[BET]|
 |Nichibutsu|1991|mjlstory|Mahjong Jikken Love Story (Japan)|✅||
 |Nichibutsu|1991|ngpgal|Nekketsu Grand-Prix Gal (Japan)|✅||
-|Nichibutsu|1991|qmhayaku|Quiz-Mahjong Hayaku Yatteyo! (Japan)|||
+|Nichibutsu|1991|qmhayaku|Quiz-Mahjong Hayaku Yatteyo! (Japan)|✅||
 |Nichibutsu|1991|vanilla|Mahjong Vanilla Syndrome (Japan)|✅||
 |Nichibutsu|1992|koinomp|Mahjong Koi no Magic Potion (Japan)|✅||
 |Nichibutsu|1992|mjkoiura|Mahjong Koi Uranai (Japan set 1)|✅||
@@ -189,7 +189,7 @@
 |Nichibutsu / Kawakusu|1992|cmehyou|Mahjong Circuit no Mehyou (Japan)|✅||
 |Nichibutsu / Kawakusu|1992|mmehyou|Medal Mahjong Circuit no Mehyou (Japan)|✅|[BET]|
 |Nichibutsu / T.R.Tec|1989|galkaika|Mahjong Gal no Kaika (Japan)|✅||
-|Nichibutsu / T.R.Tec|1989|galkoku|Mahjong Gal no Kokuhaku (Japan, set 1)|||
+|Nichibutsu / T.R.Tec|1989|galkoku|Mahjong Gal no Kokuhaku (Japan, set 1)|✅||
 |Nichibutsu / Yoshimoto Kougyou|1994|yosimoto|Mahjong Yoshimoto Gekijou (Japan)|||
 |Nichibutsu / Yubis|1992|mjuraden|Mahjong Uranai Densetsu (Japan)|||
 |Nichibutsu / Yubis|1995|musobana|Musoubana (Japan)|||
