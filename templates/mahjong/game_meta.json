@@ -177,5 +177,17 @@
     "status": "excluded",
     "note_ja": "17牌仕様（A〜Q）のため対象外",
     "note_en": "17-tile layout (A-Q), not supported"
+  },
+  "bakatono": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外（MAME では DIP スイッチ設定が必要）",
+    "note_en": "Gamepad can be used (DIP switch setup needed in MAME)"
+  },
+  "minasan": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外（MAME では DIP スイッチ設定が必要）",
+    "note_en": "Gamepad can be used (DIP switch setup needed in MAME)"
   }
 }

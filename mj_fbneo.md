@@ -13,8 +13,8 @@
 |Jaleco|1997|bnstars|Vs. Janshi Brandnew Stars (Ver 1.1, MegaSystem 32 Version)|✅|動作しない bnstars1 の代替|
 |Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|✅||
 |Mitchell|1994|mirage|Mirage Youjuu Mahjongden (Japan)|✅||
-|Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)||NeoGeo は DIP スイッチでジョイスティック操作も可|
-|Monolith Corp.|1991|bakatono|Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)||NeoGeo は DIP スイッチでジョイスティック操作も可|
+|Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)|➖|ゲームパッドで操作可能のため対象外（MAME では DIP スイッチ設定が必要） / [詳細](docs/games/minasan.md)|
+|Monolith Corp.|1991|bakatono|Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)|➖|ゲームパッドで操作可能のため対象外（MAME では DIP スイッチ設定が必要） / [詳細](docs/games/bakatono.md)|
 |Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|✅||
 |Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|✅||
 |Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|✅||

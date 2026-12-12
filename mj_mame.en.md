@@ -126,8 +126,8 @@
 |Miki Syouji|1989|mjcamera|Mahjong Camera Kozou (Japan 881109, newer hardware)|✅||
 |Mitchell|1991?|mjikaga|Mahjong Ikaga Desu ka (Japan)|✅||
 |Mitchell|1994|mirage|Mirage Youjuu Mahjongden (Japan)|✅||
-|Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)||NeoGeo can use Joystick via DIP switch|
-|Monolith Corp.|1991|bakatono|Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)||NeoGeo can use Joystick via DIP switch|
+|Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)|➖|Gamepad can be used (DIP switch setup needed in MAME) / [Details](docs/games/minasan.en.md)|
+|Monolith Corp.|1991|bakatono|Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)|➖|Gamepad can be used (DIP switch setup needed in MAME) / [Details](docs/games/bakatono.en.md)|
 |Nakanihon|1996|mjflove|Mahjong Fantasic Love (Japan)|✅||
 |Nichibutsu|1981|royalmj|Royal Mahjong (Japan, v1.13)|✅|[BET]|
 |Nichibutsu|1983|jangou|Jangou (Japan)|✅||
