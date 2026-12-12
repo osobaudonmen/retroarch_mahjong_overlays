@@ -151,7 +151,7 @@
 |Nichibutsu|1987|housemnq|House Mannequin (Japan 870217)|✅||
 |Nichibutsu|1987|iemoto|Iemoto (Japan 871020)|✅||
 |Nichibutsu|1987|ojousan|Ojousan (Japan 871204)|✅||
-|Nichibutsu|1987|seiha|Seiha (Japan 870725)|||
+|Nichibutsu|1987|seiha|Seiha (Japan 870725)|✅||
 |Nichibutsu|1988|bijokkog|Bijokko Gakuen (Japan 880116)|✅||
 |Nichibutsu|1988|hanamomo|Mahjong Hana no Momoko gumi (Japan 881201)|✅||
 |Nichibutsu|1988|korinai|Mahjong-zukino Korinai Menmen (Japan 880425)|✅||
@@ -190,29 +190,29 @@
 |Nichibutsu / Kawakusu|1992|mmehyou|Medal Mahjong Circuit no Mehyou (Japan)|✅|[BET]|
 |Nichibutsu / T.R.Tec|1989|galkaika|Mahjong Gal no Kaika (Japan)|✅||
 |Nichibutsu / T.R.Tec|1989|galkoku|Mahjong Gal no Kokuhaku (Japan, set 1)|✅||
-|Nichibutsu / Yoshimoto Kougyou|1994|yosimoto|Mahjong Yoshimoto Gekijou (Japan)|||
-|Nichibutsu / Yubis|1992|mjuraden|Mahjong Uranai Densetsu (Japan)|||
+|Nichibutsu / Yoshimoto Kougyou|1994|yosimoto|Mahjong Yoshimoto Gekijou (Japan)|✅||
+|Nichibutsu / Yubis|1992|mjuraden|Mahjong Uranai Densetsu (Japan)|✅||
 |Nichibutsu / Yubis|1995|musobana|Musoubana (Japan)|||
-|Nichibutsu / Yubis / AV Japan|1992|janbari|Mahjong Janjan Baribari (Japan)|||
+|Nichibutsu / Yubis / AV Japan|1992|janbari|Mahjong Janjan Baribari (Japan)|✅||
 |Nihon System|1998|mjreach1|Mahjong Reach Ippatsu (Japan, NM526-NSI)|✅|[BET]|
-|Nippon Mail Service|1982|mmahjong|Micom Mahjong|||
+|Nippon Mail Service|1982|mmahjong|Micom Mahjong|✅||
 |Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅|[BET]|
-|Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|||
+|Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|✅|[BET]|
 |Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|✅||
 |Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|✅||
 |Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|✅||
 |Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|✅||
 |Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|✅||
 |Psikyo|2002|mjgtaste|Mahjong G-Taste|✅||
-|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|||
-|Royal Denshi|1984|royalqn|Royal Queen (Japan 841010 RQ 0-07)|||
+|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|✅|[BET]|
+|Royal Denshi|1984|royalqn|Royal Queen (Japan 841010 RQ 0-07)|✅||
 |Sammy|1995|hypreact|Mahjong Hyper Reaction (Japan)|➖|ゲームパッドモード対応のため対象外|
 |Sammy|1997|hypreac2|Mahjong Hyper Reaction 2 (Japan)|➖|ゲームパッドモード対応のため対象外|
-|Sanritsu|1983|jantotsu|4nin-uchi Mahjong Jantotsu|||
+|Sanritsu|1983|jantotsu|4nin-uchi Mahjong Jantotsu|✅||
 |Sanritsu|1986|mjkjidai|Mahjong Kyou Jidai (Japan)|✅||
 |Sanritsu|1987|chinsan|Ganbare Chinsan Ooshoubu (MC-8123A, 317-5012)|✅||
-|Sega|1992|mahmajn|Tokoro San no MahMahjan (Japan, ROM Based)|||
-|Sega|1994|mahmajn2|Tokoro San no MahMahjan 2 (Japan, ROM Based)|||
+|Sega|1992|mahmajn|Tokoro San no MahMahjan (Japan, ROM Based)|✅||
+|Sega|1994|mahmajn2|Tokoro San no MahMahjan 2 (Japan, ROM Based)|✅||
 |Seibu Kaihatsu|1996|ejanhs|E Jong High School (Japan)|✅||
 |Seibu Kaihatsu|1999|ejsakura|E-Jan Sakurasou (Japan, SYS386F V2.0)|✅||
 |Seibu Kaihatsu (Tecmo license)|1991|goodejan|Good E Jong -Kachinuki Mahjong Syoukin Oh!!- (set 1)|✅||
@@ -236,15 +236,15 @@
 |System Service|1988|idolmj|Idol-Mahjong Housoukyoku (Japan)|✅||
 |Taito Corporation|1990|mjnquest|Mahjong Quest (Japan)|✅||
 |Techno-Top|2000|mjgnight|Mahjong Gorgeous Night (Japan, TSM003-01)|✅|[BET]|
-|Toaplan|1986|mjsister|Mahjong Sisters (Japan)|||
-|V-System Co.|1986|ojankoc|Ojanko Club (Japan, Program Ver. 1.3, set 1)|||
-|V-System Co.|1986|ojankoy|Ojanko Yakata (Japan)|||
+|Toaplan|1986|mjsister|Mahjong Sisters (Japan)|✅||
+|V-System Co.|1986|ojankoc|Ojanko Club (Japan, Program Ver. 1.3, set 1)|✅||
+|V-System Co.|1986|ojankoy|Ojanko Yakata (Japan)|✅||
 |V-System Co.|1987|ccasino|Chinese Casino (Japan)|✅||
-|V-System Co.|1987|ojanko2|Ojanko Yakata 2bankan (Japan)|||
-|V-System Co.|1988|ojankohs|Ojanko High School (Japan)|||
-|Victory L.L.C.|1988|mayumi|Kiki-Ippatsu Mayumi-chan|||
-|Video System Co.|1988|nekkyoku|Rettou Juudan Nekkyoku Janshi - Higashi Nippon Hen (Japan)|||
-|Video System Co.|1989|mfunclub|Mahjong Fun Club - Idol Saizensen (Japan)|||
+|V-System Co.|1987|ojanko2|Ojanko Yakata 2bankan (Japan)|✅||
+|V-System Co.|1988|ojankohs|Ojanko High School (Japan)|✅||
+|Victory L.L.C.|1988|mayumi|Kiki-Ippatsu Mayumi-chan|✅||
+|Video System Co.|1988|nekkyoku|Rettou Juudan Nekkyoku Janshi - Higashi Nippon Hen (Japan)|✅||
+|Video System Co.|1989|mfunclub|Mahjong Fun Club - Idol Saizensen (Japan)|✅||
 |Video System Co.|1989|mjnatsu|Mahjong Natsu Monogatari (Japan)|✅||
 |Video System Co.|1990|daiyogen|Mahjong Daiyogen (Japan)|✅||
 |Video System Co.|1991|fromance|Idol-Mahjong Final Romance (Japan)|✅||
@@ -252,7 +252,7 @@
 |Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|||
 |Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|||
 |Video System Co.|1998|fromanc4|Taisen Mahjong Final Romance 4 (Japan)|⚠️|ゲーム画面で Tab → Video Options → Screen 0 Pixel Aspect (22:15) を選択して1画面化|
-|Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|||
+|Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|✅||
 |Visco|1987|themj|The Mah-jong (Japan, set 1)|✅||
 |Visco|1990|mjyuugi|Mahjong Yuugi (Japan set 1)|||
 |Visco|1991|ponchin|Mahjong Pon Chin Kan (Japan set 1)|||
@@ -261,16 +261,16 @@
 |Visco|2000|janjans2|Lovely Pop Mahjong JangJang Shimasho 2 (Japan)|✅||
 |Warashi / Mahjong Kobo / Taito|1999|mahjngoh|Mahjong Oh (V2.06J 1999/11/23 08:52:22)|||
 |Warashi / Mahjong Kobo / Taito|2001|usagi|Usagi (V2.02J 2001/10/02 12:41:19)|||
-|White Board|1987|dakkochn|DakkoChan House (MC-8123B, 317-5014)|||
+|White Board|1987|dakkochn|DakkoChan House (MC-8123B, 317-5014)|✅||
 |White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|✅||
-|Windom|1992?|jogakuen|Mahjong Jogakuen (Japan)|||
-|Windom|1993|jituroku|Jitsuroku Maru-chi Mahjong (Japan)|||
-|Xex|1986?|mjclub|Mahjong Club (Japan)|||
+|Windom|1992?|jogakuen|Mahjong Jogakuen (Japan)|✅||
+|Windom|1993|jituroku|Jitsuroku Maru-chi Mahjong (Japan)|✅||
+|Xex|1986?|mjclub|Mahjong Club (Japan)|✅|[BET]|
 |Yubis / T.System|1999|yujan|Yu-Jan|✅||
 |Yuga|1988|mgakuen|Mahjong Gakuen|✅||
 |Yuga|1990|marukin|Super Marukin-Ban (Japan 911128)|✅||
 |Yuki Enterprise|2005|touryuu|Touryuumon (V1.1)?|➖|麻雀ゲームではないため対象外|
-|bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|||
+|bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅|[BET]|
 |bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|✅||
 
 <!-- /mame_games -->
