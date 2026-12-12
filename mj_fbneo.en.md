@@ -20,7 +20,7 @@
 |Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|✅||
 |Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|✅||
 |Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|✅||
-|SNK|1990|mahretsu|Mahjong Kyo Retsuden (NGM-004 ~ NGH-004)||NeoGeo can use Joystick via DIP switch|
+|SNK|1990|mahretsu|Mahjong Kyo Retsuden (NGM-004 ~ NGH-004)|➖|Gamepad can be used (Joystick enabled by default) / [Details](docs/games/mahretsu.en.md)|
 |Sammy|1995|hypreact|Mahjong Hyper Reaction (Japan)|➖|Gamepad mode available, so not needed|
 |Sammy|1997|hypreac2|Mahjong Hyper Reaction 2 (Japan)|➖|Gamepad mode available, so not needed|
 |Sanritsu|1986|mjkjidai|Mahjong Kyou Jidai (Japan)|✅||

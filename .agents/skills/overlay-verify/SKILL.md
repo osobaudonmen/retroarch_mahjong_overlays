@@ -18,6 +18,7 @@ description: 既存または生成済みの麻雀オーバーレイ（overlays/m
 
 - ROM ディレクトリ（`config/avd.local.json` の `rom_dir_host` 等）は **完全に読み取り専用（非破壊）** として扱うこと。
 - 個人の `~/.config/retroarch/retroarch.cfg` は書き換えず、一時設定は `/tmp/` に作成して `--appendconfig` で渡すこと（必ず `config_save_on_exit = "false"` を含めること）。
+- ローカルの `saves/MAME/mame/cfg/<rom>.cfg` や `nvram/<rom>/` 等に非デフォルト設定が残っていると挙動が変わるため、異常時は設定がデフォルト状態になっているか確認し、必要に応じて一時的な `savefile_directory` 等を使ってデフォルト状態から検証すること。
 
 ---
 
@@ -104,6 +105,7 @@ EOF
 
 - 報告書: `reports/verify_<rom>.md`
 - 画像: `reports/images/<rom>_pai_live.png`, `reports/images/<rom>_pai_hitbox.png`
+- **2画面構成のゲームの場合**: 設定で1人プレイヤー向けの1画面表示にできる場合は、**2画面表示（デフォルト状態）** のスクリーンショット（例: `reports/images/<rom>_dual.png`）と **1画面化表示**（`<rom>_pai_live.png` / `<rom>_pai_hitbox.png`）の**両方**を検証レポート内にインライン掲載すること（可能であれば1画面化前後の比較が分かるように載せる）。
 
 ---
 

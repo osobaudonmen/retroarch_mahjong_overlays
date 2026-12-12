@@ -117,7 +117,7 @@
 |MakeSoft|1997|gakusai|Mahjong Gakuensai (Japan, set 1)|✅||
 |MakeSoft|1998|gakusai2|Mahjong Gakuensai 2 (Japan)|✅||
 |Matoba|1991|mjprivat|Mahjong Private (Japan)|✅||
-|Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|||
+|Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|⚠️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化 / [詳細](docs/games/tmmjprd.md)|
 |Micronet|1997|vmahjong|Virtual Mahjong (J 961214 V1.000)|✅||
 |Micronet|1998|myfairld|Virtual Mahjong 2 - My Fair Lady (J 980608 V1.000)|❌|麻雀コントローラーの START ボタンが動作しない|
 |Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|✅|[BET]|
@@ -237,8 +237,8 @@
 |Video System Co.|1990|daiyogen|Mahjong Daiyogen (Japan)|✅||
 |Video System Co.|1991|fromance|Idol-Mahjong Final Romance (Japan)|✅||
 |Video System Co.|1991|nmsengen|Nekketsu Mahjong Sengen! AFTER 5 (Japan)|✅||
-|Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|||
-|Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|||
+|Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|⚠️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化 / [詳細](docs/games/fromanc2.md)|
+|Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|⚠️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化 / [詳細](docs/games/fromancr.md)|
 |Video System Co.|1998|fromanc4|Taisen Mahjong Final Romance 4 (Japan)|⚠️|ゲーム画面で Tab → Video Options → Screen 0 Pixel Aspect (22:15) を選択して1画面化|
 |Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|✅||
 |Visco|1987|themj|The Mah-jong (Japan, set 1)|✅||

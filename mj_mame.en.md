@@ -117,7 +117,7 @@
 |MakeSoft|1997|gakusai|Mahjong Gakuensai (Japan, set 1)|✅||
 |MakeSoft|1998|gakusai2|Mahjong Gakuensai 2 (Japan)|✅||
 |Matoba|1991|mjprivat|Mahjong Private (Japan)|✅||
-|Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|||
+|Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/tmmjprd.en.md)|
 |Micronet|1997|vmahjong|Virtual Mahjong (J 961214 V1.000)|✅||
 |Micronet|1998|myfairld|Virtual Mahjong 2 - My Fair Lady (J 980608 V1.000)|❌|Mahjong controller start button not working|
 |Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|✅|[BET]|
@@ -237,8 +237,8 @@
 |Video System Co.|1990|daiyogen|Mahjong Daiyogen (Japan)|✅||
 |Video System Co.|1991|fromance|Idol-Mahjong Final Romance (Japan)|✅||
 |Video System Co.|1991|nmsengen|Nekketsu Mahjong Sengen! AFTER 5 (Japan)|✅||
-|Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|||
-|Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|||
+|Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/fromanc2.en.md)|
+|Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/fromancr.en.md)|
 |Video System Co.|1998|fromanc4|Taisen Mahjong Final Romance 4 (Japan)|⚠️|At the game screen, press Tab, then in Video Options, select Screen 0 Pixel Aspect (22:15).|
 |Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|✅||
 |Visco|1987|themj|The Mah-jong (Japan, set 1)|✅||

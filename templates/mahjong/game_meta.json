@@ -125,9 +125,10 @@
     "note_en": "NeoGeo can use Joystick via DIP switch"
   },
   "mahretsu": {
-    "status": "uncreated",
-    "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
-    "note_en": "NeoGeo can use Joystick via DIP switch"
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外（デフォルトでジョイスティック対応）",
+    "note_en": "Gamepad can be used (Joystick enabled by default)"
   },
   "hypreact": {
     "status": "excluded",
@@ -147,11 +148,29 @@
     "note_ja": "ゲームパッドモード対応のため対象外",
     "note_en": "Gamepad mode available, so not needed"
   },
+  "fromanc2": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
+  },
   "fromanc4": {
     "status": "limited",
     "dual_screen": true,
     "note_ja": "ゲーム画面で Tab → Video Options → Screen 0 Pixel Aspect (22:15) を選択して1画面化",
     "note_en": "At the game screen, press Tab, then in Video Options, select Screen 0 Pixel Aspect (22:15)."
+  },
+  "fromancr": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
+  },
+  "tmmjprd": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
   },
   "touryuu": {
     "status": "excluded",

@@ -23,7 +23,9 @@
 - `mj_fbneo.md` / `mj_fbneo.en.md` と `mj_mame.md` / `mj_mame.en.md` はそれぞれ日英の対応ゲーム一覧。
   - `make readme_mame`: MAME XML DAT（`mame.dat`）と `templates/mahjong/game_meta.json` から日英を更新。
   - `make readme_fbneo`: FBNeo DAT・ソースコード（`fbneo/`）と `templates/mahjong/game_meta.json` から日英を更新。
-- 制約・1画面化手順・プレイ不可理由があるゲームは、個別詳細ページ（日本語 `docs/games/<rom>.md`、英語 `docs/games/<rom>.en.md`）を作成すると一覧の `Notes` 列に自動リンクされる。
+- 制約・1画面化手順・ゲームパッド設定手順・プレイ不可理由があるゲームは、個別詳細ページ（日本語 `docs/games/<rom>.md`、英語 `docs/games/<rom>.en.md`）を作成すると一覧の `Notes` 列に自動リンクされる。
+  - **2画面構成のゲーム**で設定により1人プレイヤー向けの1画面表示にできる場合は、1画面化手順の詳細ドキュメントを作成し、1画面表示向けのオーバーレイを作成すること。
+  - 詳細ページに記載する設定手順は、**各種設定（MAME の `cfg/`・`nvram/` やコアオプション等）がデフォルトの状態からスタートする手順**とすること。また、動作確認・検証時もローカルの非デフォルト設定が残っていないデフォルト状態で検証すること。
 
 ## オーバーレイ自動生成・開発ワークフロー
 
