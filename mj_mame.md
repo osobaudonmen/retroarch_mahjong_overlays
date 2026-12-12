@@ -90,7 +90,7 @@
 |IGS|2000|mgfx|Manguan Fuxing (V104T)|✅|[BET]|
 |IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅|[BET]|
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|麻雀ゲームではないため対象外|
-|IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)||麻雀ゲームではないが麻雀コントローラーを使用|
+|IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|麻雀ゲームではないため対象外（麻雀コントローラーを使用）|
 |IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅|[BET]|
 |IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅|[BET]|
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|麻雀ゲームではない可能性が高いため対象外|

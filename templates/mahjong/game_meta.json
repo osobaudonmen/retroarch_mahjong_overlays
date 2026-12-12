@@ -42,9 +42,9 @@
     "note_en": "Not a mahjong game"
   },
   "zhongguo": {
-    "status": "uncreated",
-    "note_ja": "麻雀ゲームではないが麻雀コントローラーを使用",
-    "note_en": "Not a mahjong game, but uses a mahjong controller"
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外（麻雀コントローラーを使用）",
+    "note_en": "Not a mahjong game (uses a mahjong controller)"
   },
   "mxsqy": {
     "status": "excluded",

@@ -90,7 +90,7 @@
 |IGS|2000|mgfx|Manguan Fuxing (V104T)|✅|[BET]|
 |IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅|[BET]|
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|Not a mahjong game|
-|IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)||Not a mahjong game, but uses a mahjong controller|
+|IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|Not a mahjong game (uses a mahjong controller)|
 |IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅|[BET]|
 |IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅|[BET]|
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|Likely not a mahjong game|
