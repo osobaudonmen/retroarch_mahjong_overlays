@@ -172,6 +172,36 @@
     "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
     "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
   },
+  "hotgmck": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+  },
+  "hgkairak": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+  },
+  "hotgmck3": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+  },
+  "hotgm4ev": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+  },
+  "hotgmcki": {
+    "status": "limited",
+    "dual_screen": true,
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+  },
   "touryuu": {
     "status": "excluded",
     "note_ja": "麻雀ゲームではないため対象外",

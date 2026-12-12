@@ -188,11 +188,11 @@
 |Nippon Mail Service|1982|mmahjong|Micom Mahjong|✅||
 |Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅|[BET]|
 |Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|✅|[BET]|
-|Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|✅||
-|Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|✅||
-|Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|✅||
-|Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|✅||
-|Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|✅||
+|Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmck.en.md)|
+|Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hgkairak.en.md)|
+|Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmck3.en.md)|
+|Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgm4ev.en.md)|
+|Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmcki.en.md)|
 |Psikyo|2002|mjgtaste|Mahjong G-Taste|✅||
 |Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|✅|[BET]|
 |Royal Denshi|1984|royalqn|Royal Queen (Japan 841010 RQ 0-07)|✅||

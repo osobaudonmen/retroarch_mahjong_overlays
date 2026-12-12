@@ -23,7 +23,7 @@ To help with this, I created a dedicated OSD overlay for mahjong games.
 ## Important notes
 
 - To prevent tile and button misalignment on wide screens (smartphones, etc.), disable "Overlay Auto-scaling" in "Quick Menu > On-Screen Overlay".
-- Multi-screen games (e.g. `hotgmck`) must be set to single-screen mode via the Dip Switches (see Notes).
+- Multi-screen games (e.g. `hotgmck`, `fromanc2`) must be set to single-screen mode via MAME's Video Options (see Notes and each game's detail page).
 - Some FBNeo versions have a bug where overlay keyboard input does not work as expected; modifying the core may be necessary.
 - The BET button is `3` in MAME and `2` in FBNeo. Because more MAME games require the BET button, the overlays use `3`.
 
@@ -119,16 +119,15 @@ Mahjong games extracted from MAME DAT files (v0.289) with the following conditio
 - On FBNeo, `bnstars1` does not work, but the clone `bnstars` works.
 - On FBNeo, `jongpute` does not work, but the clone `ttmahjng` works.
 
-### How to display `hotgmck` in single-screen mode on MAME
+### How to display dual-screen games in single-screen mode on MAME
 
 You can configure single-screen display on a smartphone (even without a physical keyboard) as follows:
 
-1. Select a keyboard overlay (e.g. the standard `overlays/keyboards/US-101`).
+1. Temporarily select a keyboard overlay (e.g. the standard `overlays/keyboards/US-101`).
 2. Press the Tab key to open the MAME options menu (use the D-pad and Enter to navigate).
-3. Select "Video Options".
-4. Select "Screen #0".
-5. Choose "Screen 0 Standard (4:3)" or "Screen 0 Pixel Aspect (10:7)".
-6. Press Esc until the MAME options menu closes.
+3. Select "Video Options" → "Screen #0".
+4. Choose a single-screen view mode supported by the game, such as "Screen 0 Standard (4:3)" (for the `hotgmck` series, "Screen 0 Pixel Aspect (10:7)" also aligns accurately; see each game's detail page for details).
+5. Press Esc (or Tab) until the MAME options menu closes.
 
 ### How to enable joystick controls for NeoGeo mahjong games on MAME
 
