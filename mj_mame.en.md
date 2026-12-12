@@ -243,7 +243,7 @@
 |Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|✅||
 |Visco|1987|themj|The Mah-jong (Japan, set 1)|✅||
 |Visco|1990|mjyuugi|Mahjong Yuugi (Japan set 1)|✅||
-|Visco|1991|ponchin|Mahjong Pon Chin Kan (Japan set 1)|||
+|Visco|1991|ponchin|Mahjong Pon Chin Kan (Japan set 1)|✅||
 |Visco|1996|janjans1|Lovely Pop Mahjong JangJang Shimasho (Japan)|✅||
 |Visco|1997|koikois2|Koi Koi Shimasho 2 - Super Real Hanafuda (Japan)|➖|Gamepad mode available, so not needed|
 |Visco|2000|janjans2|Lovely Pop Mahjong JangJang Shimasho 2 (Japan)|✅||
