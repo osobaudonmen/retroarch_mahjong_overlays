@@ -248,7 +248,7 @@
 |Visco|1997|koikois2|Koi Koi Shimasho 2 - Super Real Hanafuda (Japan)|➖|ゲームパッドモード対応のため対象外|
 |Visco|2000|janjans2|Lovely Pop Mahjong JangJang Shimasho 2 (Japan)|✅||
 |Warashi / Mahjong Kobo / Taito|1999|mahjngoh|Mahjong Oh (V2.06J 1999/11/23 08:52:22)|||
-|Warashi / Mahjong Kobo / Taito|2001|usagi|Usagi (V2.02J 2001/10/02 12:41:19)|||
+|Warashi / Mahjong Kobo / Taito|2001|usagi|Usagi (V2.02J 2001/10/02 12:41:19)|✅||
 |White Board|1987|dakkochn|DakkoChan House (MC-8123B, 317-5014)|✅||
 |White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|✅||
 |Windom|1992?|jogakuen|Mahjong Jogakuen (Japan)|✅||
