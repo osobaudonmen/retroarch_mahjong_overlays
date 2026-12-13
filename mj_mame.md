@@ -5,7 +5,7 @@
 |Aicom|1994|janshin|Janshin Densetsu - Quest of Jongmaster|✅|NeoGeo は DIP スイッチでジョイスティック操作も可|
 |Alba|1985|rmhaihai|Real Mahjong Haihai (Japan, newer)|✅||
 |Alba|1986|rmhaijin|Real Mahjong Haihai Jinji Idou Hen (Japan)|✅||
-|Altron (Tecmo license)|1999|danchih|Danchi de Hanafuda (J 990607 V1.400)|❌|MAME v0.280 でフリーズするためプレイ不可|
+|Altron (Tecmo license)|1999|danchih|Danchi de Hanafuda (J 990607 V1.400)|➖|花札ゲームのため対象外|
 |Apple|1988|otonano|Otona no Mahjong (Japan 880628)|✅||
 |Apple|1993|ultramhm|Ultra Maru-hi Mahjong (Japan)|✅||
 |Aruze / Seta|2003|hipai|Hi Pai Paradise|✅||
@@ -18,7 +18,7 @@
 |Brooks|1989|mjnanpas|Mahjong Nanpa Story (Japan 890713)|✅||
 |Central Denshi|1986|apparel|Apparel Night (Japan 860929)|✅||
 |Central Denshi|1987|livegal|Live Gal (Japan 870530)|✅|[F/F]|
-|Central Denshi|1987|mjgaiden|Mahjong Gaiden (Japan 870803)|❌|MAME v0.280 でキー入力が正常に動作しない|
+|Central Denshi|1987|mjgaiden|Mahjong Gaiden (Japan 870803)|❌|MAME でキー入力が正常に動作しない|
 |Daiichi Denshi|1988|orangec|Orange Club - Maruhi Kagai Jugyou (Japan 880213)|✅||
 |Data East Corporation|1981|cdsteljn|DS Telejan (DECO Cassette) (Japan)|✅||
 |Digital Denshi|1987|swinggal|Swing Gal (Japan 871221)|✅|[BET]|

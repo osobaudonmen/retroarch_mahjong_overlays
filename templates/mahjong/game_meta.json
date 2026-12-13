@@ -1,8 +1,8 @@
 {
   "danchih": {
-    "status": "unplayable",
-    "note_ja": "MAME v0.280 でフリーズするためプレイ不可",
-    "note_en": "Freezes at v0.280"
+    "status": "excluded",
+    "note_ja": "花札ゲームのため対象外",
+    "note_en": "Hanafuda game, so not needed"
   },
   "kiwames": {
     "status": "limited",
@@ -11,8 +11,8 @@
   },
   "mjgaiden": {
     "status": "unplayable",
-    "note_ja": "MAME v0.280 でキー入力が正常に動作しない",
-    "note_en": "Keys are not working as expected at v0.280."
+    "note_ja": "MAME でキー入力が正常に動作しない",
+    "note_en": "Keys are not working as expected in MAME."
   },
   "vsmjtria": {
     "status": "unplayable",
