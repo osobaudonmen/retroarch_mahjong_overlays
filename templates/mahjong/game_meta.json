@@ -15,10 +15,10 @@
     "note_en": "Keys are not working as expected in MAME."
   },
   "vsmjtria": {
-    "status": "unplayable",
+    "status": "limited",
     "dual_screen": true,
-    "note_ja": "2人用画面を1画面表示にする方法が不明",
-    "note_en": "Method to display 2-player screen on 1 screen is unknown"
+    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
+    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
   },
   "majs101b": {
     "status": "limited",

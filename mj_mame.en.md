@@ -24,7 +24,7 @@
 |Digital Denshi|1987|swinggal|Swing Gal (Japan 871221)|✅|[BET]|
 |Digital Soft|1989|bananadr|Mahjong Banana Dream (Japan 891124)|✅|[BET]|
 |Digital Soft|1989|idhimitu|Idol no Himitsu (Japan 890304)|✅|[BET]|
-|Dyna|1986|vsmjtria|VS Mahjong Triangle|❌|Method to display 2-player screen on 1 screen is unknown|
+|Dyna|1986|vsmjtria|VS Mahjong Triangle|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/vsmjtria.en.md)|
 |Dyna Computer|1986|jangtaku|Jang Taku (V 1.3)|✅|[BET]|
 |Dyna Electronics|1986|dondenmj|Don Den Mahjong (Japan)|✅|[BET]|
 |Dyna Electronics|1986|jongshin|Jong Shin (Japan)|✅|[BET]|
