@@ -97,13 +97,13 @@ Games are sorted by manufacturer and release year, taking into account similarit
 
 ### FBNeo
 
-Mahjong games compiled from FBNeo DAT files and source (clones excluded).
+Mahjong games compiled from FBNeo DAT files and source (clones are excluded, except one working clone is included as an alternative when the parent set is non-working).
 
 [FBNeo mahjong game list](mj_fbneo.en.md)
 
 ### MAME
 
-Mahjong games extracted from MAME DAT files (v0.289) with the following conditions:
+Mahjong games extracted from MAME DAT files with the following conditions:
 
 - Not a device
 - Working
@@ -114,29 +114,25 @@ Mahjong games extracted from MAME DAT files (v0.289) with the following conditio
 
 ## Notes
 
-### Operation notes
+### How to navigate the MAME options menu
 
-- On FBNeo, `bnstars1` does not work, but the clone `bnstars` works.
-- On FBNeo, `jongpute` does not work, but the clone `ttmahjng` works.
+Even without a physical keyboard (such as on a smartphone), you can open and navigate the MAME options menu using the following steps:
+
+1. Temporarily select a keyboard overlay (e.g., the standard `overlays/keyboards/US-101`).
+2. Press `Tab` to open the MAME options menu (use the D-pad and `Enter` to navigate).
+3. After changing the settings, press `Esc` (or `Tab`) until the menu closes, then switch back to the mahjong overlay.
 
 ### How to display dual-screen games in single-screen mode on MAME
 
-You can configure single-screen display on a smartphone (even without a physical keyboard) as follows:
-
-1. Temporarily select a keyboard overlay (e.g. the standard `overlays/keyboards/US-101`).
-2. Press the Tab key to open the MAME options menu (use the D-pad and Enter to navigate).
-3. Select "Video Options" → "Screen #0".
-4. Choose a single-screen view mode supported by the game, such as "Screen 0 Standard (4:3)" (for the `hotgmck` series, "Screen 0 Pixel Aspect (10:7)" also aligns accurately; see each game's detail page for details).
-5. Press Esc (or Tab) until the MAME options menu closes.
+1. Open the MAME options menu and select "Video Options" → "Screen #0".
+2. Choose a single-screen view mode supported by the game, such as "Screen 0 Standard (4:3)" (see each game's detail page for details).
+3. Close the menu to return to the game.
 
 ### How to enable joystick controls for NeoGeo mahjong games on MAME
 
-Change the controller to joystick as follows:
-
-1. Press Tab during gameplay to open the MAME menu.
-2. Select "DIP Switches".
-3. Set "Controller" to "Joystick".
-4. Use "Reset System" to restart the game.
+1. Open the MAME options menu and select "DIP Switches".
+2. Set "Controller" to "Joystick".
+3. Select "Reset System" to restart the game, then close the menu.
 
 Note: gamepad button mapping may not be set correctly; keyboard input may still be required.
 
