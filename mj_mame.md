@@ -26,7 +26,7 @@
 |Digital Soft|1989|bananadr|Mahjong Banana Dream (Japan 891124)|✅||
 |Digital Soft|1989|idhimitu|Idol no Himitsu (Japan 890304)|✅||
 |Dyna|1986|vsmjtria|VS Mahjong Triangle|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化 / [詳細](docs/games/vsmjtria.md)|
-|Dyna Computer|1985|jansoua|Jansou (V 1.1)||動作しない jansou の代替|
+|Dyna Computer|1985|jansoua|Jansou (V 1.1)|✅|動作しない jansou の代替|
 |Dyna Computer|1986|jangtaku|Jang Taku (V 1.3)|✅||
 |Dyna Electronics|1986|dondenmj|Don Den Mahjong (Japan)|✅||
 |Dyna Electronics|1986|jongshin|Jong Shin (Japan)|✅||
@@ -278,7 +278,7 @@
 |Yuga|1988|mgakuen|Mahjong Gakuen|✅||
 |Yuga|1990|marukin|Super Marukin-Ban (Japan 911128)|✅||
 |Yuki Enterprise|2005|touryuu|Touryuumon (V1.1, Apr 14 2005)|➖|麻雀ゲームではないため対象外|
-|bootleg|1991|ougonhaib1|Mahjong Ougon no Pai (Japan bootleg set 1, medal)||動作しない ougonhai の代替|
+|bootleg|1991|ougonhaib1|Mahjong Ougon no Pai (Japan bootleg set 1, medal)|✅|動作しない ougonhai の代替|
 |bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅||
 |bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|✅||
 
