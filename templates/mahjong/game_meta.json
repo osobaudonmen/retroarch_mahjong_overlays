@@ -4,18 +4,13 @@
     "note_ja": "花札ゲームのため対象外",
     "note_en": "Hanafuda game, so not needed"
   },
-  "kiwames": {
-    "status": "limited",
-    "note_ja": "麻雀コントローラーへの切替方法が不明",
-    "note_en": "Don't know how to switch to a mahjong controller."
-  },
   "mjgaiden": {
     "status": "unplayable",
     "note_ja": "MAME でキー入力が正常に動作しない",
     "note_en": "Keys are not working as expected in MAME."
   },
   "vsmjtria": {
-    "status": "limited",
+    "status": "setup",
     "dual_screen": true,
     "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
     "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
@@ -114,16 +109,6 @@
     "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
     "note_en": "NeoGeo can use Joystick via DIP switch"
   },
-  "minasan": {
-    "status": "uncreated",
-    "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
-    "note_en": "NeoGeo can use Joystick via DIP switch"
-  },
-  "bakatono": {
-    "status": "uncreated",
-    "note_ja": "NeoGeo は DIP スイッチでジョイスティック操作も可",
-    "note_en": "NeoGeo can use Joystick via DIP switch"
-  },
   "mahretsu": {
     "status": "excluded",
     "gamepad": true,
@@ -149,58 +134,88 @@
     "note_en": "Gamepad mode available, so not needed"
   },
   "fromanc2": {
-    "status": "limited",
+    "status": "setup",
     "dual_screen": true,
     "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
     "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
   },
   "fromanc4": {
-    "status": "limited",
+    "status": "setup",
     "dual_screen": true,
     "note_ja": "ゲーム画面で Tab → Video Options → Screen 0 Pixel Aspect (22:15) を選択して1画面化",
     "note_en": "At the game screen, press Tab, then in Video Options, select Screen 0 Pixel Aspect (22:15)."
   },
   "fromancr": {
-    "status": "limited",
+    "status": "setup",
     "dual_screen": true,
     "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
     "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
   },
   "tmmjprd": {
-    "status": "limited",
+    "status": "setup",
     "dual_screen": true,
     "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化",
     "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3)."
   },
   "hotgmck": {
-    "status": "limited",
-    "dual_screen": true,
-    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
-    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    "mame": {
+      "status": "setup",
+      "dual_screen": true,
+      "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+      "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    },
+    "fbneo": {
+      "status": "complete",
+      "details": false
+    }
   },
   "hgkairak": {
-    "status": "limited",
-    "dual_screen": true,
-    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
-    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    "mame": {
+      "status": "setup",
+      "dual_screen": true,
+      "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+      "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    },
+    "fbneo": {
+      "status": "complete",
+      "details": false
+    }
   },
   "hotgmck3": {
-    "status": "limited",
-    "dual_screen": true,
-    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
-    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    "mame": {
+      "status": "setup",
+      "dual_screen": true,
+      "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+      "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    },
+    "fbneo": {
+      "status": "complete",
+      "details": false
+    }
   },
   "hotgm4ev": {
-    "status": "limited",
-    "dual_screen": true,
-    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
-    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    "mame": {
+      "status": "setup",
+      "dual_screen": true,
+      "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+      "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    },
+    "fbneo": {
+      "status": "complete",
+      "details": false
+    }
   },
   "hotgmcki": {
-    "status": "limited",
-    "dual_screen": true,
-    "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
-    "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    "mame": {
+      "status": "setup",
+      "dual_screen": true,
+      "note_ja": "ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化",
+      "note_en": "At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7."
+    },
+    "fbneo": {
+      "status": "complete",
+      "details": false
+    }
   },
   "touryuu": {
     "status": "excluded",
@@ -238,5 +253,98 @@
     "gamepad": true,
     "note_ja": "ゲームパッドで操作可能のため対象外（MAME では DIP スイッチ設定が必要）",
     "note_en": "Gamepad can be used (DIP switch setup needed in MAME)"
+  },
+  "froman2b": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "himesiki": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "jjparads": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "jjparad2": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "jyangoku": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "mjgtaste": {
+    "mame": {
+      "status": "complete"
+    },
+    "fbneo": {
+      "status": "excluded",
+      "gamepad": true,
+      "note_ja": "ゲームパッドで操作可能のため対象外",
+      "note_en": "Gamepad can be used"
+    }
+  },
+  "ryouran": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "teljan": {
+    "status": "excluded",
+    "gamepad": true,
+    "note_ja": "ゲームパッドで操作可能のため対象外",
+    "note_en": "Gamepad can be used"
+  },
+  "finalgdr": {
+    "status": "excluded",
+    "note_ja": "花札ゲームのため対象外",
+    "note_en": "Hanafuda game, so not needed"
+  },
+  "pkladies": {
+    "status": "excluded",
+    "note_ja": "ポーカーゲーム（麻雀ではないため対象外）",
+    "note_en": "Poker game (not a mahjong game)"
+  },
+  "hasamu": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "lastfort": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "3kokushi": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "shangha3": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "toride2g": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
+  },
+  "worldadv": {
+    "status": "excluded",
+    "note_ja": "麻雀ゲームではないため対象外",
+    "note_en": "Not a mahjong game"
   }
 }

@@ -23,13 +23,9 @@ if (!file_exists($datFile)) {
     exit(1);
 }
 
-$readmeGames = [];
-if ($readmeFile) {
-    if (!file_exists($readmeFile)) {
-        echo "$readmeFile not found.\n";
-        exit(1);
-    }
-    $readmeGames = ReadmeFile::readTable($readmeFile, 'fbneo_games');
+if ($readmeFile && !file_exists($readmeFile)) {
+    echo "$readmeFile not found.\n";
+    exit(1);
 }
 
 $unplayables = [];
@@ -50,51 +46,30 @@ foreach ($games as $game) {
 
 foreach ($unplayables as $unplayable) {
     foreach ($clones as $clone) {
-        if ((string)$unplayable['name'] === (string)$clone['cloneof']) {
+        if ((string)$unplayable['name'] === (string)$clone['cloneof'] && MameDat::isPlayable($clone)) {
             $candidates[] = $clone;
             break;
         }
     }
 }
 
+$srcCache = [];
 $outputs = [];
 foreach ($candidates as $candidate) {
     $name = (string)$candidate['name'];
-    $desc = (string)$candidate->description;
     $srcf = (string)$candidate['sourcefile'];
 
     $srcp = $fbSrc . '/src/burn/drv/' . $srcf;
     if (!file_exists($srcp)) {
-        echo "$scrp not found\n";
+        echo "$srcp not found\n";
         exit(1);
     }
-    $src = file_get_contents($srcp);
-    if (str_contains($src, 'mah reach')) {
-        $inps = [];
+    $src = $srcCache[$srcp] ??= file_get_contents($srcp);
 
-        preg_match_all('/static struct BurnInputInfo (\\S+)\\s*=\\s*{(.+?)};/s', $src, $ms, PREG_SET_ORDER);
-        foreach ($ms as $m) {
-            $inp = trim(trim($m[1], '[]'));
-            $map = $m[2];
-            if (str_contains($map, 'mah reach')) {
-                $inps[] = preg_replace('/List$/', 'Info', $inp);
-            }
-        }
-
-        preg_match_all('/struct BurnDriver (\\S+) = {(.+?)};/s', $src, $ms, PREG_SET_ORDER);
-        foreach ($ms as $m) {
-            $struct = preg_replace_callback(
-                '/"([^"\\\\]*(\\\\.[^"\\\\]*)*)"/',
-                fn($sl) => str_replace(',', ';', $sl[0]),
-                trim($m[2])
-            );
-            $info   = preg_split('/\\s*,\\s*/', $struct);
-            $drv    = $m[1];
-            $rom    = trim($info[0], '"');
-            $inp    = $info[25];
-            if ($name === $rom && in_array($inp, $inps)) {
-                $outputs[$name] = $candidate;
-            }
+    $quotedName = preg_quote($name, '/');
+    if (preg_match('/struct\s+BurnDriver\s+\S+\s*=\s*\{\s*"' . $quotedName . '"[^;]*?\};/s', $src, $m)) {
+        if (str_contains($m[0], 'GBF_MAHJONG')) {
+            $outputs[$name] = $candidate;
         }
     }
 }
@@ -115,14 +90,7 @@ if ($readmeFile) {
         $desc = (string)$game->description;
         $manu = (string)$game->manufacturer;
         $year = (string)$game->year;
-        if ($data = ($readmeGames[$name] ?? false)) {
-            $data[1] = $name;
-            $data[2] = $desc;
-            $data[3] = $manu;
-            $data[4] = $year;
-        } else {
-            $data = ['', $name, $desc, $manu, $year, '', '', ''];
-        }
+        $data = ['', $name, $desc, $manu, $year, '', '', ''];
         if (!MameDat::isOriginal($game)) {
             $note = $lang === 'en'
                 ? sprintf('Alternative for non-working %s', $game['cloneof'])
@@ -131,7 +99,7 @@ if ($readmeFile) {
                 $data[6] = $note . $data[6];
             }
         }
-        $data = ReadmeFile::fix($data, $lang);
+        $data = ReadmeFile::fix($data, $lang, 'fbneo');
         $table[] = implode('|', [
             '',
             $manu,

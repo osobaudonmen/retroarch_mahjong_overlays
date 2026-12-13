@@ -17,17 +17,52 @@ if (!file_exists($datFile)) {
     exit(1);
 }
 
-$readmeGames = [];
-if ($readmeFile) {
-    if (!file_exists($readmeFile)) {
-        echo "$readmeFile not found.\n";
-        exit(1);
-    }
-    $readmeGames = ReadmeFile::readTable($readmeFile, 'mame_games');
+if ($readmeFile && !file_exists($readmeFile)) {
+    echo "$readmeFile not found.\n";
+    exit(1);
 }
 
-$games = MameDat::read($datFile, ['playable', 'original', 'mahjong']);
-$games = iterator_to_array($games);
+$isMahjongGame = static function (\SimpleXMLElement $game): bool {
+    foreach ($game->input as $input) {
+        foreach ($input->control as $ctrl) {
+            if ((string)$ctrl['type'] === 'mahjong') {
+                $buttons = (int)$ctrl['buttons'];
+                if (19 <= $buttons && $buttons !== 30) {
+                    return true;
+                }
+            }
+        }
+    }
+    return false;
+};
+
+$games = [];
+$unplayables = [];
+$clones = [];
+foreach (MameDat::read($datFile) as $game) {
+    if (!$isMahjongGame($game)) {
+        continue;
+    }
+    if (MameDat::isOriginal($game)) {
+        if (MameDat::isPlayable($game)) {
+            $games[] = $game;
+        } else {
+            $unplayables[(string)$game['name']] = true;
+        }
+    } elseif (MameDat::isPlayable($game)) {
+        $clones[] = $game;
+    }
+}
+
+foreach (array_keys($unplayables) as $unplayableName) {
+    foreach ($clones as $clone) {
+        if ($unplayableName === (string)$clone['cloneof']) {
+            $games[] = $clone;
+            break;
+        }
+    }
+}
+
 ReadmeFile::sortGames($games);
 
 if ($readmeFile) {
@@ -43,11 +78,14 @@ if ($readmeFile) {
         $desc = (string)$game->description;
         $manu = (string)$game->manufacturer;
         $year = (string)$game->year;
-        if ($data = ($readmeGames[$name] ?? false)) {
-        } else {
-            $data = ['', $name, $desc ,$manu, $year];
+        $note = '';
+        if (!MameDat::isOriginal($game)) {
+            $note = $lang === 'en'
+                ? sprintf('Alternative for non-working %s', $game['cloneof'])
+                : sprintf('動作しない %s の代替', $game['cloneof']);
         }
-        $data = ReadmeFile::fix($data, $lang);
+        $data = ['', $name, $desc, $manu, $year, '', $note, ''];
+        $data = ReadmeFile::fix($data, $lang, 'mame');
         $table[] = implode('|', [
             '',
             $manu,

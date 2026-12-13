@@ -5,43 +5,45 @@
 |Aicom|1994|janshin|Janshin Densetsu - Quest of Jongmaster|✅|NeoGeo can use Joystick via DIP switch|
 |Alba|1985|rmhaihai|Real Mahjong Haihai (Japan, newer)|✅||
 |Alba|1986|rmhaijin|Real Mahjong Haihai Jinji Idou Hen (Japan)|✅||
+|Alpha Denshi Co. (Taito license)|1981|ttmahjng|T.T Mahjong|✅|Alternative for non-working jongpute|
 |Altron (Tecmo license)|1999|danchih|Danchi de Hanafuda (J 990607 V1.400)|➖|Hanafuda game, so not needed|
 |Apple|1988|otonano|Otona no Mahjong (Japan 880628)|✅||
 |Apple|1993|ultramhm|Ultra Maru-hi Mahjong (Japan)|✅||
 |Aruze / Seta|2003|hipai|Hi Pai Paradise|✅||
 |Aruze / Seta / Paon|2004|hipai2|Hi Pai Paradise 2|✅||
 |Athena|1994|kiwame|Pro Mahjong Kiwame|✅||
-|Athena|1995|kiwames|Pro Mahjong Kiwame S (J 951020 V1.208)|⚠️|Don't know how to switch to a mahjong controller.|
-|BMC|1998|fengyunh|Fengyun Hui|✅|[BET]|
-|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|✅|[BET]|
-|Best System|1989|daisyari|Daisyarin (Japan)|✅|[BET]|
+|Athena|1995|kiwames|Pro Mahjong Kiwame S (J 951020 V1.208)|✅||
+|BMC|1998|fengyunh|Fengyun Hui|✅||
+|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|✅||
+|Best System|1989|daisyari|Daisyarin (Japan)|✅||
 |Brooks|1989|mjnanpas|Mahjong Nanpa Story (Japan 890713)|✅||
 |Central Denshi|1986|apparel|Apparel Night (Japan 860929)|✅||
-|Central Denshi|1987|livegal|Live Gal (Japan 870530)|✅|[F/F]|
-|Central Denshi|1987|mjgaiden|Mahjong Gaiden (Japan 870803)|❌|Keys are not working as expected in MAME.|
+|Central Denshi|1987|livegal|Live Gal (Japan 870530)|✅||
+|Central Denshi|1987|mjgaiden|Mahjong Gaiden (Japan 870803)|❌|Keys are not working as expected in MAME. / [Details](docs/games/mjgaiden.en.md)|
 |Daiichi Denshi|1988|orangec|Orange Club - Maruhi Kagai Jugyou (Japan 880213)|✅||
 |Data East Corporation|1981|cdsteljn|DS Telejan (DECO Cassette) (Japan)|✅||
-|Digital Denshi|1987|swinggal|Swing Gal (Japan 871221)|✅|[BET]|
-|Digital Soft|1989|bananadr|Mahjong Banana Dream (Japan 891124)|✅|[BET]|
-|Digital Soft|1989|idhimitu|Idol no Himitsu (Japan 890304)|✅|[BET]|
-|Dyna|1986|vsmjtria|VS Mahjong Triangle|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/vsmjtria.en.md)|
-|Dyna Computer|1986|jangtaku|Jang Taku (V 1.3)|✅|[BET]|
-|Dyna Electronics|1986|dondenmj|Don Den Mahjong (Japan)|✅|[BET]|
-|Dyna Electronics|1986|jongshin|Jong Shin (Japan)|✅|[BET]|
-|Dyna Electronics|1986|suzume|Watashiha Suzumechan (Japan)|✅|[BET]|
-|Dynax|1987|makaijan|Makaijan (Japan)|✅|[BET]|
-|Dynax|1987|mjdiplob|Mahjong Diplomat (Japan, V2)|✅|[BET]|
-|Dynax|1987|tontonb|Tonton (Japan, set 1)|✅|[BET]|
+|Digital Denshi|1987|swinggal|Swing Gal (Japan 871221)|✅||
+|Digital Soft|1989|bananadr|Mahjong Banana Dream (Japan 891124)|✅||
+|Digital Soft|1989|idhimitu|Idol no Himitsu (Japan 890304)|✅||
+|Dyna|1986|vsmjtria|VS Mahjong Triangle|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/vsmjtria.en.md)|
+|Dyna Computer|1985|jansoua|Jansou (V 1.1)||Alternative for non-working jansou|
+|Dyna Computer|1986|jangtaku|Jang Taku (V 1.3)|✅||
+|Dyna Electronics|1986|dondenmj|Don Den Mahjong (Japan)|✅||
+|Dyna Electronics|1986|jongshin|Jong Shin (Japan)|✅||
+|Dyna Electronics|1986|suzume|Watashiha Suzumechan (Japan)|✅||
+|Dynax|1987|makaijan|Makaijan (Japan)|✅||
+|Dynax|1987|mjdiplob|Mahjong Diplomat (Japan, V2)|✅||
+|Dynax|1987|tontonb|Tonton (Japan, set 1)|✅||
 |Dynax|1988|janyuki|Jong Yu Ki (Japan)|✅||
-|Dynax|1988|majs101b|Mahjong Studio 101 (Japan)|⚠️|[BET] Need to add Last Chance.|
-|Dynax|1988|mjapinky|Almond Pinky (Japan)|✅|[F/F]|
-|Dynax|1989|gekisha|Mahjong Gekisha (Japan)|✅|[F/F]|
+|Dynax|1988|majs101b|Mahjong Studio 101 (Japan)|⚠️|Need to add Last Chance. / [Details](docs/games/majs101b.en.md)|
+|Dynax|1988|mjapinky|Almond Pinky (Japan)|✅||
+|Dynax|1989|gekisha|Mahjong Gekisha (Japan)|✅||
 |Dynax|1989|mjderngr|Mahjong Derringer (Japan)|✅||
 |Dynax|1989|mjfriday|Mahjong Friday (Japan)|✅||
 |Dynax|1990|7jigen|7jigen no Youseitachi - Mahjong 7 Dimensions (Japan)|✅||
 |Dynax|1990|jantouki|Jong Tou Ki (Japan)|✅||
 |Dynax|1990|mcnpshnt|Mahjong Campus Hunting (Japan)|✅||
-|Dynax|1990|mjifb|Mahjong If...?|✅|[F/F]|
+|Dynax|1990|mjifb|Mahjong If...?|✅||
 |Dynax|1991|mjangels|Mahjong Angels - Comic Theater Vol.2 (Japan)|✅||
 |Dynax|1991|mjcomv1|Mahjong Comic Gekijou Vol.1 (Japan)|✅||
 |Dynax|1991|mjdialq2|Mahjong Dial Q2 (Japan set 1)|✅||
@@ -49,12 +51,26 @@
 |Dynax|1991|tenkai|Mahjong Tenkaigen (Japan)|✅||
 |Dynax|1991|warahana|Warai no Hana Tenshi (Japan)|➖|Hanafuda game (not a mahjong game)|
 |Dynax|1991|yarunara|Mahjong Yarunara (Japan)|✅||
-|Dynax|1992|cafetime|Mahjong Cafe Time|✅|[BET]|
-|Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|✅|[BET]|
+|Dynax|1992|cafetime|Mahjong Cafe Time|✅||
+|Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|✅||
+|Dynax|1993|mjmyorn2|Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00)|✅||
+|Dynax|1994|mjmyster|Mahjong The Mysterious World (Japan, set 1)|✅||
+|Dynax|1994|mjmyuniv|Mahjong The Mysterious Universe (Japan, D85)|✅||
 |Dynax|1994|mjreach|Mahjong Reach (Ver. 1.00, set 1)|✅||
+|Dynax|1995|mjdchuka|Maque Da Zhonghua Quan (Taiwan, D111)|✅||
+|Dynax|1995|mjschuka|Mahjong Super Dai Chuuka Ken (Japan, D115)|✅||
 |Dynax|1996|janptr96|Janputer '96 (Japan)|✅||
 |Dynax|1996|majrjhdx|Mahjong Raijinhai DX (Ver. D105)|✅||
+|Dynax|1996|mjxysl|Majiang Xingyun Shenlong (China, D121)|✅||
 |Dynax|1997|janptrsp|Janputer Special (Japan)|✅||
+|Dynax|1997|mjmyorntr|Mahjong The Mysterious Orient Returns (Japan, v1.00)|✅||
+|Dynax|1998|mjchuuka|Maque Zhonghua Ernu (Taiwan)|✅||
+|Dynax|1999|jongtei|Mahjong Jong-Tei (Japan, NM532-01)|✅||
+|Dynax / Face|1996|seljan2|Return of Sel Jan II (Japan, NM557)|✅||
+|Dynax / Face|1996|sryudens|Mahjong Seiryu Densetsu (Japan, NM502)|✅||
+|Dynax / Sigma|1996|dtoyoken|Mahjong Dai Touyouken (Japan)|✅||
+|Dynax / Sigma|1996|janshinp|Mahjong Janshin Plus (Japan)|✅||
+|Dynax / Techno-Top / Techno-Planning|2002|daimyojn|Mahjong Daimyojin (Japan, T017-PB-00)|✅||
 |Dynax / Yukiyoshi Tokoro|1990|neruton|Mahjong Neruton Haikujiradan (Japan, Rev. B?)|✅||
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
@@ -73,26 +89,26 @@
 |Home Data|1989|vitaminc|Mahjong Vitamin C (Japan)|✅||
 |Home Data|1990|lemnangl|Mahjong Lemon Angel (Japan)|✅||
 |Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|✅||
-|IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|[BET]|
-|IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅|[BET]|
-|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅|[BET]|
-|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|✅|[BET]|
-|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|✅|[BET]|
-|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|✅|[BET]|
-|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|✅|[BET]|
-|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|✅|[BET]|
-|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|✅|[BET]|
-|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|✅|[BET]|
-|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|✅|[BET]|
-|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|✅|[BET]|
-|IGS|1999|lthyp|Long Teng Hu Yao Duizhan Jiaqiang Ban (S104CN)|✅|[BET]|
-|IGS|1999|qlgs|Que Long Gaoshou (S501CN)|✅|[BET]|
-|IGS|2000|mgfx|Manguan Fuxing (V104T)|✅|[BET]|
-|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅|[BET]|
+|IGS|1995|lhb|Long Hu Bang (China, V035C)|✅||
+|IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅||
+|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅||
+|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|✅||
+|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|✅||
+|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|✅||
+|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|✅||
+|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|✅||
+|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|✅||
+|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|✅||
+|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|✅||
+|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|✅||
+|IGS|1999|lthyp|Long Teng Hu Yao Duizhan Jiaqiang Ban (S104CN)|✅||
+|IGS|1999|qlgs|Que Long Gaoshou (S501CN)|✅||
+|IGS|2000|mgfx|Manguan Fuxing (V104T)|✅||
+|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅||
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|Not a mahjong game|
 |IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|Not a mahjong game (uses a mahjong controller)|
-|IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅|[BET]|
-|IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅|[BET]|
+|IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅||
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅||
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|Likely not a mahjong game|
 |IGS|2003|tct2p|Tarzan Chuang Tian Guan 2 Jiaqiang Ban (V306CN)|➖|Not a mahjong game|
 |IGS|2004|cjddz|Chaoji Dou Dizhu (V219CN)|➖|Not a mahjong game|
@@ -110,26 +126,26 @@
 |Jaleco|1995|akiss|Mahjong Angel Kiss (ver 1.0, 92047-01 version)|✅||
 |Jaleco|1996|kirarast|Ryuusei Janshi Kirara Star (ver 1.0, 92047-01 version)|✅||
 |Jaleco|1997|bnstars1|Vs. Janshi Brandnew Stars|✅||
-|Jem / Dyna Corp|1983|seljan|Sel-Jan (Japan)|✅|[BET]|
+|Jem / Dyna Corp|1983|seljan|Sel-Jan (Japan)|✅||
 |Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|✅||
 |Make Software / Elf / Media Trading|1995|dokyusei|Mahjong Doukyuusei (Japan)|✅||
 |Make Software / Elf / Media Trading|1995|dokyusp|Mahjong Doukyuusei Special (Japan)|✅||
 |MakeSoft|1997|gakusai|Mahjong Gakuensai (Japan, set 1)|✅||
 |MakeSoft|1998|gakusai2|Mahjong Gakuensai 2 (Japan)|✅||
 |Matoba|1991|mjprivat|Mahjong Private (Japan)|✅||
-|Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/tmmjprd.en.md)|
+|Media / Sonnet|1997|tmmjprd|Tokimeki Mahjong Paradise - Dear My Love|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/tmmjprd.en.md)|
 |Micronet|1997|vmahjong|Virtual Mahjong (J 961214 V1.000)|✅||
-|Micronet|1998|myfairld|Virtual Mahjong 2 - My Fair Lady (J 980608 V1.000)|❌|Mahjong controller start button not working|
-|Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|✅|[BET]|
+|Micronet|1998|myfairld|Virtual Mahjong 2 - My Fair Lady (J 980608 V1.000)|❌|Mahjong controller start button not working / [Details](docs/games/myfairld.en.md)|
+|Miki Syouji|1988|kaguya|Mahjong Kaguyahime (Japan 880521)|✅||
 |Miki Syouji|1988|taiwanmb|Taiwan Mahjong (Japan 881208)|➖|17-tile layout (A-Q), not supported|
-|Miki Syouji|1989|kaguya2|Mahjong Kaguyahime Sono2 (Japan 890829)|✅|[BET]|
+|Miki Syouji|1989|kaguya2|Mahjong Kaguyahime Sono2 (Japan 890829)|✅||
 |Miki Syouji|1989|mjcamera|Mahjong Camera Kozou (Japan 881109, newer hardware)|✅||
 |Mitchell|1991?|mjikaga|Mahjong Ikaga Desu ka (Japan)|✅||
 |Mitchell|1994|mirage|Mirage Youjuu Mahjongden (Japan)|✅||
 |Monolith Corp.|1990|minasan|Minasan no Okagesamadesu! Dai Sugoroku Taikai (MOM-001 ~ MOH-001)|➖|Gamepad can be used (DIP switch setup needed in MAME) / [Details](docs/games/minasan.en.md)|
 |Monolith Corp.|1991|bakatono|Bakatonosama Mahjong Manyuuki (MOM-002 ~ MOH-002)|➖|Gamepad can be used (DIP switch setup needed in MAME) / [Details](docs/games/bakatono.en.md)|
 |Nakanihon|1996|mjflove|Mahjong Fantasic Love (Japan)|✅||
-|Nichibutsu|1981|royalmj|Royal Mahjong (Japan, v1.13)|✅|[BET]|
+|Nichibutsu|1981|royalmj|Royal Mahjong (Japan, v1.13)|✅||
 |Nichibutsu|1983|jangou|Jangou (Japan)|✅||
 |Nichibutsu|1984|jngolady|Jangou Lady (Japan)|✅||
 |Nichibutsu|1984|ngtbunny|Night Bunny (Japan 840601 MRN 2-10)|✅||
@@ -165,7 +181,7 @@
 |Nichibutsu|1990|pstadium|Mahjong Panic Stadium (Japan)|✅||
 |Nichibutsu|1990|triplew2|Mahjong Triple Wars 2 (Japan)|✅||
 |Nichibutsu|1991|mjgottsu|Mahjong Gottsu ee-kanji (Japan)|✅||
-|Nichibutsu|1991|mjgottub|Medal Mahjong Gottsu ee-kanji (Japan)|✅|[BET]|
+|Nichibutsu|1991|mjgottub|Medal Mahjong Gottsu ee-kanji (Japan)|✅||
 |Nichibutsu|1991|mjlstory|Mahjong Jikken Love Story (Japan)|✅||
 |Nichibutsu|1991|ngpgal|Nekketsu Grand-Prix Gal (Japan)|✅||
 |Nichibutsu|1991|qmhayaku|Quiz-Mahjong Hayaku Yatteyo! (Japan)|✅||
@@ -176,25 +192,27 @@
 |Nichibutsu|1993|mkeibaou|Mahjong Keibaou (Japan)|✅||
 |Nichibutsu|1993|sailorws|Mahjong Sailor Wars (Japan set 1)|✅||
 |Nichibutsu|1993|wcatcher|Mahjong Wakuwaku Catcher (Japan)|✅||
+|Nichibutsu|1994|mhhonban|Mahjong Housoukyoku Honbanchuu (Japan)|✅||
 |Nichibutsu / AV Japan|1993|mjlaman|Mahjong La Man (Japan)|✅||
-|Nichibutsu / AV Japan / Miki Syouji|1993|pachiten|Medal Mahjong Pachi-Slot Tengoku (Japan)|✅|[BET]|
+|Nichibutsu / AV Japan / Miki Syouji|1993|pachiten|Medal Mahjong Pachi-Slot Tengoku (Japan)|✅||
 |Nichibutsu / Kawakusu|1992|cmehyou|Mahjong Circuit no Mehyou (Japan)|✅||
-|Nichibutsu / Kawakusu|1992|mmehyou|Medal Mahjong Circuit no Mehyou (Japan)|✅|[BET]|
+|Nichibutsu / Kawakusu|1992|mmehyou|Medal Mahjong Circuit no Mehyou (Japan)|✅||
 |Nichibutsu / T.R.Tec|1989|galkaika|Mahjong Gal no Kaika (Japan)|✅||
 |Nichibutsu / T.R.Tec|1989|galkoku|Mahjong Gal no Kokuhaku (Japan, set 1)|✅||
 |Nichibutsu / Yoshimoto Kougyou|1994|yosimoto|Mahjong Yoshimoto Gekijou (Japan)|✅||
 |Nichibutsu / Yubis|1992|mjuraden|Mahjong Uranai Densetsu (Japan)|✅||
 |Nichibutsu / Yubis / AV Japan|1992|janbari|Mahjong Janjan Baribari (Japan)|✅||
+|Nihon System|1998|mjreach1|Mahjong Reach Ippatsu (Japan, NM526-NSI)|✅||
 |Nippon Mail Service|1982|mmahjong|Micom Mahjong|✅||
-|Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅|[BET]|
-|Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|✅|[BET]|
-|Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmck.en.md)|
-|Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hgkairak.en.md)|
-|Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmck3.en.md)|
-|Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgm4ev.en.md)|
-|Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmcki.en.md)|
+|Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅||
+|Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|✅||
+|Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmck.en.md)|
+|Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hgkairak.en.md)|
+|Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmck3.en.md)|
+|Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgm4ev.en.md)|
+|Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmcki.en.md)|
 |Psikyo|2002|mjgtaste|Mahjong G-Taste|✅||
-|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|✅|[BET]|
+|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|✅||
 |Royal Denshi|1984|royalqn|Royal Queen (Japan 841010 RQ 0-07)|✅||
 |Sammy|1995|hypreact|Mahjong Hyper Reaction (Japan)|➖|Gamepad mode available, so not needed|
 |Sammy|1997|hypreac2|Mahjong Hyper Reaction 2 (Japan)|➖|Gamepad mode available, so not needed|
@@ -219,11 +237,13 @@
 |Sphinx|1994|psailor1|Bishoujo Janshi Pretty Sailor 18-kin (Japan)|✅||
 |Sphinx|1994|psailor2|Bishoujo Janshi Pretty Sailor 2 (Japan)|✅||
 |Sphinx|1995|otatidai|Disco Mahjong Otachidai no Okite (Japan)|✅||
+|Sphinx / AV Japan|1994|4psimasy|Mahjong 4P Shimasho (Japan)|✅||
 |Sphinx / AV Japan|1994|imekura|Imekura Mahjong (Japan)|✅||
 |Sphinx / AV Japan|1994|mscoutm|Mahjong Scout Man (Japan)|✅||
-|Spirit|1995|dunhuang|Mahjong Dunhuang|✅|[BET]|
+|Spirit|1995|dunhuang|Mahjong Dunhuang|✅||
 |System Service|1988|idolmj|Idol-Mahjong Housoukyoku (Japan)|✅||
 |Taito|1990|mjnquest|Mahjong Quest (Japan)|✅||
+|Techno-Top|2000|mjgnight|Mahjong Gorgeous Night (Japan, TSM003-01)|✅||
 |Toaplan|1986|mjsister|Mahjong Sisters (Japan)|✅||
 |V-System Co.|1986|ojankoc|Ojanko Club (Japan, Program Ver. 1.3, set 1)|✅||
 |V-System Co.|1986|ojankoy|Ojanko Yakata (Japan)|✅||
@@ -237,9 +257,9 @@
 |Video System Co.|1990|daiyogen|Mahjong Daiyogen (Japan)|✅||
 |Video System Co.|1991|fromance|Idol-Mahjong Final Romance (Japan)|✅||
 |Video System Co.|1991|nmsengen|Nekketsu Mahjong Sengen! AFTER 5 (Japan)|✅||
-|Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/fromanc2.en.md)|
-|Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|⚠️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/fromancr.en.md)|
-|Video System Co.|1998|fromanc4|Taisen Mahjong Final Romance 4 (Japan)|⚠️|At the game screen, press Tab, then in Video Options, select Screen 0 Pixel Aspect (22:15).|
+|Video System Co.|1995|fromanc2|Taisen Idol-Mahjong Final Romance 2 (Japan, newer)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/fromanc2.en.md)|
+|Video System Co.|1995|fromancr|Taisen Mahjong Final Romance R (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3). / [Details](docs/games/fromancr.en.md)|
+|Video System Co.|1998|fromanc4|Taisen Mahjong Final Romance 4 (Japan)|⚙️|At the game screen, press Tab, then in Video Options, select Screen 0 Pixel Aspect (22:15). / [Details](docs/games/fromanc4.en.md)|
 |Visco|1986|rmhaisei|Real Mahjong Haihai Seichouhen (Japan)|✅||
 |Visco|1987|themj|The Mah-jong (Japan, set 1)|✅||
 |Visco|1990|mjyuugi|Mahjong Yuugi (Japan set 1)|✅||
@@ -253,12 +273,13 @@
 |White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|✅||
 |Windom|1992?|jogakuen|Mahjong Jogakuen (Japan)|✅||
 |Windom|1993|jituroku|Jitsuroku Maru-chi Mahjong (Japan)|✅||
-|Xex|1986?|mjclub|Mahjong Club (Japan)|✅|[BET]|
+|Xex|1986?|mjclub|Mahjong Club (Japan)|✅||
 |Yubis / T.System|1999|yujan|Yu-Jan|✅||
 |Yuga|1988|mgakuen|Mahjong Gakuen|✅||
 |Yuga|1990|marukin|Super Marukin-Ban (Japan 911128)|✅||
 |Yuki Enterprise|2005|touryuu|Touryuumon (V1.1, Apr 14 2005)|➖|Not a mahjong game|
-|bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅|[BET]|
+|bootleg|1991|ougonhaib1|Mahjong Ougon no Pai (Japan bootleg set 1, medal)||Alternative for non-working ougonhai|
+|bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅||
 |bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|✅||
 
 <!-- /mame_games -->
@@ -266,12 +287,8 @@
 ### Status
 
 - `✅`: Fully playable with currently supported keys
-- `⚠️`: Playable with limitations or setup (e.g., single-screen setup required or some keys missing)
-- `❌`: Unplayable with currently supported keys / emulator issues
+- `⚙️`: Setup required (e.g., single-screen setup required, but fully playable)
+- `⚠️`: Limited (playable, though some buttons are unsupported)
+- `❌`: Unplayable (currently unplayable due to emulator issues, regardless of overlay)
 - `(empty)`: Overlay not yet created
 - `➖`: Excluded (gamepad mode available or not a mahjong game)
-
-### Notes
-
-- `[BET]`: BET button available
-- `[F/F]`: Flip Flop button available

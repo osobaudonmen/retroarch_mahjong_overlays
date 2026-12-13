@@ -19,46 +19,6 @@ class ReadmeFile
         return self::$metaCache = is_array($json) ? $json : [];
     }
 
-    public static function readTable(string $readmeFile, string $tableName): array
-    {
-        $readmeGames = [];
-        $inList = false;
-        $inBody = false;
-        $romCol = 1;
-        foreach (file($readmeFile) as $line) {
-            $line = trim($line);
-            if ("<!-- $tableName -->" === $line) {
-                $inList = true;
-            } elseif ("<!-- /$tableName -->" === $line) {
-                break;
-            } elseif ($inList && !$inBody && str_starts_with($line, '|')) {
-                $cols = explode('|', $line);
-                if (isset($cols[3]) && stripos($cols[3], 'ROM') !== false) {
-                    $romCol = 3;
-                }
-            } elseif ($inList && str_starts_with($line, '|-')) {
-                $inBody = true;
-            } elseif ($inBody && $line) {
-                $data = explode('|', $line);
-                if ($romCol === 3) {
-                    $data = [
-                        '',
-                        trim($data[3] ?? ''),
-                        trim($data[4] ?? ''),
-                        trim($data[1] ?? ''),
-                        trim($data[2] ?? ''),
-                        trim($data[5] ?? ''),
-                        trim($data[6] ?? ''),
-                        '',
-                    ];
-                }
-                $name = trim($data[1] ?? '');
-                $name && ($readmeGames[$name] = $data);
-            }
-        }
-        return $readmeGames;
-    }
-
     public static function writeTable(string $readmeFile, string $tableName, array $table): void
     {
         $table = [
@@ -92,7 +52,7 @@ class ReadmeFile
         });
     }
 
-    public static function fix(array $data, string $lang = 'ja'): array
+    public static function fix(array $data, string $lang = 'ja', string $target = 'mame'): array
     {
         for ($i = 0; $i < 8; $i++) {
             $data[$i] = $data[$i] ?? '';
@@ -104,26 +64,19 @@ class ReadmeFile
         $cfgPath = sprintf('overlays/mahjong/mahjong_%s.cfg', $name);
         $hasCfg  = file_exists($cfgPath);
 
-        $extra = [];
-        if ($hasCfg) {
-            $cfgText = file_get_contents($cfgPath);
-            if (str_contains($cfgText, 'bet.png')) {
-                $extra[] = '[BET]';
-            }
-            if (str_contains($cfgText, 'ff.png')) {
-                $extra[] = '[F/F]';
-            }
-        }
-
         // 既存Notesから旧リンク表記を除去して素のメモを抽出
         $note = trim($data[6]);
         $note = preg_replace('/\s*\/?\s*\[(詳細|Details)\]\(docs\/games\/[^)]+\)/', '', $note);
         $note = trim($note);
 
         if ($meta !== null) {
+            if (isset($meta[$target]) && is_array($meta[$target])) {
+                $meta = array_merge($meta, $meta[$target]);
+            }
             $status = $meta['status'] ?? ($hasCfg ? 'complete' : 'uncreated');
             $data[5] = match ($status) {
                 'complete'   => '✅',
+                'setup'      => '⚙️',
                 'limited'    => '⚠️',
                 'unplayable' => '❌',
                 'excluded'   => '➖',
@@ -141,17 +94,12 @@ class ReadmeFile
             $data[5] = '';
         }
 
-        foreach ($extra as $e) {
-            if (!str_contains($note, $e)) {
-                $note = $note !== '' ? "$e $note" : $e;
-            }
-        }
-
         // 個別詳細ページが存在する場合は自動リンクを付与
+        $linkDetails = $meta['details'] ?? true;
         $detailPath = $lang === 'en'
             ? sprintf('docs/games/%s.en.md', $name)
             : sprintf('docs/games/%s.md', $name);
-        if (file_exists($detailPath)) {
+        if ($linkDetails && file_exists($detailPath)) {
             $label = $lang === 'en' ? 'Details' : '詳細';
             $link  = "[$label]($detailPath)";
             $note  = $note !== '' ? "$note / $link" : $link;
