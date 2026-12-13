@@ -2,7 +2,7 @@
 
 |Manufacturer|Year|ROM Set|Game Title|Status|Notes|
 |---|---|---|---|---|---|
-|Aicom|1994|janshin|Janshin Densetsu - Quest of Jongmaster|✅|NeoGeo can use Joystick via DIP switch|
+|Aicom|1994|janshin|Janshin Densetsu - Quest of Jongmaster|✅|NeoGeo can use Joystick via DIP switch / [Details](docs/games/janshin.en.md)|
 |Alpha Denshi Co. (Taito license)|1981|ttmahjng|T.T Mahjong|✅|Alternative for non-working jongpute|
 |Capcom|1999|jyangoku|Jyangokushi: Haoh no Saihai (Japan 990527)|➖|Gamepad can be used|
 |Data East Corporation|1981|cdsteljn|DS Telejan (DECO Cassette) (Japan)|✅||

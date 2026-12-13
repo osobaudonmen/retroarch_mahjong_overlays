@@ -2,7 +2,7 @@
 
 |メーカー|年|ROMセット|タイトル|状態|備考|
 |---|---|---|---|---|---|
-|Aicom|1994|janshin|Janshin Densetsu - Quest of Jongmaster|✅|NeoGeo は DIP スイッチでジョイスティック操作も可|
+|Aicom|1994|janshin|Janshin Densetsu - Quest of Jongmaster|✅|NeoGeo は DIP スイッチでジョイスティック操作も可 / [詳細](docs/games/janshin.md)|
 |Alba|1985|rmhaihai|Real Mahjong Haihai (Japan, newer)|✅||
 |Alba|1986|rmhaijin|Real Mahjong Haihai Jinji Idou Hen (Japan)|✅||
 |Alpha Denshi Co. (Taito license)|1981|ttmahjng|T.T Mahjong|✅|動作しない jongpute の代替|
@@ -106,7 +106,7 @@
 |IGS|2000|mgfx|Manguan Fuxing (V104T)|✅||
 |IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅||
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|麻雀ゲームではないため対象外|
-|IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|麻雀ゲームではないため対象外（麻雀コントローラーを使用）|
+|IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|麻雀ゲームではないため対象外|
 |IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅||
 |IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅||
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|麻雀ゲームではない可能性が高いため対象外|
