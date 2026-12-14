@@ -108,7 +108,7 @@
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|麻雀ゲームではないため対象外|
 |IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅||
-|IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅||
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjzb.md)|
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|麻雀ゲームではない可能性が高いため対象外|
 |IGS|2003|tct2p|Tarzan Chuang Tian Guan 2 Jiaqiang Ban (V306CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2004|cjddz|Chaoji Dou Dizhu (V219CN)|➖|麻雀ゲームではないため対象外|
@@ -221,8 +221,8 @@
 |Sanritsu|1987|chinsan|Ganbare Chinsan Ooshoubu (MC-8123A, 317-5012)|✅||
 |Sega|1992|mahmajn|Tokoro San no MahMahjan (Japan, ROM Based)|✅||
 |Sega|1994|mahmajn2|Tokoro San no MahMahjan 2 (Japan, ROM Based)|✅||
-|Seibu Kaihatsu|1996|ejanhs|E Jong High School (Japan)|✅||
-|Seibu Kaihatsu|1999|ejsakura|E-Jan Sakurasou (Japan, SYS386F V2.0)|✅||
+|Seibu Kaihatsu|1996|ejanhs|E Jong High School (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ejanhs.md)|
+|Seibu Kaihatsu|1999|ejsakura|E-Jan Sakurasou (Japan, SYS386F V2.0)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ejsakura.md)|
 |Seibu Kaihatsu (Tecmo license)|1991|goodejan|Good E Jong -Kachinuki Mahjong Syoukin Oh!!- (set 1)|✅||
 |Seibu Kaihatsu (Tecmo license)|1991|totmejan|Tottemo E Jong|✅||
 |Seta|1987|srmp1|Super Real Mahjong Part 1 (Japan)|✅||
@@ -270,7 +270,7 @@
 |Warashi / Mahjong Kobo / Taito|1999|mahjngoh|Mahjong Oh (V2.06J 1999/11/23 08:52:22)|✅||
 |Warashi / Mahjong Kobo / Taito|2001|usagi|Usagi (V2.02J 2001/10/02 12:41:19)|✅||
 |White Board|1987|dakkochn|DakkoChan House (MC-8123B, 317-5014)|✅||
-|White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|✅||
+|White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/sjryuko.md)|
 |Windom|1992?|jogakuen|Mahjong Jogakuen (Japan)|✅||
 |Windom|1993|jituroku|Jitsuroku Maru-chi Mahjong (Japan)|✅||
 |Xex|1986?|mjclub|Mahjong Club (Japan)|✅||

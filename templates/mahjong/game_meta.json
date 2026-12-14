@@ -21,6 +21,30 @@
     "note_ja": "Last Chance ボタン未対応",
     "note_en": "Need to add Last Chance."
   },
+  "ejanhs": {
+    "status": "limited",
+    "missing_keys": ["Last Chance"],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "ejsakura": {
+    "status": "limited",
+    "missing_keys": ["Last Chance"],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjzb": {
+    "status": "limited",
+    "missing_keys": ["Last Chance"],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "sjryuko": {
+    "status": "limited",
+    "missing_keys": ["Last Chance"],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
   "xyddzhh": {
     "status": "excluded",
     "note_ja": "麻雀ゲームではないため対象外",
