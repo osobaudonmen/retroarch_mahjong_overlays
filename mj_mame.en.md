@@ -13,8 +13,8 @@
 |Aruze / Seta / Paon|2004|hipai2|Hi Pai Paradise 2|✅||
 |Athena|1994|kiwame|Pro Mahjong Kiwame|✅||
 |Athena|1995|kiwames|Pro Mahjong Kiwame S (J 951020 V1.208)|✅||
-|BMC|1998|fengyunh|Fengyun Hui|✅||
-|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|✅||
+|BMC|1998|fengyunh|Fengyun Hui|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/fengyunh.en.md)|
+|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/mjmaglmp.en.md)|
 |Best System|1989|daisyari|Daisyarin (Japan)|✅||
 |Brooks|1989|mjnanpas|Mahjong Nanpa Story (Japan 890713)|✅||
 |Central Denshi|1986|apparel|Apparel Night (Japan 860929)|⚠️|Need to add Last Chance. / [Details](docs/games/apparel.en.md)|
@@ -91,24 +91,24 @@
 |Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|✅||
 |IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|Last Chance unsupported (disabled by default) / [Details](docs/games/lhb.en.md)|
 |IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅||
-|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅||
-|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|✅||
-|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|✅||
-|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|✅||
-|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|✅||
-|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|✅||
-|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|✅||
-|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|✅||
-|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|✅||
-|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|✅||
+|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/xymg.en.md)|
+|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/mgdh.en.md)|
+|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/sdmg2.en.md)|
+|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/lhzb.en.md)|
+|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/lhzb2.en.md)|
+|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/mgcs.en.md)|
+|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/lhdmg.en.md)|
+|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/lhdmgp.en.md)|
+|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/lhzb3.en.md)|
+|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/lhzb3sjb.en.md)|
 |IGS|1999|lthyp|Long Teng Hu Yao Duizhan Jiaqiang Ban (S104CN)|✅||
 |IGS|1999|qlgs|Que Long Gaoshou (S501CN)|✅||
 |IGS|2000|mgfx|Manguan Fuxing (V104T)|✅||
-|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅||
+|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/sdmg2p.en.md)|
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|Not a mahjong game|
 |IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|Not a mahjong game|
-|IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅||
-|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Need to add Last Chance. / [Details](docs/games/mjzb.en.md)|
+|IGS|2003|mgzz|Manguan Zhizun (V101CN)|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/mgzz.en.md)|
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance, Double Up, and related buttons unsupported. / [Details](docs/games/mjzb.en.md)|
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|Likely not a mahjong game|
 |IGS|2003|tct2p|Tarzan Chuang Tian Guan 2 Jiaqiang Ban (V306CN)|➖|Not a mahjong game|
 |IGS|2004|cjddz|Chaoji Dou Dizhu (V219CN)|➖|Not a mahjong game|
@@ -212,7 +212,7 @@
 |Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgm4ev.en.md)|
 |Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|⚙️|At the game screen, press Tab, then go to Video Options → Screen #0 and select Screen 0 Standard (4:3) or 10:7. / [Details](docs/games/hotgmcki.en.md)|
 |Psikyo|2002|mjgtaste|Mahjong G-Taste|✅||
-|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|⚠️|Need to add Last Chance. / [Details](docs/games/ippatsu.en.md)|
+|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|⚠️|Last Chance, Double Up, and related buttons unsupported. / [Details](docs/games/ippatsu.en.md)|
 |Royal Denshi|1984|royalqn|Royal Queen (Japan 841010 RQ 0-07)|✅||
 |Sammy|1995|hypreact|Mahjong Hyper Reaction (Japan)|➖|Gamepad mode available, so not needed|
 |Sammy|1997|hypreac2|Mahjong Hyper Reaction 2 (Japan)|➖|Gamepad mode available, so not needed|
@@ -240,7 +240,7 @@
 |Sphinx / AV Japan|1994|4psimasy|Mahjong 4P Shimasho (Japan)|✅||
 |Sphinx / AV Japan|1994|imekura|Imekura Mahjong (Japan)|✅||
 |Sphinx / AV Japan|1994|mscoutm|Mahjong Scout Man (Japan)|✅||
-|Spirit|1995|dunhuang|Mahjong Dunhuang|✅||
+|Spirit|1995|dunhuang|Mahjong Dunhuang|⚠️|Double Up and related buttons unsupported. / [Details](docs/games/dunhuang.en.md)|
 |System Service|1988|idolmj|Idol-Mahjong Housoukyoku (Japan)|✅||
 |Taito|1990|mjnquest|Mahjong Quest (Japan)|✅||
 |Techno-Top|2000|mjgnight|Mahjong Gorgeous Night (Japan, TSM003-01)|⚠️|Need to add Last Chance. / [Details](docs/games/mjgnight.en.md)|
@@ -280,7 +280,7 @@
 |Yuki Enterprise|2005|touryuu|Touryuumon (V1.1, Apr 14 2005)|➖|Not a mahjong game|
 |bootleg|1991|ougonhaib1|Mahjong Ougon no Pai (Japan bootleg set 1, medal)|⚠️|Need to add Last Chance. / [Details](docs/games/ougonhaib1.en.md)|
 |bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅||
-|bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|⚠️|Need to add Last Chance. / [Details](docs/games/akamj.en.md)|
+|bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|⚠️|Last Chance, Double Up, and related buttons unsupported. / [Details](docs/games/akamj.en.md)|
 
 <!-- /mame_games -->
 

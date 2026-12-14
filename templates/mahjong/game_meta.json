@@ -42,10 +42,14 @@
   "mjzb": {
     "status": "limited",
     "missing_keys": [
-      "Last Chance"
+      "Last Chance",
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
     ],
-    "note_ja": "Last Chance ボタン未対応",
-    "note_en": "Need to add Last Chance."
+    "note_ja": "Last Chance・Double Up 等の特殊ボタン未対応",
+    "note_en": "Last Chance, Double Up, and related buttons unsupported."
   },
   "sjryuko": {
     "status": "limited",
@@ -528,10 +532,14 @@
   "akamj": {
     "status": "limited",
     "missing_keys": [
-      "Last Chance"
+      "Last Chance",
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
     ],
-    "note_ja": "Last Chance ボタン未対応",
-    "note_en": "Need to add Last Chance."
+    "note_ja": "Last Chance・Double Up 等の特殊ボタン未対応",
+    "note_en": "Last Chance, Double Up, and related buttons unsupported."
   },
   "cafetime": {
     "status": "limited",
@@ -544,10 +552,14 @@
   "ippatsu": {
     "status": "limited",
     "missing_keys": [
-      "Last Chance"
+      "Last Chance",
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
     ],
-    "note_ja": "Last Chance ボタン未対応",
-    "note_en": "Need to add Last Chance."
+    "note_ja": "Last Chance・Double Up 等の特殊ボタン未対応",
+    "note_en": "Last Chance, Double Up, and related buttons unsupported."
   },
   "jangtaku": {
     "status": "limited",
@@ -716,5 +728,170 @@
     ],
     "note_ja": "Last Chance ボタン未対応",
     "note_en": "Need to add Last Chance."
+  },
+  "dunhuang": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "fengyunh": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "mjmaglmp": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "lhdmg": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "lhdmgp": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "lhzb3": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "lhzb3sjb": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "mgzz": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "xymg": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "lhzb": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "lhzb2": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "mgcs": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "mgdh": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "sdmg2": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
+  },
+  "sdmg2p": {
+    "status": "limited",
+    "missing_keys": [
+      "Double Up",
+      "Take Score",
+      "Big",
+      "Small"
+    ],
+    "note_ja": "Double Up 等の特殊ボタン未対応",
+    "note_en": "Double Up and related buttons unsupported."
   }
 }

@@ -13,7 +13,7 @@
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
 |Hi-Soft|1989|himesiki|Himeshikibu (Japan)|➖|ゲームパッドで操作可能のため対象外|
-|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjzb.md)|
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mjzb.md)|
 |Irem|1991|hasamu|Hasamu (Japan)|➖|麻雀ゲームではないため対象外|
 |Jaleco|1994|suchie2|Idol Janshi Suchie-Pai II (ver 1.1)|✅||
 |Jaleco|1995|akiss|Mahjong Angel Kiss (ver 1.0)|✅||

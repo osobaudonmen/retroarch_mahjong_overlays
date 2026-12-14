@@ -13,8 +13,8 @@
 |Aruze / Seta / Paon|2004|hipai2|Hi Pai Paradise 2|✅||
 |Athena|1994|kiwame|Pro Mahjong Kiwame|✅||
 |Athena|1995|kiwames|Pro Mahjong Kiwame S (J 951020 V1.208)|✅||
-|BMC|1998|fengyunh|Fengyun Hui|✅||
-|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|✅||
+|BMC|1998|fengyunh|Fengyun Hui|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/fengyunh.md)|
+|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mjmaglmp.md)|
 |Best System|1989|daisyari|Daisyarin (Japan)|✅||
 |Brooks|1989|mjnanpas|Mahjong Nanpa Story (Japan 890713)|✅||
 |Central Denshi|1986|apparel|Apparel Night (Japan 860929)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/apparel.md)|
@@ -91,24 +91,24 @@
 |Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|✅||
 |IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/lhb.md)|
 |IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅||
-|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅||
-|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|✅||
-|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|✅||
-|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|✅||
-|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|✅||
-|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|✅||
-|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|✅||
-|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|✅||
-|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|✅||
-|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|✅||
+|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/xymg.md)|
+|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mgdh.md)|
+|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/sdmg2.md)|
+|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb.md)|
+|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb2.md)|
+|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mgcs.md)|
+|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhdmg.md)|
+|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhdmgp.md)|
+|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb3.md)|
+|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb3sjb.md)|
 |IGS|1999|lthyp|Long Teng Hu Yao Duizhan Jiaqiang Ban (S104CN)|✅||
 |IGS|1999|qlgs|Que Long Gaoshou (S501CN)|✅||
 |IGS|2000|mgfx|Manguan Fuxing (V104T)|✅||
-|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅||
+|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/sdmg2p.md)|
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|麻雀ゲームではないため対象外|
-|IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅||
-|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjzb.md)|
+|IGS|2003|mgzz|Manguan Zhizun (V101CN)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mgzz.md)|
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mjzb.md)|
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|麻雀ゲームではない可能性が高いため対象外|
 |IGS|2003|tct2p|Tarzan Chuang Tian Guan 2 Jiaqiang Ban (V306CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2004|cjddz|Chaoji Dou Dizhu (V219CN)|➖|麻雀ゲームではないため対象外|
@@ -212,7 +212,7 @@
 |Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hotgm4ev.md)|
 |Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hotgmcki.md)|
 |Psikyo|2002|mjgtaste|Mahjong G-Taste|✅||
-|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ippatsu.md)|
+|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/ippatsu.md)|
 |Royal Denshi|1984|royalqn|Royal Queen (Japan 841010 RQ 0-07)|✅||
 |Sammy|1995|hypreact|Mahjong Hyper Reaction (Japan)|➖|ゲームパッドモード対応のため対象外|
 |Sammy|1997|hypreac2|Mahjong Hyper Reaction 2 (Japan)|➖|ゲームパッドモード対応のため対象外|
@@ -240,7 +240,7 @@
 |Sphinx / AV Japan|1994|4psimasy|Mahjong 4P Shimasho (Japan)|✅||
 |Sphinx / AV Japan|1994|imekura|Imekura Mahjong (Japan)|✅||
 |Sphinx / AV Japan|1994|mscoutm|Mahjong Scout Man (Japan)|✅||
-|Spirit|1995|dunhuang|Mahjong Dunhuang|✅||
+|Spirit|1995|dunhuang|Mahjong Dunhuang|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/dunhuang.md)|
 |System Service|1988|idolmj|Idol-Mahjong Housoukyoku (Japan)|✅||
 |Taito|1990|mjnquest|Mahjong Quest (Japan)|✅||
 |Techno-Top|2000|mjgnight|Mahjong Gorgeous Night (Japan, TSM003-01)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjgnight.md)|
@@ -280,7 +280,7 @@
 |Yuki Enterprise|2005|touryuu|Touryuumon (V1.1, Apr 14 2005)|➖|麻雀ゲームではないため対象外|
 |bootleg|1991|ougonhaib1|Mahjong Ougon no Pai (Japan bootleg set 1, medal)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ougonhaib1.md)|
 |bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅||
-|bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/akamj.md)|
+|bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/akamj.md)|
 
 <!-- /mame_games -->
 

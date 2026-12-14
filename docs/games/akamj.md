@@ -6,3 +6,4 @@
 
 - **`Last Chance` ボタン未対応**: 本リポジトリのオーバーレイ（`mahjong_akamj.cfg`）には `Last Chance`（デフォルトキー: `Right Alt`）のボタンが配置されていません。
 - 通常の対局プレイ自体はオーバーレイのみで進行可能ですが、`Last Chance` を使用したい場合は物理キーボードまたは標準キーボードオーバーレイ（`US-101` 等）から `Right Alt` を入力する必要があります。
+- **`Double Up` 等の特殊ボタン未対応**: 和了後のダブルアップ等で使用する `Double Up`（`Right Shift`）、`Take Score`（`Right Ctrl`）、`Big`（`Enter`）、`Small`（`BackSpace`）もオーバーレイ未対応です。
