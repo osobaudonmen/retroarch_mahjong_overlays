@@ -1,6 +1,6 @@
 # Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00) (`mjmyorn2`)
 
-Standard mahjong controls (`A`–`N`, Chi/Pon/Kan/Reach/Ron) work with this game, but it is marked as **Limited (`⚠️`)** because one special button is not included in the overlay.
+Standard mahjong controls (`A`–`N`, Chi/Pon/Kan/Reach/Ron, and `BET`) work with this game, but it is marked as **Limited (`⚠️`)** because one special button is not included in the overlay.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 # Mahjong Vegas (Japan, unprotected) (`mjvegasa`)
 
-Standard mahjong controls (`A`–`N`, Chi/Pon/Kan/Reach/Ron) work with this game, but it is marked as **Limited (`⚠️`)** because one special button is not included in the overlay.
+Standard mahjong controls (`A`–`N`, Chi/Pon/Kan/Reach/Ron, and `BET`) work with this game, but it is marked as **Limited (`⚠️`)** because one special button is not included in the overlay.
 
 ## Limitations
 
