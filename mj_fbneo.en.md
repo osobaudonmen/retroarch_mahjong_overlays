@@ -20,7 +20,7 @@
 |Jaleco|1996|kirarast|Ryuusei Janshi Kirara Star|✅||
 |Jaleco|1997|bnstars|Vs. Janshi Brandnew Stars (Ver 1.1, MegaSystem 32 Version)|✅|Alternative for non-working bnstars1|
 |Logic / F2 System|1999|worldadv|World Adventure|➖|Not a mahjong game|
-|Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|✅||
+|Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|⚠️|Need to add Last Chance. / [Details](docs/games/mj4simai.en.md)|
 |Metro|1994|lastfort|Last Fortress - Toride (Japan, VG420 PCB)|➖|Not a mahjong game|
 |Metro|1994|toride2g|Toride II Adauchi Gaiden (Japan)|➖|Not a mahjong game|
 |Mitchell|1989|pkladies|Poker Ladies|➖|Poker game (not a mahjong game)|

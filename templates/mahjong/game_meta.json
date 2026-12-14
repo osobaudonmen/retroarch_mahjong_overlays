@@ -17,31 +17,41 @@
   },
   "majs101b": {
     "status": "limited",
-    "missing_keys": ["Last Chance"],
+    "missing_keys": [
+      "Last Chance"
+    ],
     "note_ja": "Last Chance ボタン未対応",
     "note_en": "Need to add Last Chance."
   },
   "ejanhs": {
     "status": "limited",
-    "missing_keys": ["Last Chance"],
+    "missing_keys": [
+      "Last Chance"
+    ],
     "note_ja": "Last Chance ボタン未対応",
     "note_en": "Need to add Last Chance."
   },
   "ejsakura": {
     "status": "limited",
-    "missing_keys": ["Last Chance"],
+    "missing_keys": [
+      "Last Chance"
+    ],
     "note_ja": "Last Chance ボタン未対応",
     "note_en": "Need to add Last Chance."
   },
   "mjzb": {
     "status": "limited",
-    "missing_keys": ["Last Chance"],
+    "missing_keys": [
+      "Last Chance"
+    ],
     "note_ja": "Last Chance ボタン未対応",
     "note_en": "Need to add Last Chance."
   },
   "sjryuko": {
     "status": "limited",
-    "missing_keys": ["Last Chance"],
+    "missing_keys": [
+      "Last Chance"
+    ],
     "note_ja": "Last Chance ボタン未対応",
     "note_en": "Need to add Last Chance."
   },
@@ -370,5 +380,341 @@
     "status": "excluded",
     "note_ja": "麻雀ゲームではないため対象外",
     "note_en": "Not a mahjong game"
+  },
+  "daimyojn": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "dtoyoken": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "janshinp": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "jongtei": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjgnight": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjmyorn2": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjmyorntr": {
+    "status": "complete",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応（デフォルト Off）",
+    "note_en": "Last Chance unsupported (disabled by default)"
+  },
+  "mjmyster": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjmyuniv": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjreach1": {
+    "status": "complete",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応（デフォルト Off）",
+    "note_en": "Last Chance unsupported (disabled by default)"
+  },
+  "mjschuka": {
+    "status": "complete",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応（デフォルト Off）",
+    "note_en": "Last Chance unsupported (disabled by default)"
+  },
+  "mjxysl": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "seljan2": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "gekisha": {
+    "status": "complete",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応（デフォルト Off）",
+    "note_en": "Last Chance unsupported (disabled by default)"
+  },
+  "mjelctrn": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjreach": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "ougonhaib1": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "tenkai": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "akamj": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "cafetime": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "ippatsu": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "jangtaku": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "janptr96": {
+    "status": "complete",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応（デフォルト Off）",
+    "note_en": "Last Chance unsupported (disabled by default)"
+  },
+  "janptrsp": {
+    "status": "complete",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応（デフォルト Off）",
+    "note_en": "Last Chance unsupported (disabled by default)"
+  },
+  "jansoua": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "majrjhdx": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjclub": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjdiplob": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjifb": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjvegasa": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "lhb": {
+    "status": "complete",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応（デフォルト Off）",
+    "note_en": "Last Chance unsupported (disabled by default)"
+  },
+  "apparel": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "crystal2": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "crystalg": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "idhimitu": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "kanatuen": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "livegal": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "swinggal": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "pachiten": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "dakkochn": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mjsenpu": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
+  },
+  "mj4simai": {
+    "status": "limited",
+    "missing_keys": [
+      "Last Chance"
+    ],
+    "note_ja": "Last Chance ボタン未対応",
+    "note_en": "Need to add Last Chance."
   }
 }
