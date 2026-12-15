@@ -23,6 +23,7 @@ RetroArchのMAME/FBNeoで麻雀ゲームをプレイする際、スマートフ�
 ## 注意事項
 
 - スマートフォンなどの広い画面で牌とボタンがずれる問題を防ぐため、「クイックメニュー > OSDオーバーレイ > オーバーレイの自動スケーリング」は無効にしてください。
+- 縦長画面（portrait）を使用する場合、Android 版 RetroArch では標準でゲーム画面が上寄せで表示されますが、Linux / Windows 版では上下中央に表示されるため、下部のオーバーレイボタンとゲーム画面が重なることがあります。Linux / Windows 環境で縦長画面を使用する場合は、「設定 > ビデオ > スケーリング」の「ビューポートアンカーバイアス Y（`Viewport Anchor Bias Y`）」を `0.00` に設定（または `retroarch.cfg` で `video_viewport_bias_y = "0.000000"` を指定）して、ゲーム画面を上寄せにしてください。
 - マルチスクリーン対応ゲーム（`hotgmck`、`fromanc2` など）は、MAME の Video Options で1画面表示に設定する必要があります（[メモ](#メモ)および各ゲームの詳細ページを参照）。
 - FBNeoの一部のバージョンでは、オーバーレイのキーボード入力が期待通りに動作しない不具合があり、コアの改造が必要となる場合があります。
 - BETボタンは、MAMEでは「3」、FBNeoでは「2」に割り当てられていますが、MAMEの方がBETボタンを必要とするゲームが多いため、「3」に統一しています。
@@ -80,6 +81,11 @@ cfgファイルの命名形式は `mahjong_(ROMファイル名).cfg` です。
 |<img src="overlays/mahjong/z.png" width="50">| アガリ（ロン/ツモ 等） |
 |<img src="overlays/mahjong/bet.png" width="50">| BET ボタン |
 |<img src="overlays/mahjong/ff.png" width="50">| Flip Flop ボタン |
+|<img src="overlays/mahjong/lc.png" width="50">| Last Chance ボタン（敗北時・和了後の継続チャンスなど） |
+|<img src="overlays/mahjong/score.png" width="50">| Take Score ボタン（ダブルアップを終了して得点確定） |
+|<img src="overlays/mahjong/wup.png" width="50">| Double Up ボタン（獲得点数を賭けたダブルアップ） |
+|<img src="overlays/mahjong/big.png" width="50">| Big ボタン（ダブルアップ時の「大」選択） |
+|<img src="overlays/mahjong/small.png" width="50">| Small ボタン（ダブルアップ時の「小」選択） |
 
 ## 麻雀ゲームリスト
 

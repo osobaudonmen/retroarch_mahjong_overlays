@@ -23,6 +23,7 @@ To help with this, I created a dedicated OSD overlay for mahjong games.
 ## Important notes
 
 - To prevent tile and button misalignment on wide screens (smartphones, etc.), disable "Overlay Auto-scaling" in "Quick Menu > On-Screen Overlay".
+- When using portrait orientation, Android RetroArch aligns the game screen to the top by default, whereas Linux / Windows RetroArch centers it vertically, which can cause the bottom overlay buttons to overlap the game screen. On Linux / Windows in portrait mode, set "Viewport Anchor Bias Y" to `0.00` under "Settings > Video > Scaling" (or set `video_viewport_bias_y = "0.000000"` in `retroarch.cfg`) to align the game screen to the top.
 - Multi-screen games (e.g. `hotgmck`, `fromanc2`) must be set to single-screen mode via MAME's Video Options (see Notes and each game's detail page).
 - Some FBNeo versions have a bug where overlay keyboard input does not work as expected; modifying the core may be necessary.
 - The BET button is `3` in MAME and `2` in FBNeo. Because more MAME games require the BET button, the overlays use `3`.
@@ -85,6 +86,11 @@ When "Overlay Auto-rotation" is enabled in "Quick Menu > On-Screen Overlay", the
 |<img src="templates/mahjong/en/z.png" width="50">| Win (Ron/Tsumo) |
 |<img src="overlays/mahjong/bet.png" width="50">| BET |
 |<img src="overlays/mahjong/ff.png" width="50">| Flip Flop |
+|<img src="overlays/mahjong/lc.png" width="50">| Last Chance (continuation/retry chance after a round) |
+|<img src="overlays/mahjong/score.png" width="50">| Take Score (collect points and end double-up) |
+|<img src="overlays/mahjong/wup.png" width="50">| Double Up (wager won points in a double-up game) |
+|<img src="overlays/mahjong/big.png" width="50">| Big (choose "Big" in double-up) |
+|<img src="overlays/mahjong/small.png" width="50">| Small (choose "Small" in double-up) |
 
 ## Mahjong game list
 
