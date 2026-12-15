@@ -37,7 +37,7 @@
 |Dynax|1988|janyuki|Jong Yu Ki (Japan)|✅||
 |Dynax|1988|majs101b|Mahjong Studio 101 (Japan)|✅||
 |Dynax|1988|mjapinky|Almond Pinky (Japan)|✅||
-|Dynax|1989|gekisha|Mahjong Gekisha (Japan)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/gekisha.md)|
+|Dynax|1989|gekisha|Mahjong Gekisha (Japan)|✅||
 |Dynax|1989|mjderngr|Mahjong Derringer (Japan)|✅||
 |Dynax|1989|mjfriday|Mahjong Friday (Japan)|✅||
 |Dynax|1990|7jigen|7jigen no Youseitachi - Mahjong 7 Dimensions (Japan)|✅||
@@ -58,12 +58,12 @@
 |Dynax|1994|mjmyuniv|Mahjong The Mysterious Universe (Japan, D85)|✅||
 |Dynax|1994|mjreach|Mahjong Reach (Ver. 1.00, set 1)|✅||
 |Dynax|1995|mjdchuka|Maque Da Zhonghua Quan (Taiwan, D111)|✅||
-|Dynax|1995|mjschuka|Mahjong Super Dai Chuuka Ken (Japan, D115)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/mjschuka.md)|
-|Dynax|1996|janptr96|Janputer '96 (Japan)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/janptr96.md)|
+|Dynax|1995|mjschuka|Mahjong Super Dai Chuuka Ken (Japan, D115)|✅||
+|Dynax|1996|janptr96|Janputer '96 (Japan)|✅||
 |Dynax|1996|majrjhdx|Mahjong Raijinhai DX (Ver. D105)|✅||
 |Dynax|1996|mjxysl|Majiang Xingyun Shenlong (China, D121)|✅||
-|Dynax|1997|janptrsp|Janputer Special (Japan)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/janptrsp.md)|
-|Dynax|1997|mjmyorntr|Mahjong The Mysterious Orient Returns (Japan, v1.00)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/mjmyorntr.md)|
+|Dynax|1997|janptrsp|Janputer Special (Japan)|✅||
+|Dynax|1997|mjmyorntr|Mahjong The Mysterious Orient Returns (Japan, v1.00)|✅||
 |Dynax|1998|mjchuuka|Maque Zhonghua Ernu (Taiwan)|✅||
 |Dynax|1999|jongtei|Mahjong Jong-Tei (Japan, NM532-01)|✅||
 |Dynax / Face|1996|seljan2|Return of Sel Jan II (Japan, NM557)|✅||
@@ -89,7 +89,7 @@
 |Home Data|1989|vitaminc|Mahjong Vitamin C (Japan)|✅||
 |Home Data|1990|lemnangl|Mahjong Lemon Angel (Japan)|✅||
 |Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|✅||
-|IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/lhb.md)|
+|IGS|1995|lhb|Long Hu Bang (China, V035C)|✅||
 |IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅||
 |IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅||
 |IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|✅||
@@ -202,9 +202,9 @@
 |Nichibutsu / Yoshimoto Kougyou|1994|yosimoto|Mahjong Yoshimoto Gekijou (Japan)|✅||
 |Nichibutsu / Yubis|1992|mjuraden|Mahjong Uranai Densetsu (Japan)|✅||
 |Nichibutsu / Yubis / AV Japan|1992|janbari|Mahjong Janjan Baribari (Japan)|✅||
-|Nihon System|1998|mjreach1|Mahjong Reach Ippatsu (Japan, NM526-NSI)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/mjreach1.md)|
+|Nihon System|1998|mjreach1|Mahjong Reach Ippatsu (Japan, NM526-NSI)|✅||
 |Nippon Mail Service|1982|mmahjong|Micom Mahjong|✅||
-|Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅|Double Up 系ボタン未対応（デフォルト Off） / [詳細](docs/games/mjsenpu.md)|
+|Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅||
 |Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|✅||
 |Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hotgmck.md)|
 |Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hgkairak.md)|
