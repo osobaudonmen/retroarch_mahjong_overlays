@@ -13,29 +13,29 @@
 |Aruze / Seta / Paon|2004|hipai2|Hi Pai Paradise 2|✅||
 |Athena|1994|kiwame|Pro Mahjong Kiwame|✅||
 |Athena|1995|kiwames|Pro Mahjong Kiwame S (J 951020 V1.208)|✅||
-|BMC|1998|fengyunh|Fengyun Hui|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/fengyunh.md)|
-|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mjmaglmp.md)|
+|BMC|1998|fengyunh|Fengyun Hui|✅||
+|BMC|2000|mjmaglmp|Mahou no Lamp (v. JAA02)|✅||
 |Best System|1989|daisyari|Daisyarin (Japan)|✅||
 |Brooks|1989|mjnanpas|Mahjong Nanpa Story (Japan 890713)|✅||
-|Central Denshi|1986|apparel|Apparel Night (Japan 860929)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/apparel.md)|
-|Central Denshi|1987|livegal|Live Gal (Japan 870530)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/livegal.md)|
+|Central Denshi|1986|apparel|Apparel Night (Japan 860929)|✅||
+|Central Denshi|1987|livegal|Live Gal (Japan 870530)|✅||
 |Central Denshi|1987|mjgaiden|Mahjong Gaiden (Japan 870803)|❌|MAME でキー入力が正常に動作しない / [詳細](docs/games/mjgaiden.md)|
 |Daiichi Denshi|1988|orangec|Orange Club - Maruhi Kagai Jugyou (Japan 880213)|✅||
 |Data East Corporation|1981|cdsteljn|DS Telejan (DECO Cassette) (Japan)|✅||
-|Digital Denshi|1987|swinggal|Swing Gal (Japan 871221)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/swinggal.md)|
+|Digital Denshi|1987|swinggal|Swing Gal (Japan 871221)|✅||
 |Digital Soft|1989|bananadr|Mahjong Banana Dream (Japan 891124)|✅||
-|Digital Soft|1989|idhimitu|Idol no Himitsu (Japan 890304)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/idhimitu.md)|
+|Digital Soft|1989|idhimitu|Idol no Himitsu (Japan 890304)|✅||
 |Dyna|1986|vsmjtria|VS Mahjong Triangle|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) を選択して1画面化 / [詳細](docs/games/vsmjtria.md)|
-|Dyna Computer|1985|jansoua|Jansou (V 1.1)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/jansoua.md)|
-|Dyna Computer|1986|jangtaku|Jang Taku (V 1.3)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/jangtaku.md)|
+|Dyna Computer|1985|jansoua|Jansou (V 1.1)|✅|動作しない jansou の代替|
+|Dyna Computer|1986|jangtaku|Jang Taku (V 1.3)|✅||
 |Dyna Electronics|1986|dondenmj|Don Den Mahjong (Japan)|✅||
 |Dyna Electronics|1986|jongshin|Jong Shin (Japan)|✅||
 |Dyna Electronics|1986|suzume|Watashiha Suzumechan (Japan)|✅||
 |Dynax|1987|makaijan|Makaijan (Japan)|✅||
-|Dynax|1987|mjdiplob|Mahjong Diplomat (Japan, V2)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjdiplob.md)|
+|Dynax|1987|mjdiplob|Mahjong Diplomat (Japan, V2)|✅||
 |Dynax|1987|tontonb|Tonton (Japan, set 1)|✅||
 |Dynax|1988|janyuki|Jong Yu Ki (Japan)|✅||
-|Dynax|1988|majs101b|Mahjong Studio 101 (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/majs101b.md)|
+|Dynax|1988|majs101b|Mahjong Studio 101 (Japan)|✅||
 |Dynax|1988|mjapinky|Almond Pinky (Japan)|✅||
 |Dynax|1989|gekisha|Mahjong Gekisha (Japan)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/gekisha.md)|
 |Dynax|1989|mjderngr|Mahjong Derringer (Japan)|✅||
@@ -43,34 +43,34 @@
 |Dynax|1990|7jigen|7jigen no Youseitachi - Mahjong 7 Dimensions (Japan)|✅||
 |Dynax|1990|jantouki|Jong Tou Ki (Japan)|✅||
 |Dynax|1990|mcnpshnt|Mahjong Campus Hunting (Japan)|✅||
-|Dynax|1990|mjifb|Mahjong If...?|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjifb.md)|
+|Dynax|1990|mjifb|Mahjong If...?|✅||
 |Dynax|1991|mjangels|Mahjong Angels - Comic Theater Vol.2 (Japan)|✅||
 |Dynax|1991|mjcomv1|Mahjong Comic Gekijou Vol.1 (Japan)|✅||
 |Dynax|1991|mjdialq2|Mahjong Dial Q2 (Japan set 1)|✅||
-|Dynax|1991|mjvegasa|Mahjong Vegas (Japan, unprotected)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjvegasa.md)|
-|Dynax|1991|tenkai|Mahjong Tenkaigen (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/tenkai.md)|
+|Dynax|1991|mjvegasa|Mahjong Vegas (Japan, unprotected)|✅||
+|Dynax|1991|tenkai|Mahjong Tenkaigen (Japan)|✅||
 |Dynax|1991|warahana|Warai no Hana Tenshi (Japan)|➖|花札ゲーム（麻雀ではないため対象外）|
 |Dynax|1991|yarunara|Mahjong Yarunara (Japan)|✅||
-|Dynax|1992|cafetime|Mahjong Cafe Time|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/cafetime.md)|
-|Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjelctrn.md)|
-|Dynax|1993|mjmyorn2|Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjmyorn2.md)|
-|Dynax|1994|mjmyster|Mahjong The Mysterious World (Japan, set 1)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjmyster.md)|
-|Dynax|1994|mjmyuniv|Mahjong The Mysterious Universe (Japan, D85)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjmyuniv.md)|
-|Dynax|1994|mjreach|Mahjong Reach (Ver. 1.00, set 1)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjreach.md)|
+|Dynax|1992|cafetime|Mahjong Cafe Time|✅||
+|Dynax|1993|mjelctrn|Mahjong Electron Base (parts 2 & 4, Japan)|✅||
+|Dynax|1993|mjmyorn2|Mahjong The Mysterious Orient Part 2 ~ Exotic Dream ~ (Japan, v1.00)|✅||
+|Dynax|1994|mjmyster|Mahjong The Mysterious World (Japan, set 1)|✅||
+|Dynax|1994|mjmyuniv|Mahjong The Mysterious Universe (Japan, D85)|✅||
+|Dynax|1994|mjreach|Mahjong Reach (Ver. 1.00, set 1)|✅||
 |Dynax|1995|mjdchuka|Maque Da Zhonghua Quan (Taiwan, D111)|✅||
 |Dynax|1995|mjschuka|Mahjong Super Dai Chuuka Ken (Japan, D115)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/mjschuka.md)|
 |Dynax|1996|janptr96|Janputer '96 (Japan)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/janptr96.md)|
-|Dynax|1996|majrjhdx|Mahjong Raijinhai DX (Ver. D105)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/majrjhdx.md)|
-|Dynax|1996|mjxysl|Majiang Xingyun Shenlong (China, D121)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjxysl.md)|
+|Dynax|1996|majrjhdx|Mahjong Raijinhai DX (Ver. D105)|✅||
+|Dynax|1996|mjxysl|Majiang Xingyun Shenlong (China, D121)|✅||
 |Dynax|1997|janptrsp|Janputer Special (Japan)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/janptrsp.md)|
 |Dynax|1997|mjmyorntr|Mahjong The Mysterious Orient Returns (Japan, v1.00)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/mjmyorntr.md)|
 |Dynax|1998|mjchuuka|Maque Zhonghua Ernu (Taiwan)|✅||
-|Dynax|1999|jongtei|Mahjong Jong-Tei (Japan, NM532-01)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/jongtei.md)|
-|Dynax / Face|1996|seljan2|Return of Sel Jan II (Japan, NM557)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/seljan2.md)|
+|Dynax|1999|jongtei|Mahjong Jong-Tei (Japan, NM532-01)|✅||
+|Dynax / Face|1996|seljan2|Return of Sel Jan II (Japan, NM557)|✅||
 |Dynax / Face|1996|sryudens|Mahjong Seiryu Densetsu (Japan, NM502)|✅||
-|Dynax / Sigma|1996|dtoyoken|Mahjong Dai Touyouken (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/dtoyoken.md)|
-|Dynax / Sigma|1996|janshinp|Mahjong Janshin Plus (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/janshinp.md)|
-|Dynax / Techno-Top / Techno-Planning|2002|daimyojn|Mahjong Daimyojin (Japan, T017-PB-00)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/daimyojn.md)|
+|Dynax / Sigma|1996|dtoyoken|Mahjong Dai Touyouken (Japan)|✅||
+|Dynax / Sigma|1996|janshinp|Mahjong Janshin Plus (Japan)|✅||
+|Dynax / Techno-Top / Techno-Planning|2002|daimyojn|Mahjong Daimyojin (Japan, T017-PB-00)|✅||
 |Dynax / Yukiyoshi Tokoro|1990|neruton|Mahjong Neruton Haikujiradan (Japan, Rev. B?)|✅||
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
@@ -91,24 +91,24 @@
 |Home Data|1991|mjkinjas|Mahjong Kinjirareta Asobi (Japan)|✅||
 |IGS|1995|lhb|Long Hu Bang (China, V035C)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/lhb.md)|
 |IGS|1996|lhb2|Lung Fu Bong II (Hong Kong, V185H)|✅||
-|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/xymg.md)|
-|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mgdh.md)|
-|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/sdmg2.md)|
-|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb.md)|
-|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb2.md)|
-|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mgcs.md)|
-|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhdmg.md)|
-|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhdmgp.md)|
-|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb3.md)|
-|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/lhzb3sjb.md)|
+|IGS|1996|xymg|Xingyun Manguan (China, V651C, set 1)|✅||
+|IGS|1997|mgdh|Manguan Daheng (Taiwan, V125T1)|✅||
+|IGS|1997|sdmg2|Chaoji Da Manguan II (China, V765C)|✅||
+|IGS|1998|lhzb|Long Hu Zhengba (China, VS105M, set 1)|✅||
+|IGS|1998|lhzb2|Long Hu Zhengba 2 (China, set 1)|✅||
+|IGS|1998|mgcs|Manguan Caishen (China, V103CS)|✅||
+|IGS|1999|lhdmg|Long Hu Da Manguan (V102C3M)|✅||
+|IGS|1999|lhdmgp|Long Hu Da Manguan Duizhan Jiaqiang Ban (V400C3M)|✅||
+|IGS|1999|lhzb3|Long Hu Zhengba III (V400CN)|✅||
+|IGS|1999|lhzb3sjb|Long Hu Zhengba III Shengji Ban (V300C5)|✅||
 |IGS|1999|lthyp|Long Teng Hu Yao Duizhan Jiaqiang Ban (S104CN)|✅||
 |IGS|1999|qlgs|Que Long Gaoshou (S501CN)|✅||
 |IGS|2000|mgfx|Manguan Fuxing (V104T)|✅||
-|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/sdmg2p.md)|
+|IGS|2000|sdmg2p|Maque Wangchao / Chaoji Da Manguan 2 - Jiaqiang Ban (China, V100C)|✅||
 |IGS|2000|tshs|Tiansheng Haoshou (V201CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2000|zhongguo|Zhongguo Chu Da D (V102C)|➖|麻雀ゲームではないため対象外|
-|IGS|2003|mgzz|Manguan Zhizun (V101CN)|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mgzz.md)|
-|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mjzb.md)|
+|IGS|2003|mgzz|Manguan Zhizun (V101CN)|✅||
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅||
 |IGS|2003|mxsqy|Mingxing San Que Yi (China, V201CN)|➖|麻雀ゲームではない可能性が高いため対象外|
 |IGS|2003|tct2p|Tarzan Chuang Tian Guan 2 Jiaqiang Ban (V306CN)|➖|麻雀ゲームではないため対象外|
 |IGS|2004|cjddz|Chaoji Dou Dizhu (V219CN)|➖|麻雀ゲームではないため対象外|
@@ -127,7 +127,7 @@
 |Jaleco|1996|kirarast|Ryuusei Janshi Kirara Star (ver 1.0, 92047-01 version)|✅||
 |Jaleco|1997|bnstars1|Vs. Janshi Brandnew Stars|✅||
 |Jem / Dyna Corp|1983|seljan|Sel-Jan (Japan)|✅||
-|Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mj4simai.md)|
+|Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|✅||
 |Make Software / Elf / Media Trading|1995|dokyusei|Mahjong Doukyuusei (Japan)|✅||
 |Make Software / Elf / Media Trading|1995|dokyusp|Mahjong Doukyuusei Special (Japan)|✅||
 |MakeSoft|1997|gakusai|Mahjong Gakuensai (Japan, set 1)|✅||
@@ -152,8 +152,8 @@
 |Nichibutsu|1984|nightgal|Night Gal (Japan 840920 AG 1-00)|✅||
 |Nichibutsu|1985|pastelg|Pastel Gal (Japan 851224)|✅||
 |Nichibutsu|1986|citylove|City Love (Japan 860908)|✅||
-|Nichibutsu|1986|crystal2|Crystal Gal 2 (Japan 860620)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/crystal2.md)|
-|Nichibutsu|1986|crystalg|Crystal Gal (Japan 860512)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/crystalg.md)|
+|Nichibutsu|1986|crystal2|Crystal Gal 2 (Japan 860620)|✅||
+|Nichibutsu|1986|crystalg|Crystal Gal (Japan 860512)|✅||
 |Nichibutsu|1986|secolove|Second Love (Japan 861201)|✅||
 |Nichibutsu|1987|bijokkoy|Bijokko Yume Monogatari (Japan 870925)|✅||
 |Nichibutsu|1987|housemn2|House Mannequin Roppongi Live hen (Japan 870418)|✅||
@@ -194,7 +194,7 @@
 |Nichibutsu|1993|wcatcher|Mahjong Wakuwaku Catcher (Japan)|✅||
 |Nichibutsu|1994|mhhonban|Mahjong Housoukyoku Honbanchuu (Japan)|✅||
 |Nichibutsu / AV Japan|1993|mjlaman|Mahjong La Man (Japan)|✅||
-|Nichibutsu / AV Japan / Miki Syouji|1993|pachiten|Medal Mahjong Pachi-Slot Tengoku (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/pachiten.md)|
+|Nichibutsu / AV Japan / Miki Syouji|1993|pachiten|Medal Mahjong Pachi-Slot Tengoku (Japan)|✅||
 |Nichibutsu / Kawakusu|1992|cmehyou|Mahjong Circuit no Mehyou (Japan)|✅||
 |Nichibutsu / Kawakusu|1992|mmehyou|Medal Mahjong Circuit no Mehyou (Japan)|✅||
 |Nichibutsu / T.R.Tec|1989|galkaika|Mahjong Gal no Kaika (Japan)|✅||
@@ -204,15 +204,15 @@
 |Nichibutsu / Yubis / AV Japan|1992|janbari|Mahjong Janjan Baribari (Japan)|✅||
 |Nihon System|1998|mjreach1|Mahjong Reach Ippatsu (Japan, NM526-NSI)|✅|Last Chance ボタン未対応（デフォルト Off） / [詳細](docs/games/mjreach1.md)|
 |Nippon Mail Service|1982|mmahjong|Micom Mahjong|✅||
-|Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjsenpu.md)|
-|Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/kanatuen.md)|
+|Oriental Soft|2002|mjsenpu|Mahjong Senpu (Japan)|✅|Double Up 系ボタン未対応（デフォルト Off） / [詳細](docs/games/mjsenpu.md)|
+|Panac|1988|kanatuen|Kanatsuen no Onna (Japan 880905)|✅||
 |Psikyo|1997|hotgmck|Taisen Hot Gimmick (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hotgmck.md)|
 |Psikyo|1998|hgkairak|Taisen Hot Gimmick Kairakuten (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hgkairak.md)|
 |Psikyo|1999|hotgmck3|Taisen Hot Gimmick 3 Digital Surfing (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hotgmck3.md)|
 |Psikyo|2000|hotgm4ev|Taisen Hot Gimmick 4 Ever (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hotgm4ev.md)|
 |Psikyo|2001|hotgmcki|Mahjong Hot Gimmick Integral (Japan)|⚙️|ゲーム画面で Tab → Video Options → Screen #0 → Screen 0 Standard (4:3) または 10:7 を選択して1画面化 / [詳細](docs/games/hotgmcki.md)|
 |Psikyo|2002|mjgtaste|Mahjong G-Taste|✅||
-|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/ippatsu.md)|
+|Public Software / Paradais|1986|ippatsu|Ippatsu Gyakuten (Japan)|✅||
 |Royal Denshi|1984|royalqn|Royal Queen (Japan 841010 RQ 0-07)|✅||
 |Sammy|1995|hypreact|Mahjong Hyper Reaction (Japan)|➖|ゲームパッドモード対応のため対象外|
 |Sammy|1997|hypreac2|Mahjong Hyper Reaction 2 (Japan)|➖|ゲームパッドモード対応のため対象外|
@@ -221,8 +221,8 @@
 |Sanritsu|1987|chinsan|Ganbare Chinsan Ooshoubu (MC-8123A, 317-5012)|✅||
 |Sega|1992|mahmajn|Tokoro San no MahMahjan (Japan, ROM Based)|✅||
 |Sega|1994|mahmajn2|Tokoro San no MahMahjan 2 (Japan, ROM Based)|✅||
-|Seibu Kaihatsu|1996|ejanhs|E Jong High School (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ejanhs.md)|
-|Seibu Kaihatsu|1999|ejsakura|E-Jan Sakurasou (Japan, SYS386F V2.0)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ejsakura.md)|
+|Seibu Kaihatsu|1996|ejanhs|E Jong High School (Japan)|✅||
+|Seibu Kaihatsu|1999|ejsakura|E-Jan Sakurasou (Japan, SYS386F V2.0)|✅||
 |Seibu Kaihatsu (Tecmo license)|1991|goodejan|Good E Jong -Kachinuki Mahjong Syoukin Oh!!- (set 1)|✅||
 |Seibu Kaihatsu (Tecmo license)|1991|totmejan|Tottemo E Jong|✅||
 |Seta|1987|srmp1|Super Real Mahjong Part 1 (Japan)|✅||
@@ -240,10 +240,10 @@
 |Sphinx / AV Japan|1994|4psimasy|Mahjong 4P Shimasho (Japan)|✅||
 |Sphinx / AV Japan|1994|imekura|Imekura Mahjong (Japan)|✅||
 |Sphinx / AV Japan|1994|mscoutm|Mahjong Scout Man (Japan)|✅||
-|Spirit|1995|dunhuang|Mahjong Dunhuang|⚠️|Double Up 等の特殊ボタン未対応 / [詳細](docs/games/dunhuang.md)|
+|Spirit|1995|dunhuang|Mahjong Dunhuang|✅||
 |System Service|1988|idolmj|Idol-Mahjong Housoukyoku (Japan)|✅||
 |Taito|1990|mjnquest|Mahjong Quest (Japan)|✅||
-|Techno-Top|2000|mjgnight|Mahjong Gorgeous Night (Japan, TSM003-01)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjgnight.md)|
+|Techno-Top|2000|mjgnight|Mahjong Gorgeous Night (Japan, TSM003-01)|✅||
 |Toaplan|1986|mjsister|Mahjong Sisters (Japan)|✅||
 |V-System Co.|1986|ojankoc|Ojanko Club (Japan, Program Ver. 1.3, set 1)|✅||
 |V-System Co.|1986|ojankoy|Ojanko Yakata (Japan)|✅||
@@ -269,18 +269,18 @@
 |Visco|2000|janjans2|Lovely Pop Mahjong JangJang Shimasho 2 (Japan)|✅||
 |Warashi / Mahjong Kobo / Taito|1999|mahjngoh|Mahjong Oh (V2.06J 1999/11/23 08:52:22)|✅||
 |Warashi / Mahjong Kobo / Taito|2001|usagi|Usagi (V2.02J 2001/10/02 12:41:19)|✅||
-|White Board|1987|dakkochn|DakkoChan House (MC-8123B, 317-5014)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/dakkochn.md)|
-|White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/sjryuko.md)|
+|White Board|1987|dakkochn|DakkoChan House (MC-8123B, 317-5014)|✅||
+|White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|✅||
 |Windom|1992?|jogakuen|Mahjong Jogakuen (Japan)|✅||
 |Windom|1993|jituroku|Jitsuroku Maru-chi Mahjong (Japan)|✅||
-|Xex|1986?|mjclub|Mahjong Club (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mjclub.md)|
+|Xex|1986?|mjclub|Mahjong Club (Japan)|✅||
 |Yubis / T.System|1999|yujan|Yu-Jan|✅||
 |Yuga|1988|mgakuen|Mahjong Gakuen|✅||
 |Yuga|1990|marukin|Super Marukin-Ban (Japan 911128)|✅||
 |Yuki Enterprise|2005|touryuu|Touryuumon (V1.1, Apr 14 2005)|➖|麻雀ゲームではないため対象外|
-|bootleg|1991|ougonhaib1|Mahjong Ougon no Pai (Japan bootleg set 1, medal)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ougonhaib1.md)|
+|bootleg|1991|ougonhaib1|Mahjong Ougon no Pai (Japan bootleg set 1, medal)|✅|動作しない ougonhai の代替|
 |bootleg (Paradise Denshi Ltd. / Mes)|1981|janputer|New Double Bet Mahjong (bootleg of Royal Mahjong, set 1)|✅||
-|bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/akamj.md)|
+|bootleg (Paradise Electronics)|1990|akamj|Aka Mahjong (Double Bet, ver 1 16)|✅||
 
 <!-- /mame_games -->
 

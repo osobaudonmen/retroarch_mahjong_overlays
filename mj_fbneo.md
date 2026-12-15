@@ -13,14 +13,14 @@
 |Face|1989|mgakuen2|Mahjong Gakuen 2 Gakuen-chou no Fukushuu|✅||
 |Face|1994|cultures|Jibun wo Migaku Culture School Mahjong Hen|✅||
 |Hi-Soft|1989|himesiki|Himeshikibu (Japan)|➖|ゲームパッドで操作可能のため対象外|
-|IGS|2003|mjzb|Majiang Zhengba (V103CN)|⚠️|Last Chance・Double Up 等の特殊ボタン未対応 / [詳細](docs/games/mjzb.md)|
+|IGS|2003|mjzb|Majiang Zhengba (V103CN)|✅||
 |Irem|1991|hasamu|Hasamu (Japan)|➖|麻雀ゲームではないため対象外|
 |Jaleco|1994|suchie2|Idol Janshi Suchie-Pai II (ver 1.1)|✅||
 |Jaleco|1995|akiss|Mahjong Angel Kiss (ver 1.0)|✅||
 |Jaleco|1996|kirarast|Ryuusei Janshi Kirara Star|✅||
 |Jaleco|1997|bnstars|Vs. Janshi Brandnew Stars (Ver 1.1, MegaSystem 32 Version)|✅|動作しない bnstars1 の代替|
 |Logic / F2 System|1999|worldadv|World Adventure|➖|麻雀ゲームではないため対象外|
-|Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/mj4simai.md)|
+|Maboroshi Ware|1996|mj4simai|Wakakusamonogatari Mahjong Yonshimai (Japan)|✅||
 |Metro|1994|lastfort|Last Fortress - Toride (Japan, VG420 PCB)|➖|麻雀ゲームではないため対象外|
 |Metro|1994|toride2g|Toride II Adauchi Gaiden (Japan)|➖|麻雀ゲームではないため対象外|
 |Mitchell|1989|pkladies|Poker Ladies|➖|ポーカーゲーム（麻雀ではないため対象外）|
@@ -40,8 +40,8 @@
 |Sanritsu|1986|mjkjidai|Mahjong Kyou Jidai (Japan)|✅||
 |Sega|1992|mahmajn|Tokoro San no MahMahjan (Japan, ROM Based)|✅||
 |Sega|1994|mahmajn2|Tokoro San no MahMahjan 2 (Japan, ROM Based)|✅||
-|Seibu Kaihatsu|1996|ejanhs|E Jong High School (Japan)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ejanhs.md)|
-|Seibu Kaihatsu|1999|ejsakura|E-Jan Sakurasou (Japan, SYS386F V2.0)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/ejsakura.md)|
+|Seibu Kaihatsu|1996|ejanhs|E Jong High School (Japan)|✅||
+|Seibu Kaihatsu|1999|ejsakura|E-Jan Sakurasou (Japan, SYS386F V2.0)|✅||
 |SemiCom|2001|finalgdr|Final Godori (Korea, version 2.20.5915)|➖|花札ゲームのため対象外|
 |Seta|1993|srmp4|Super Real Mahjong PIV (Japan)|✅||
 |Seta|1997|srmp7|Super Real Mahjong P7 (Japan)|✅||
@@ -50,7 +50,7 @@
 |Visco|1996|janjans1|Lovely Pop Mahjong JangJang Shimasho (Japan)|✅||
 |Visco|1997|koikois2|Koi Koi Shimasho 2 - Super Real Hanafuda (Japan)|➖|ゲームパッドモード対応のため対象外|
 |Visco|2000|janjans2|Lovely Pop Mahjong JangJang Shimasho 2 (Japan)|✅||
-|White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|⚠️|Last Chance ボタン未対応 / [詳細](docs/games/sjryuko.md)|
+|White Board|1988|sjryuko|Sukeban Jansi Ryuko (set 2, System 16B, FD1089B 317-5021)|✅||
 |Yuga|1988|mgakuen|Mahjong Gakuen|✅||
 |Yuga|1990|marukin|Super Marukin-Ban (Japan 911128)|✅||
 |bootleg|1995|froman2b|Idol Mahjong Final Romance 2 (Neo-Geo, bootleg of CD version)|➖|ゲームパッドで操作可能のため対象外|
